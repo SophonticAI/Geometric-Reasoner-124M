@@ -7,11 +7,15 @@ This repository brings together the four components of **Sophontic’s Geometric
 1. **The 14-Paper White Paper Series** ([`bookends/`](bookends), [`manuscripts/`](manuscripts), [`supplements/`](supplements)) — following the development of a `124M`-parameter continuous latent reasoner from its first phase-transition experiments through geometric crystallisation, dimensional revelation, developmental free-energy dynamics, nonlinear MLP readout liberation, open generation, context expansion, public benchmark protocols, and `QSD` oracle-driven staged internalisation.
 2. **Reproducible `124M` Counterfactual Demo & Checkpoints** ([`demo/`](demo/README.md)) — the recorded `3,000`-pair `MiniBench` evaluation (`3,000 / 3,000` strict counterfactual flips for Sophontic’s `124M` reasoner vs. `31 / 3,000` vanilla GPT-2, `739 / 3,000` CoT, and `1,814 / 3,000` Foundation COCONUT, alongside 10 frontier API models), zero-dependency verification (`python3 demo/evaluation/verify.py`), and downloadable `124M` inference checkpoints ([`demo/models/`](demo/models/README.md)).
 3. **The `Perturbation Paradigm` Evaluation Toolkit** ([`perturbation_paradigm/`](perturbation_paradigm), [`docs/`](docs/perturbation_paradigm.md)) — the closed `PairRecord/v1` counterfactual evaluation contract, CLI builders (`pp-build`, `pp-control`, `pp-validate`, `pp-demo`, `pp-experiment`), and strict-flip / distractor-hold scoring machinery.
-4. **`QSD`-Backed Heuristic-Null & Counterfactual Synthetic Generators** ([`generators/`](generators/README.md), [`qsd_generators/`](qsd_generators)) — the synthetic curriculum and counterfactual-pair generators built atop the companion pure-mathematics [**Quantitative Symbolic Dynamics (`QSD`)**](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics) algebra, covering `MiniBench` (`ConvergeMini` C1–C4, `DivergeMini` D1–D3, `SocialBenchMini`) and the five staged benchmark families (`RuleTaker` CWA, `ProofWriter` Stratified-NAF & OWA `Unknown`, `CLUTRR` strict-uniqueness & deranged `e_NN / p_NN / a_NN` codebooks, `LogiQA` conditional/contrapositive/case-split MCQs, and `BoolQ` counterfactual passage-support audits).
+4. **Counterfactual generators** ([guide](generators/README.md), [code](qsd_generators/)). The Horn (RuleTaker and ProofWriter), kinship (CLUTRR), and conditional-argument (LogiQA) generators use [Quantitative Symbolic Dynamics v0.13.0](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0). MiniBench uses its own reasoning rules, and the BoolQ-style passage generator uses local text and label checks.
 
-[Collected edition (PDF)](edition/Geometric-Reasoner-124M.pdf) · [Editable edition (Word)](edition/Geometric-Reasoner-124M.docx) · [Build instructions](typesetting/README.md) · [Companion Pure-Math Algebra: `Quantitative-Symbolic-Dynamics`](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics)
+[Collected edition (PDF)](edition/Geometric-Reasoner-124M.pdf) · [Editable edition (Word)](edition/Geometric-Reasoner-124M.docx) · [Build instructions](typesetting/README.md) · [Companion mathematics: QSD v0.13.0](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0)
 
 ---
+
+## Citation
+
+Michels, J. D. (2026). *Sophontic’s Geometric Reasoner (124M)* (v1.0.0). Sophontic Inc. [Release](https://github.com/SophonticAI/Geometric-Reasoner-124M/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
 
 ## Quickstart (60 Seconds)
 
@@ -32,7 +36,7 @@ Verifies SHA-256 digests and schema/parser consistency across all `3,000` `MiniB
 
 ### 2. Generate Oracle-Verified Heuristic-Null Curricula & Counterfactual Pairs (`QSD` + `MiniBench`)
 
-With [`Quantitative-Symbolic-Dynamics`](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics) installed (or cloned beside this repository):
+With [`Quantitative-Symbolic-Dynamics`](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0) installed (or cloned beside this repository):
 
 ```python
 from qsd_generators import (

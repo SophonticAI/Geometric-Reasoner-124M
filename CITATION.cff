@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this release using the metadata below."
+type: software
+title: "Sophontic’s Geometric Reasoner (124M)"
+authors:
+  - family-names: Michels
+    given-names: Julian D.
+    affiliation: Sophontic Inc.
+version: "1.0.0"
+date-released: "2026-12-10"
+commit: 7dd05721ea53f70b3c59e8a6bd9289398d2b426e
+url: https://github.com/SophonticAI/Geometric-Reasoner-124M/releases/tag/v1.0.0
+repository-code: https://github.com/SophonticAI/Geometric-Reasoner-124M
+references:
+  - type: software
+    title: "Quantitative Symbolic Dynamics"
+    authors:
+      - family-names: Michels
+        given-names: Julian D.
+        affiliation: Sophontic Inc.
+    version: "0.13.0"
+    date-released: "2026-12-10"
+    commit: dd7cf3b93097a829739a71d1ccae90bcc66d1f68
+    url: https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0
