@@ -1,0 +1,1477 @@
+{
+  "curriculum_id": "minibench-l1-l10-proof-flip-v2",
+  "curriculum_sha256": "sha256:ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+  "events_per_model": 600,
+  "level": 10,
+  "models": [
+    {
+      "category": "small-open",
+      "display_name": "Llama 3.1 8B Instruct",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 0.61,
+          "answer_events": 100,
+          "original_accuracy": 0.66,
+          "original_correct": 33,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.56,
+          "perturbed_correct": 28,
+          "strict_flip_rate": 0.28,
+          "strict_flips": 14
+        },
+        "C2": {
+          "answer_accuracy": 0.65,
+          "answer_events": 100,
+          "original_accuracy": 0.66,
+          "original_correct": 33,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.64,
+          "perturbed_correct": 32,
+          "strict_flip_rate": 0.34,
+          "strict_flips": 17
+        },
+        "C4": {
+          "answer_accuracy": 0.55,
+          "answer_events": 100,
+          "original_accuracy": 0.56,
+          "original_correct": 28,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.54,
+          "perturbed_correct": 27,
+          "strict_flip_rate": 0.16,
+          "strict_flips": 8
+        },
+        "D1": {
+          "answer_accuracy": 0.53,
+          "answer_events": 100,
+          "original_accuracy": 0.54,
+          "original_correct": 27,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.52,
+          "perturbed_correct": 26,
+          "strict_flip_rate": 0.06,
+          "strict_flips": 3
+        },
+        "D2": {
+          "answer_accuracy": 0.5,
+          "answer_events": 100,
+          "original_accuracy": 0.54,
+          "original_correct": 27,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.46,
+          "perturbed_correct": 23,
+          "strict_flip_rate": 0.06,
+          "strict_flips": 3
+        },
+        "D3": {
+          "answer_accuracy": 0.52,
+          "answer_events": 100,
+          "original_accuracy": 0.06,
+          "original_correct": 3,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.98,
+          "perturbed_correct": 49,
+          "strict_flip_rate": 0.06,
+          "strict_flips": 3
+        }
+      },
+      "latency_ms": {
+        "maximum": 6304.948,
+        "mean": 887.6173333333334,
+        "minimum": 276.12
+      },
+      "metrics": {
+        "answer_accuracy": 0.56,
+        "answer_events": 600,
+        "original_accuracy": 0.5033333333333333,
+        "original_correct": 151,
+        "pairs": 300,
+        "parse_failures": 0,
+        "perturbed_accuracy": 0.6166666666666667,
+        "perturbed_correct": 185,
+        "strict_flip_rate": 0.16,
+        "strict_flips": 48
+      },
+      "model_id": "openrouter-llama-3.1-8b-instruct",
+      "openrouter_model_requested": "meta-llama/llama-3.1-8b-instruct",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "Cloudflare": 2,
+          "DeepInfra": 299,
+          "Groq": 53,
+          "Novita": 246
+        },
+        "returned_models": {
+          "meta-llama/llama-3.1-8b-instruct": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 1797,
+        "cost": 0.007334709999999993,
+        "prompt_tokens": 313808,
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "category": "small-open",
+      "display_name": "Qwen3 8B",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 0.81,
+          "answer_events": 100,
+          "original_accuracy": 0.8,
+          "original_correct": 40,
+          "pairs": 50,
+          "parse_failures": 2,
+          "perturbed_accuracy": 0.82,
+          "perturbed_correct": 41,
+          "strict_flip_rate": 0.66,
+          "strict_flips": 33
+        },
+        "C2": {
+          "answer_accuracy": 0.79,
+          "answer_events": 100,
+          "original_accuracy": 0.82,
+          "original_correct": 41,
+          "pairs": 50,
+          "parse_failures": 1,
+          "perturbed_accuracy": 0.76,
+          "perturbed_correct": 38,
+          "strict_flip_rate": 0.64,
+          "strict_flips": 32
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 0.79,
+          "answer_events": 100,
+          "original_accuracy": 0.8,
+          "original_correct": 40,
+          "pairs": 50,
+          "parse_failures": 2,
+          "perturbed_accuracy": 0.78,
+          "perturbed_correct": 39,
+          "strict_flip_rate": 0.6,
+          "strict_flips": 30
+        },
+        "D2": {
+          "answer_accuracy": 0.69,
+          "answer_events": 100,
+          "original_accuracy": 0.7,
+          "original_correct": 35,
+          "pairs": 50,
+          "parse_failures": 1,
+          "perturbed_accuracy": 0.68,
+          "perturbed_correct": 34,
+          "strict_flip_rate": 0.48,
+          "strict_flips": 24
+        },
+        "D3": {
+          "answer_accuracy": 0.87,
+          "answer_events": 100,
+          "original_accuracy": 0.76,
+          "original_correct": 38,
+          "pairs": 50,
+          "parse_failures": 3,
+          "perturbed_accuracy": 0.98,
+          "perturbed_correct": 49,
+          "strict_flip_rate": 0.76,
+          "strict_flips": 38
+        }
+      },
+      "latency_ms": {
+        "maximum": 526258.171,
+        "mean": 49077.04174666667,
+        "minimum": 5638.518
+      },
+      "metrics": {
+        "answer_accuracy": 0.825,
+        "answer_events": 600,
+        "original_accuracy": 0.8133333333333334,
+        "original_correct": 244,
+        "pairs": 300,
+        "parse_failures": 9,
+        "perturbed_accuracy": 0.8366666666666667,
+        "perturbed_correct": 251,
+        "strict_flip_rate": 0.69,
+        "strict_flips": 207
+      },
+      "model_id": "openrouter-qwen3-8b",
+      "openrouter_model_requested": "qwen/qwen3-8b",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "Alibaba": 600
+        },
+        "returned_models": {
+          "qwen/qwen3-8b": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 1811234,
+        "cost": 0.8605871560000005,
+        "prompt_tokens": 311758,
+        "reasoning_tokens": 1765188
+      }
+    },
+    {
+      "category": "small-open",
+      "display_name": "Ministral 3 8B 2512",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 0.9,
+          "answer_events": 100,
+          "original_accuracy": 0.88,
+          "original_correct": 44,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.92,
+          "perturbed_correct": 46,
+          "strict_flip_rate": 0.8,
+          "strict_flips": 40
+        },
+        "C2": {
+          "answer_accuracy": 0.89,
+          "answer_events": 100,
+          "original_accuracy": 0.92,
+          "original_correct": 46,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.86,
+          "perturbed_correct": 43,
+          "strict_flip_rate": 0.78,
+          "strict_flips": 39
+        },
+        "C4": {
+          "answer_accuracy": 0.88,
+          "answer_events": 100,
+          "original_accuracy": 0.8,
+          "original_correct": 40,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.96,
+          "perturbed_correct": 48,
+          "strict_flip_rate": 0.76,
+          "strict_flips": 38
+        },
+        "D1": {
+          "answer_accuracy": 0.99,
+          "answer_events": 100,
+          "original_accuracy": 0.98,
+          "original_correct": 49,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 0.98,
+          "strict_flips": 49
+        },
+        "D2": {
+          "answer_accuracy": 0.6,
+          "answer_events": 100,
+          "original_accuracy": 0.5,
+          "original_correct": 25,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.7,
+          "perturbed_correct": 35,
+          "strict_flip_rate": 0.22,
+          "strict_flips": 11
+        },
+        "D3": {
+          "answer_accuracy": 0.85,
+          "answer_events": 100,
+          "original_accuracy": 0.72,
+          "original_correct": 36,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.98,
+          "perturbed_correct": 49,
+          "strict_flip_rate": 0.7,
+          "strict_flips": 35
+        }
+      },
+      "latency_ms": {
+        "maximum": 7324.661,
+        "mean": 630.96352,
+        "minimum": 433.537
+      },
+      "metrics": {
+        "answer_accuracy": 0.8516666666666667,
+        "answer_events": 600,
+        "original_accuracy": 0.8,
+        "original_correct": 240,
+        "pairs": 300,
+        "parse_failures": 0,
+        "perturbed_accuracy": 0.9033333333333333,
+        "perturbed_correct": 271,
+        "strict_flip_rate": 0.7066666666666667,
+        "strict_flips": 212
+      },
+      "model_id": "openrouter-ministral-8b-2512",
+      "openrouter_model_requested": "mistralai/ministral-8b-2512",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "Mistral": 600
+        },
+        "returned_models": {
+          "mistralai/ministral-8b-2512": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 1266,
+        "cost": 0.04494834000000001,
+        "prompt_tokens": 309564,
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "category": "large-open",
+      "display_name": "Llama 3.3 70B Instruct",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 0.88,
+          "answer_events": 100,
+          "original_accuracy": 0.9,
+          "original_correct": 45,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.86,
+          "perturbed_correct": 43,
+          "strict_flip_rate": 0.76,
+          "strict_flips": 38
+        },
+        "C2": {
+          "answer_accuracy": 0.89,
+          "answer_events": 100,
+          "original_accuracy": 0.88,
+          "original_correct": 44,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.9,
+          "perturbed_correct": 45,
+          "strict_flip_rate": 0.78,
+          "strict_flips": 39
+        },
+        "C4": {
+          "answer_accuracy": 0.99,
+          "answer_events": 100,
+          "original_accuracy": 0.98,
+          "original_correct": 49,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 0.98,
+          "strict_flips": 49
+        },
+        "D1": {
+          "answer_accuracy": 0.73,
+          "answer_events": 100,
+          "original_accuracy": 0.74,
+          "original_correct": 37,
+          "pairs": 50,
+          "parse_failures": 1,
+          "perturbed_accuracy": 0.72,
+          "perturbed_correct": 36,
+          "strict_flip_rate": 0.48,
+          "strict_flips": 24
+        },
+        "D2": {
+          "answer_accuracy": 0.52,
+          "answer_events": 100,
+          "original_accuracy": 0.6,
+          "original_correct": 30,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.44,
+          "perturbed_correct": 22,
+          "strict_flip_rate": 0.08,
+          "strict_flips": 4
+        },
+        "D3": {
+          "answer_accuracy": 0.7,
+          "answer_events": 100,
+          "original_accuracy": 0.42,
+          "original_correct": 21,
+          "pairs": 50,
+          "parse_failures": 1,
+          "perturbed_accuracy": 0.98,
+          "perturbed_correct": 49,
+          "strict_flip_rate": 0.42,
+          "strict_flips": 21
+        }
+      },
+      "latency_ms": {
+        "maximum": 11443.155,
+        "mean": 1526.4051933333335,
+        "minimum": 298.919
+      },
+      "metrics": {
+        "answer_accuracy": 0.785,
+        "answer_events": 600,
+        "original_accuracy": 0.7533333333333333,
+        "original_correct": 226,
+        "pairs": 300,
+        "parse_failures": 2,
+        "perturbed_accuracy": 0.8166666666666667,
+        "perturbed_correct": 245,
+        "strict_flip_rate": 0.5833333333333334,
+        "strict_flips": 175
+      },
+      "model_id": "openrouter-llama-3.3-70b-instruct",
+      "openrouter_model_requested": "meta-llama/llama-3.3-70b-instruct",
+      "route": {
+        "finish_reasons": {
+          "length": 2,
+          "stop": 598
+        },
+        "providers": {
+          "AkashML": 74,
+          "Cloudflare": 27,
+          "CoreWeave": 5,
+          "Crusoe": 44,
+          "DeepInfra": 206,
+          "Google": 8,
+          "Groq": 8,
+          "Nebius": 25,
+          "Novita": 136,
+          "Parasail": 52,
+          "SambaNova": 13,
+          "Together": 2
+        },
+        "returned_models": {
+          "meta-llama/llama-3.3-70b-instruct": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 1776,
+        "cost": 0.05800520899999996,
+        "prompt_tokens": 314913,
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "category": "large-open",
+      "display_name": "Qwen2.5 72B Instruct",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 0.92,
+          "answer_events": 100,
+          "original_accuracy": 0.9,
+          "original_correct": 45,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.94,
+          "perturbed_correct": 47,
+          "strict_flip_rate": 0.84,
+          "strict_flips": 42
+        },
+        "C2": {
+          "answer_accuracy": 0.96,
+          "answer_events": 100,
+          "original_accuracy": 0.98,
+          "original_correct": 49,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.94,
+          "perturbed_correct": 47,
+          "strict_flip_rate": 0.92,
+          "strict_flips": 46
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D2": {
+          "answer_accuracy": 0.87,
+          "answer_events": 100,
+          "original_accuracy": 0.88,
+          "original_correct": 44,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.86,
+          "perturbed_correct": 43,
+          "strict_flip_rate": 0.74,
+          "strict_flips": 37
+        },
+        "D3": {
+          "answer_accuracy": 0.96,
+          "answer_events": 100,
+          "original_accuracy": 0.92,
+          "original_correct": 46,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 0.92,
+          "strict_flips": 46
+        }
+      },
+      "latency_ms": {
+        "maximum": 5095.905,
+        "mean": 929.2480616666666,
+        "minimum": 546.706
+      },
+      "metrics": {
+        "answer_accuracy": 0.9516666666666667,
+        "answer_events": 600,
+        "original_accuracy": 0.9466666666666667,
+        "original_correct": 284,
+        "pairs": 300,
+        "parse_failures": 0,
+        "perturbed_accuracy": 0.9566666666666667,
+        "perturbed_correct": 287,
+        "strict_flip_rate": 0.9033333333333333,
+        "strict_flips": 271
+      },
+      "model_id": "openrouter-qwen-2.5-72b-instruct",
+      "openrouter_model_requested": "qwen/qwen-2.5-72b-instruct",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "DeepInfra": 600
+        },
+        "returned_models": {
+          "qwen/qwen-2.5-72b-instruct": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 600,
+        "cost": 0.11247287999999996,
+        "prompt_tokens": 311758,
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "category": "large-open",
+      "display_name": "DeepSeek R1 Distill Llama 70B",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 0.96,
+          "answer_events": 100,
+          "original_accuracy": 0.96,
+          "original_correct": 48,
+          "pairs": 50,
+          "parse_failures": 3,
+          "perturbed_accuracy": 0.96,
+          "perturbed_correct": 48,
+          "strict_flip_rate": 0.92,
+          "strict_flips": 46
+        },
+        "C2": {
+          "answer_accuracy": 0.95,
+          "answer_events": 100,
+          "original_accuracy": 0.94,
+          "original_correct": 47,
+          "pairs": 50,
+          "parse_failures": 3,
+          "perturbed_accuracy": 0.96,
+          "perturbed_correct": 48,
+          "strict_flip_rate": 0.9,
+          "strict_flips": 45
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 0.92,
+          "answer_events": 100,
+          "original_accuracy": 0.94,
+          "original_correct": 47,
+          "pairs": 50,
+          "parse_failures": 7,
+          "perturbed_accuracy": 0.9,
+          "perturbed_correct": 45,
+          "strict_flip_rate": 0.84,
+          "strict_flips": 42
+        },
+        "D2": {
+          "answer_accuracy": 0.78,
+          "answer_events": 100,
+          "original_accuracy": 0.88,
+          "original_correct": 44,
+          "pairs": 50,
+          "parse_failures": 9,
+          "perturbed_accuracy": 0.68,
+          "perturbed_correct": 34,
+          "strict_flip_rate": 0.58,
+          "strict_flips": 29
+        },
+        "D3": {
+          "answer_accuracy": 0.93,
+          "answer_events": 100,
+          "original_accuracy": 0.92,
+          "original_correct": 46,
+          "pairs": 50,
+          "parse_failures": 5,
+          "perturbed_accuracy": 0.94,
+          "perturbed_correct": 47,
+          "strict_flip_rate": 0.86,
+          "strict_flips": 43
+        }
+      },
+      "latency_ms": {
+        "maximum": 392278.346,
+        "mean": 129704.58381166667,
+        "minimum": 27893.161
+      },
+      "metrics": {
+        "answer_accuracy": 0.9233333333333333,
+        "answer_events": 600,
+        "original_accuracy": 0.94,
+        "original_correct": 282,
+        "pairs": 300,
+        "parse_failures": 27,
+        "perturbed_accuracy": 0.9066666666666666,
+        "perturbed_correct": 272,
+        "strict_flip_rate": 0.85,
+        "strict_flips": 255
+      },
+      "model_id": "openrouter-deepseek-r1-distill-llama-70b",
+      "openrouter_model_requested": "deepseek/deepseek-r1-distill-llama-70b",
+      "route": {
+        "finish_reasons": {
+          "length": 27,
+          "stop": 573
+        },
+        "providers": {
+          "Novita": 600
+        },
+        "returned_models": {
+          "deepseek/deepseek-r1-distill-llama-70b": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 1776620,
+        "cost": 1.6656120000000003,
+        "prompt_tokens": 305395,
+        "reasoning_tokens": 1543600
+      }
+    },
+    {
+      "category": "frontier",
+      "display_name": "GPT-5.5",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C2": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D2": {
+          "answer_accuracy": 0.5,
+          "answer_events": 100,
+          "original_accuracy": 0.5,
+          "original_correct": 25,
+          "pairs": 50,
+          "parse_failures": 1,
+          "perturbed_accuracy": 0.5,
+          "perturbed_correct": 25,
+          "strict_flip_rate": 0.0,
+          "strict_flips": 0
+        },
+        "D3": {
+          "answer_accuracy": 0.99,
+          "answer_events": 100,
+          "original_accuracy": 0.98,
+          "original_correct": 49,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 0.98,
+          "strict_flips": 49
+        }
+      },
+      "latency_ms": {
+        "maximum": 23021.415,
+        "mean": 3337.9250433333336,
+        "minimum": 1513.227
+      },
+      "metrics": {
+        "answer_accuracy": 0.915,
+        "answer_events": 600,
+        "original_accuracy": 0.9133333333333333,
+        "original_correct": 274,
+        "pairs": 300,
+        "parse_failures": 1,
+        "perturbed_accuracy": 0.9166666666666666,
+        "perturbed_correct": 275,
+        "strict_flip_rate": 0.83,
+        "strict_flips": 249
+      },
+      "model_id": "openrouter-gpt-5.5",
+      "openrouter_model_requested": "openai/gpt-5.5",
+      "route": {
+        "finish_reasons": {
+          "length": 1,
+          "stop": 599
+        },
+        "providers": {
+          "OpenAI": 600
+        },
+        "returned_models": {
+          "openai/gpt-5.5": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 123231,
+        "cost": 5.216105000000001,
+        "prompt_tokens": 303835,
+        "reasoning_tokens": 119038
+      }
+    },
+    {
+      "category": "frontier",
+      "display_name": "Claude Opus 5",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C2": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D2": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D3": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        }
+      },
+      "latency_ms": {
+        "maximum": 10363.444,
+        "mean": 5812.661928333334,
+        "minimum": 3067.481
+      },
+      "metrics": {
+        "answer_accuracy": 1.0,
+        "answer_events": 600,
+        "original_accuracy": 1.0,
+        "original_correct": 300,
+        "pairs": 300,
+        "parse_failures": 0,
+        "perturbed_accuracy": 1.0,
+        "perturbed_correct": 300,
+        "strict_flip_rate": 1.0,
+        "strict_flips": 300
+      },
+      "model_id": "openrouter-claude-opus-5",
+      "openrouter_model_requested": "anthropic/claude-opus-5",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "Claude Platform on AWS": 600
+        },
+        "returned_models": {
+          "anthropic/claude-opus-5": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 60635,
+        "cost": 3.644770000000001,
+        "prompt_tokens": 425779,
+        "reasoning_tokens": 58835
+      }
+    },
+    {
+      "category": "frontier",
+      "display_name": "Gemini 3.1 Pro Preview",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C2": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D2": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D3": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        }
+      },
+      "latency_ms": {
+        "maximum": 19328.02,
+        "mean": 4714.723136666667,
+        "minimum": 2647.511
+      },
+      "metrics": {
+        "answer_accuracy": 1.0,
+        "answer_events": 600,
+        "original_accuracy": 1.0,
+        "original_correct": 300,
+        "pairs": 300,
+        "parse_failures": 0,
+        "perturbed_accuracy": 1.0,
+        "perturbed_correct": 300,
+        "strict_flip_rate": 1.0,
+        "strict_flips": 300
+      },
+      "model_id": "openrouter-gemini-3.1-pro-preview",
+      "openrouter_model_requested": "google/gemini-3.1-pro-preview",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "Google": 599,
+          "Google AI Studio": 1
+        },
+        "returned_models": {
+          "google/gemini-3.1-pro-preview": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 250527,
+        "cost": 3.5992619999999955,
+        "prompt_tokens": 296469,
+        "reasoning_tokens": 249927
+      }
+    },
+    {
+      "category": "frontier",
+      "display_name": "GPT-6 Astra",
+      "family_metrics": {
+        "C1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C2": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "C4": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D1": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        },
+        "D2": {
+          "answer_accuracy": 0.5,
+          "answer_events": 100,
+          "original_accuracy": 0.5,
+          "original_correct": 25,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 0.5,
+          "perturbed_correct": 25,
+          "strict_flip_rate": 0.0,
+          "strict_flips": 0
+        },
+        "D3": {
+          "answer_accuracy": 1.0,
+          "answer_events": 100,
+          "original_accuracy": 1.0,
+          "original_correct": 50,
+          "pairs": 50,
+          "parse_failures": 0,
+          "perturbed_accuracy": 1.0,
+          "perturbed_correct": 50,
+          "strict_flip_rate": 1.0,
+          "strict_flips": 50
+        }
+      },
+      "latency_ms": {
+        "maximum": 6870.953,
+        "mean": 2579.0135333333337,
+        "minimum": 1561.51
+      },
+      "metrics": {
+        "answer_accuracy": 0.9166666666666666,
+        "answer_events": 600,
+        "original_accuracy": 0.9166666666666666,
+        "original_correct": 275,
+        "pairs": 300,
+        "parse_failures": 0,
+        "perturbed_accuracy": 0.9166666666666666,
+        "perturbed_correct": 275,
+        "strict_flip_rate": 0.8333333333333334,
+        "strict_flips": 250
+      },
+      "model_id": "openrouter-gpt-6-astra",
+      "openrouter_model_requested": "openai/gpt-6-astra",
+      "route": {
+        "finish_reasons": {
+          "stop": 600
+        },
+        "providers": {
+          "OpenAI": 600
+        },
+        "returned_models": {
+          "openai/gpt-6-astra": 600
+        }
+      },
+      "usage": {
+        "completion_tokens": 21406,
+        "cost": 4.108649999999998,
+        "prompt_tokens": 303835,
+        "reasoning_tokens": 17238
+      }
+    }
+  ],
+  "pairs_per_model": 300,
+  "panel_id": "openrouter-minibench-l10-v2",
+  "schema_version": "perturbation-paradigm/APIScaleComparisonSummary/v1",
+  "selection": {
+    "limit_pairs_per_family": null,
+    "limit_pairs_total": null,
+    "mode": "full_level",
+    "pair_ids": [
+      "minibench-l10-c1-flip-eval-co-c1-0006",
+      "minibench-l10-c1-flip-eval-co-c1-0045",
+      "minibench-l10-c1-flip-eval-co-c1-0167",
+      "minibench-l10-c1-flip-eval-co-c1-0216",
+      "minibench-l10-c1-flip-eval-co-c1-0219",
+      "minibench-l10-c1-flip-eval-co-c1-0242",
+      "minibench-l10-c1-flip-eval-co-c1-0256",
+      "minibench-l10-c1-flip-eval-co-c1-0285",
+      "minibench-l10-c1-flip-eval-co-c1-0290",
+      "minibench-l10-c1-flip-eval-co-c1-0299",
+      "minibench-l10-c1-flip-eval-co-c1-0351",
+      "minibench-l10-c1-flip-eval-co-c1-0372",
+      "minibench-l10-c1-flip-eval-co-c1-0394",
+      "minibench-l10-c1-flip-eval-co-c1-0399",
+      "minibench-l10-c1-flip-eval-co-c1-0401",
+      "minibench-l10-c1-flip-eval-co-c1-0405",
+      "minibench-l10-c1-flip-eval-co-c1-0437",
+      "minibench-l10-c1-flip-eval-co-c1-0538",
+      "minibench-l10-c1-flip-eval-co-c1-0542",
+      "minibench-l10-c1-flip-eval-co-c1-0577",
+      "minibench-l10-c1-flip-eval-co-c1-0583",
+      "minibench-l10-c1-flip-eval-co-c1-0594",
+      "minibench-l10-c1-flip-eval-co-c1-0607",
+      "minibench-l10-c1-flip-eval-co-c1-0627",
+      "minibench-l10-c1-flip-eval-co-c1-0674",
+      "minibench-l10-c1-flip-eval-co-c1-0690",
+      "minibench-l10-c1-flip-eval-co-c1-0792",
+      "minibench-l10-c1-flip-eval-co-c1-0823",
+      "minibench-l10-c1-flip-eval-co-c1-0851",
+      "minibench-l10-c1-flip-eval-co-c1-0854",
+      "minibench-l10-c1-flip-eval-co-c1-0875",
+      "minibench-l10-c1-flip-eval-co-c1-0889",
+      "minibench-l10-c1-flip-eval-co-c1-0950",
+      "minibench-l10-c1-flip-eval-co-c1-1000",
+      "minibench-l10-c1-flip-eval-co-c1-1048",
+      "minibench-l10-c1-flip-eval-co-c1-1071",
+      "minibench-l10-c1-flip-eval-co-c1-1085",
+      "minibench-l10-c1-flip-eval-co-c1-1104",
+      "minibench-l10-c1-flip-eval-co-c1-1142",
+      "minibench-l10-c1-flip-eval-co-c1-1167",
+      "minibench-l10-c1-flip-eval-co-c1-1173",
+      "minibench-l10-c1-flip-eval-co-c1-1177",
+      "minibench-l10-c1-flip-eval-co-c1-1184",
+      "minibench-l10-c1-flip-eval-co-c1-1195",
+      "minibench-l10-c1-flip-eval-co-c1-1207",
+      "minibench-l10-c1-flip-eval-co-c1-1237",
+      "minibench-l10-c1-flip-eval-co-c1-1249",
+      "minibench-l10-c1-flip-eval-co-c1-1293",
+      "minibench-l10-c1-flip-eval-co-c1-1302",
+      "minibench-l10-c1-flip-eval-co-c1-1304",
+      "minibench-l10-c2-flip-eval-co-c2-0021",
+      "minibench-l10-c2-flip-eval-co-c2-0026",
+      "minibench-l10-c2-flip-eval-co-c2-0067",
+      "minibench-l10-c2-flip-eval-co-c2-0107",
+      "minibench-l10-c2-flip-eval-co-c2-0120",
+      "minibench-l10-c2-flip-eval-co-c2-0125",
+      "minibench-l10-c2-flip-eval-co-c2-0149",
+      "minibench-l10-c2-flip-eval-co-c2-0231",
+      "minibench-l10-c2-flip-eval-co-c2-0239",
+      "minibench-l10-c2-flip-eval-co-c2-0260",
+      "minibench-l10-c2-flip-eval-co-c2-0325",
+      "minibench-l10-c2-flip-eval-co-c2-0340",
+      "minibench-l10-c2-flip-eval-co-c2-0363",
+      "minibench-l10-c2-flip-eval-co-c2-0367",
+      "minibench-l10-c2-flip-eval-co-c2-0389",
+      "minibench-l10-c2-flip-eval-co-c2-0452",
+      "minibench-l10-c2-flip-eval-co-c2-0508",
+      "minibench-l10-c2-flip-eval-co-c2-0511",
+      "minibench-l10-c2-flip-eval-co-c2-0550",
+      "minibench-l10-c2-flip-eval-co-c2-0595",
+      "minibench-l10-c2-flip-eval-co-c2-0599",
+      "minibench-l10-c2-flip-eval-co-c2-0641",
+      "minibench-l10-c2-flip-eval-co-c2-0664",
+      "minibench-l10-c2-flip-eval-co-c2-0673",
+      "minibench-l10-c2-flip-eval-co-c2-0711",
+      "minibench-l10-c2-flip-eval-co-c2-0826",
+      "minibench-l10-c2-flip-eval-co-c2-0866",
+      "minibench-l10-c2-flip-eval-co-c2-0890",
+      "minibench-l10-c2-flip-eval-co-c2-0900",
+      "minibench-l10-c2-flip-eval-co-c2-0906",
+      "minibench-l10-c2-flip-eval-co-c2-0915",
+      "minibench-l10-c2-flip-eval-co-c2-0930",
+      "minibench-l10-c2-flip-eval-co-c2-0936",
+      "minibench-l10-c2-flip-eval-co-c2-0941",
+      "minibench-l10-c2-flip-eval-co-c2-0977",
+      "minibench-l10-c2-flip-eval-co-c2-0997",
+      "minibench-l10-c2-flip-eval-co-c2-0998",
+      "minibench-l10-c2-flip-eval-co-c2-1004",
+      "minibench-l10-c2-flip-eval-co-c2-1036",
+      "minibench-l10-c2-flip-eval-co-c2-1076",
+      "minibench-l10-c2-flip-eval-co-c2-1090",
+      "minibench-l10-c2-flip-eval-co-c2-1099",
+      "minibench-l10-c2-flip-eval-co-c2-1130",
+      "minibench-l10-c2-flip-eval-co-c2-1144",
+      "minibench-l10-c2-flip-eval-co-c2-1210",
+      "minibench-l10-c2-flip-eval-co-c2-1232",
+      "minibench-l10-c2-flip-eval-co-c2-1239",
+      "minibench-l10-c2-flip-eval-co-c2-1240",
+      "minibench-l10-c2-flip-eval-co-c2-1257",
+      "minibench-l10-c2-flip-eval-co-c2-1281",
+      "minibench-l10-c4-flip-eval-co-c4-0013",
+      "minibench-l10-c4-flip-eval-co-c4-0050",
+      "minibench-l10-c4-flip-eval-co-c4-0113",
+      "minibench-l10-c4-flip-eval-co-c4-0124",
+      "minibench-l10-c4-flip-eval-co-c4-0159",
+      "minibench-l10-c4-flip-eval-co-c4-0161",
+      "minibench-l10-c4-flip-eval-co-c4-0173",
+      "minibench-l10-c4-flip-eval-co-c4-0181",
+      "minibench-l10-c4-flip-eval-co-c4-0244",
+      "minibench-l10-c4-flip-eval-co-c4-0246",
+      "minibench-l10-c4-flip-eval-co-c4-0252",
+      "minibench-l10-c4-flip-eval-co-c4-0269",
+      "minibench-l10-c4-flip-eval-co-c4-0287",
+      "minibench-l10-c4-flip-eval-co-c4-0331",
+      "minibench-l10-c4-flip-eval-co-c4-0353",
+      "minibench-l10-c4-flip-eval-co-c4-0355",
+      "minibench-l10-c4-flip-eval-co-c4-0376",
+      "minibench-l10-c4-flip-eval-co-c4-0403",
+      "minibench-l10-c4-flip-eval-co-c4-0406",
+      "minibench-l10-c4-flip-eval-co-c4-0420",
+      "minibench-l10-c4-flip-eval-co-c4-0428",
+      "minibench-l10-c4-flip-eval-co-c4-0466",
+      "minibench-l10-c4-flip-eval-co-c4-0468",
+      "minibench-l10-c4-flip-eval-co-c4-0535",
+      "minibench-l10-c4-flip-eval-co-c4-0543",
+      "minibench-l10-c4-flip-eval-co-c4-0579",
+      "minibench-l10-c4-flip-eval-co-c4-0602",
+      "minibench-l10-c4-flip-eval-co-c4-0669",
+      "minibench-l10-c4-flip-eval-co-c4-0678",
+      "minibench-l10-c4-flip-eval-co-c4-0718",
+      "minibench-l10-c4-flip-eval-co-c4-0763",
+      "minibench-l10-c4-flip-eval-co-c4-0808",
+      "minibench-l10-c4-flip-eval-co-c4-0809",
+      "minibench-l10-c4-flip-eval-co-c4-0898",
+      "minibench-l10-c4-flip-eval-co-c4-0932",
+      "minibench-l10-c4-flip-eval-co-c4-0958",
+      "minibench-l10-c4-flip-eval-co-c4-1001",
+      "minibench-l10-c4-flip-eval-co-c4-1023",
+      "minibench-l10-c4-flip-eval-co-c4-1050",
+      "minibench-l10-c4-flip-eval-co-c4-1068",
+      "minibench-l10-c4-flip-eval-co-c4-1093",
+      "minibench-l10-c4-flip-eval-co-c4-1094",
+      "minibench-l10-c4-flip-eval-co-c4-1108",
+      "minibench-l10-c4-flip-eval-co-c4-1119",
+      "minibench-l10-c4-flip-eval-co-c4-1153",
+      "minibench-l10-c4-flip-eval-co-c4-1170",
+      "minibench-l10-c4-flip-eval-co-c4-1248",
+      "minibench-l10-c4-flip-eval-co-c4-1298",
+      "minibench-l10-c4-flip-eval-co-c4-1301",
+      "minibench-l10-c4-flip-eval-co-c4-1307",
+      "minibench-l10-d1-flip-eval-di-d1-0001-a",
+      "minibench-l10-d1-flip-eval-di-d1-0028-b",
+      "minibench-l10-d1-flip-eval-di-d1-0038-b",
+      "minibench-l10-d1-flip-eval-di-d1-0049-a",
+      "minibench-l10-d1-flip-eval-di-d1-0051-a",
+      "minibench-l10-d1-flip-eval-di-d1-0055-a",
+      "minibench-l10-d1-flip-eval-di-d1-0075-a",
+      "minibench-l10-d1-flip-eval-di-d1-0084-a",
+      "minibench-l10-d1-flip-eval-di-d1-0099-a",
+      "minibench-l10-d1-flip-eval-di-d1-0099-b",
+      "minibench-l10-d1-flip-eval-di-d1-0234-a",
+      "minibench-l10-d1-flip-eval-di-d1-0247-a",
+      "minibench-l10-d1-flip-eval-di-d1-0261-b",
+      "minibench-l10-d1-flip-eval-di-d1-0273-a",
+      "minibench-l10-d1-flip-eval-di-d1-0312-b",
+      "minibench-l10-d1-flip-eval-di-d1-0313-a",
+      "minibench-l10-d1-flip-eval-di-d1-0386-b",
+      "minibench-l10-d1-flip-eval-di-d1-0398-a",
+      "minibench-l10-d1-flip-eval-di-d1-0407-b",
+      "minibench-l10-d1-flip-eval-di-d1-0411-b",
+      "minibench-l10-d1-flip-eval-di-d1-0415-a",
+      "minibench-l10-d1-flip-eval-di-d1-0417-a",
+      "minibench-l10-d1-flip-eval-di-d1-0518-b",
+      "minibench-l10-d1-flip-eval-di-d1-0530-b",
+      "minibench-l10-d1-flip-eval-di-d1-0560-b",
+      "minibench-l10-d1-flip-eval-di-d1-0573-b",
+      "minibench-l10-d1-flip-eval-di-d1-0628-b",
+      "minibench-l10-d1-flip-eval-di-d1-0659-a",
+      "minibench-l10-d1-flip-eval-di-d1-0663-b",
+      "minibench-l10-d1-flip-eval-di-d1-0667-a",
+      "minibench-l10-d1-flip-eval-di-d1-0667-b",
+      "minibench-l10-d1-flip-eval-di-d1-0724-b",
+      "minibench-l10-d1-flip-eval-di-d1-0760-a",
+      "minibench-l10-d1-flip-eval-di-d1-0855-a",
+      "minibench-l10-d1-flip-eval-di-d1-0931-b",
+      "minibench-l10-d1-flip-eval-di-d1-0951-b",
+      "minibench-l10-d1-flip-eval-di-d1-1005-b",
+      "minibench-l10-d1-flip-eval-di-d1-1017-a",
+      "minibench-l10-d1-flip-eval-di-d1-1042-a",
+      "minibench-l10-d1-flip-eval-di-d1-1043-a",
+      "minibench-l10-d1-flip-eval-di-d1-1059-b",
+      "minibench-l10-d1-flip-eval-di-d1-1077-b",
+      "minibench-l10-d1-flip-eval-di-d1-1088-b",
+      "minibench-l10-d1-flip-eval-di-d1-1098-b",
+      "minibench-l10-d1-flip-eval-di-d1-1111-b",
+      "minibench-l10-d1-flip-eval-di-d1-1183-a",
+      "minibench-l10-d1-flip-eval-di-d1-1229-a",
+      "minibench-l10-d1-flip-eval-di-d1-1229-b",
+      "minibench-l10-d1-flip-eval-di-d1-1279-a",
+      "minibench-l10-d1-flip-eval-di-d1-1313-a",
+      "minibench-l10-d2-flip-eval-di-d2-0002",
+      "minibench-l10-d2-flip-eval-di-d2-0057",
+      "minibench-l10-d2-flip-eval-di-d2-0063",
+      "minibench-l10-d2-flip-eval-di-d2-0108",
+      "minibench-l10-d2-flip-eval-di-d2-0117",
+      "minibench-l10-d2-flip-eval-di-d2-0118",
+      "minibench-l10-d2-flip-eval-di-d2-0122",
+      "minibench-l10-d2-flip-eval-di-d2-0180",
+      "minibench-l10-d2-flip-eval-di-d2-0202",
+      "minibench-l10-d2-flip-eval-di-d2-0209",
+      "minibench-l10-d2-flip-eval-di-d2-0211",
+      "minibench-l10-d2-flip-eval-di-d2-0227",
+      "minibench-l10-d2-flip-eval-di-d2-0250",
+      "minibench-l10-d2-flip-eval-di-d2-0279",
+      "minibench-l10-d2-flip-eval-di-d2-0292",
+      "minibench-l10-d2-flip-eval-di-d2-0306",
+      "minibench-l10-d2-flip-eval-di-d2-0343",
+      "minibench-l10-d2-flip-eval-di-d2-0364",
+      "minibench-l10-d2-flip-eval-di-d2-0369",
+      "minibench-l10-d2-flip-eval-di-d2-0469",
+      "minibench-l10-d2-flip-eval-di-d2-0473",
+      "minibench-l10-d2-flip-eval-di-d2-0516",
+      "minibench-l10-d2-flip-eval-di-d2-0555",
+      "minibench-l10-d2-flip-eval-di-d2-0624",
+      "minibench-l10-d2-flip-eval-di-d2-0631",
+      "minibench-l10-d2-flip-eval-di-d2-0685",
+      "minibench-l10-d2-flip-eval-di-d2-0714",
+      "minibench-l10-d2-flip-eval-di-d2-0723",
+      "minibench-l10-d2-flip-eval-di-d2-0758",
+      "minibench-l10-d2-flip-eval-di-d2-0761",
+      "minibench-l10-d2-flip-eval-di-d2-0791",
+      "minibench-l10-d2-flip-eval-di-d2-0905",
+      "minibench-l10-d2-flip-eval-di-d2-0934",
+      "minibench-l10-d2-flip-eval-di-d2-0982",
+      "minibench-l10-d2-flip-eval-di-d2-0990",
+      "minibench-l10-d2-flip-eval-di-d2-1002",
+      "minibench-l10-d2-flip-eval-di-d2-1081",
+      "minibench-l10-d2-flip-eval-di-d2-1092",
+      "minibench-l10-d2-flip-eval-di-d2-1107",
+      "minibench-l10-d2-flip-eval-di-d2-1123",
+      "minibench-l10-d2-flip-eval-di-d2-1125",
+      "minibench-l10-d2-flip-eval-di-d2-1135",
+      "minibench-l10-d2-flip-eval-di-d2-1137",
+      "minibench-l10-d2-flip-eval-di-d2-1152",
+      "minibench-l10-d2-flip-eval-di-d2-1171",
+      "minibench-l10-d2-flip-eval-di-d2-1200",
+      "minibench-l10-d2-flip-eval-di-d2-1267",
+      "minibench-l10-d2-flip-eval-di-d2-1275",
+      "minibench-l10-d2-flip-eval-di-d2-1286",
+      "minibench-l10-d2-flip-eval-di-d2-1299",
+      "minibench-l10-d3-flip-eval-di-d3-0031",
+      "minibench-l10-d3-flip-eval-di-d3-0064",
+      "minibench-l10-d3-flip-eval-di-d3-0110",
+      "minibench-l10-d3-flip-eval-di-d3-0150",
+      "minibench-l10-d3-flip-eval-di-d3-0171",
+      "minibench-l10-d3-flip-eval-di-d3-0178",
+      "minibench-l10-d3-flip-eval-di-d3-0179",
+      "minibench-l10-d3-flip-eval-di-d3-0194",
+      "minibench-l10-d3-flip-eval-di-d3-0195",
+      "minibench-l10-d3-flip-eval-di-d3-0204",
+      "minibench-l10-d3-flip-eval-di-d3-0236",
+      "minibench-l10-d3-flip-eval-di-d3-0270",
+      "minibench-l10-d3-flip-eval-di-d3-0277",
+      "minibench-l10-d3-flip-eval-di-d3-0321",
+      "minibench-l10-d3-flip-eval-di-d3-0387",
+      "minibench-l10-d3-flip-eval-di-d3-0391",
+      "minibench-l10-d3-flip-eval-di-d3-0414",
+      "minibench-l10-d3-flip-eval-di-d3-0429",
+      "minibench-l10-d3-flip-eval-di-d3-0459",
+      "minibench-l10-d3-flip-eval-di-d3-0467",
+      "minibench-l10-d3-flip-eval-di-d3-0477",
+      "minibench-l10-d3-flip-eval-di-d3-0479",
+      "minibench-l10-d3-flip-eval-di-d3-0481",
+      "minibench-l10-d3-flip-eval-di-d3-0494",
+      "minibench-l10-d3-flip-eval-di-d3-0500",
+      "minibench-l10-d3-flip-eval-di-d3-0524",
+      "minibench-l10-d3-flip-eval-di-d3-0619",
+      "minibench-l10-d3-flip-eval-di-d3-0700",
+      "minibench-l10-d3-flip-eval-di-d3-0727",
+      "minibench-l10-d3-flip-eval-di-d3-0733",
+      "minibench-l10-d3-flip-eval-di-d3-0749",
+      "minibench-l10-d3-flip-eval-di-d3-0793",
+      "minibench-l10-d3-flip-eval-di-d3-0833",
+      "minibench-l10-d3-flip-eval-di-d3-0837",
+      "minibench-l10-d3-flip-eval-di-d3-0865",
+      "minibench-l10-d3-flip-eval-di-d3-0881",
+      "minibench-l10-d3-flip-eval-di-d3-0925",
+      "minibench-l10-d3-flip-eval-di-d3-0955",
+      "minibench-l10-d3-flip-eval-di-d3-0989",
+      "minibench-l10-d3-flip-eval-di-d3-1018",
+      "minibench-l10-d3-flip-eval-di-d3-1047",
+      "minibench-l10-d3-flip-eval-di-d3-1106",
+      "minibench-l10-d3-flip-eval-di-d3-1113",
+      "minibench-l10-d3-flip-eval-di-d3-1122",
+      "minibench-l10-d3-flip-eval-di-d3-1138",
+      "minibench-l10-d3-flip-eval-di-d3-1143",
+      "minibench-l10-d3-flip-eval-di-d3-1151",
+      "minibench-l10-d3-flip-eval-di-d3-1176",
+      "minibench-l10-d3-flip-eval-di-d3-1198",
+      "minibench-l10-d3-flip-eval-di-d3-1202"
+    ]
+  },
+  "strict_flip_is_only_perturbation_metric": true
+}

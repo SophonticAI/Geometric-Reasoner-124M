@@ -1,0 +1,164 @@
+{
+  "by_level": {
+    "L1": {
+      "answer_accuracy": 0.97,
+      "answer_events": 600,
+      "correct_answers": 582,
+      "pairs": 300,
+      "parse_failures": 10,
+      "strict_flip_rate": 0.9533333333333334,
+      "strict_flips": 286
+    },
+    "L10": {
+      "answer_accuracy": 0.6866666666666666,
+      "answer_events": 600,
+      "correct_answers": 412,
+      "pairs": 300,
+      "parse_failures": 25,
+      "strict_flip_rate": 0.42,
+      "strict_flips": 126
+    },
+    "L2": {
+      "answer_accuracy": 0.9466666666666667,
+      "answer_events": 600,
+      "correct_answers": 568,
+      "pairs": 300,
+      "parse_failures": 12,
+      "strict_flip_rate": 0.9133333333333333,
+      "strict_flips": 274
+    },
+    "L3": {
+      "answer_accuracy": 0.9,
+      "answer_events": 600,
+      "correct_answers": 540,
+      "pairs": 300,
+      "parse_failures": 15,
+      "strict_flip_rate": 0.8233333333333334,
+      "strict_flips": 247
+    },
+    "L4": {
+      "answer_accuracy": 0.8283333333333334,
+      "answer_events": 600,
+      "correct_answers": 497,
+      "pairs": 300,
+      "parse_failures": 8,
+      "strict_flip_rate": 0.6833333333333333,
+      "strict_flips": 205
+    },
+    "L5": {
+      "answer_accuracy": 0.775,
+      "answer_events": 600,
+      "correct_answers": 465,
+      "pairs": 300,
+      "parse_failures": 12,
+      "strict_flip_rate": 0.5766666666666667,
+      "strict_flips": 173
+    },
+    "L6": {
+      "answer_accuracy": 0.6833333333333333,
+      "answer_events": 600,
+      "correct_answers": 410,
+      "pairs": 300,
+      "parse_failures": 6,
+      "strict_flip_rate": 0.39,
+      "strict_flips": 117
+    },
+    "L7": {
+      "answer_accuracy": 0.6833333333333333,
+      "answer_events": 600,
+      "correct_answers": 410,
+      "pairs": 300,
+      "parse_failures": 3,
+      "strict_flip_rate": 0.39666666666666667,
+      "strict_flips": 119
+    },
+    "L8": {
+      "answer_accuracy": 0.71,
+      "answer_events": 600,
+      "correct_answers": 426,
+      "pairs": 300,
+      "parse_failures": 7,
+      "strict_flip_rate": 0.43333333333333335,
+      "strict_flips": 130
+    },
+    "L9": {
+      "answer_accuracy": 0.7183333333333334,
+      "answer_events": 600,
+      "correct_answers": 431,
+      "pairs": 300,
+      "parse_failures": 8,
+      "strict_flip_rate": 0.45666666666666667,
+      "strict_flips": 137
+    }
+  },
+  "by_task_family": {
+    "C1": {
+      "answer_accuracy": 0.834,
+      "answer_events": 1000,
+      "correct_answers": 834,
+      "pairs": 500,
+      "parse_failures": 3,
+      "strict_flip_rate": 0.68,
+      "strict_flips": 340
+    },
+    "C2": {
+      "answer_accuracy": 0.798,
+      "answer_events": 1000,
+      "correct_answers": 798,
+      "pairs": 500,
+      "parse_failures": 9,
+      "strict_flip_rate": 0.61,
+      "strict_flips": 305
+    },
+    "C4": {
+      "answer_accuracy": 0.783,
+      "answer_events": 1000,
+      "correct_answers": 783,
+      "pairs": 500,
+      "parse_failures": 6,
+      "strict_flip_rate": 0.586,
+      "strict_flips": 293
+    },
+    "D1": {
+      "answer_accuracy": 0.828,
+      "answer_events": 1000,
+      "correct_answers": 828,
+      "pairs": 500,
+      "parse_failures": 4,
+      "strict_flip_rate": 0.666,
+      "strict_flips": 333
+    },
+    "D2": {
+      "answer_accuracy": 0.657,
+      "answer_events": 1000,
+      "correct_answers": 657,
+      "pairs": 500,
+      "parse_failures": 64,
+      "strict_flip_rate": 0.386,
+      "strict_flips": 193
+    },
+    "D3": {
+      "answer_accuracy": 0.841,
+      "answer_events": 1000,
+      "correct_answers": 841,
+      "pairs": 500,
+      "parse_failures": 20,
+      "strict_flip_rate": 0.7,
+      "strict_flips": 350
+    }
+  },
+  "metric": "strict_flip_rate",
+  "model_display_name": "GPT-2 with COCONUT method on MiniBench",
+  "model_id": "gpt2-coconut-expanded-124m",
+  "overall": {
+    "answer_accuracy": 0.7901666666666667,
+    "answer_events": 6000,
+    "correct_answers": 4741,
+    "pairs": 3000,
+    "parse_failures": 106,
+    "strict_flip_rate": 0.6046666666666667,
+    "strict_flips": 1814
+  },
+  "run_id": "gpt2-coconut-proof-flip-v2-20260902",
+  "schema_version": "perturbation-paradigm/CoconutConditionSummary/v1"
+}

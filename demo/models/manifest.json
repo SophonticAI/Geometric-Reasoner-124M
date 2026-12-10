@@ -1,0 +1,62 @@
+{
+  "repository": "SophonticAI/Geometric-Reasoner-124M",
+  "release_tag": "v1.0.0",
+  "curriculum_sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+  "base_model": {
+    "repository": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "model_safetensors_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "license": "MIT (upstream GPT-2 notice retained)",
+    "vanilla_model_id": "gpt2-vanilla-124m",
+    "vanilla_strict_flips": 31,
+    "pairs": 3000
+  },
+  "architecture": {
+    "family": "GPT-2",
+    "layers": 12,
+    "attention_heads": 12,
+    "embedding_width": 768,
+    "context_positions": 1024,
+    "checkpoint_vocabulary_rows": 50260,
+    "storage_dtype": "float32",
+    "note": "Source-format tensors are preserved without conversion. Model implementations and inference settings are supplied with each runtime."
+  },
+  "checkpoints": {
+    "sophontic": {
+      "model_id": "sophontic-geometric-reasoning-124m",
+      "display_name": "Sophontic Reasoner",
+      "asset": "sophontic-reasoner-phase4b-step1000.safetensors",
+      "sha256": "07ec2e4489b3bfdfaf5aa19e5b39221908ae73eae186ea2b7148fb35c78ce843",
+      "bytes": 652181176,
+      "url": "https://github.com/SophonticAI/Geometric-Reasoner-124M/releases/download/v1.0.0/sophontic-reasoner-phase4b-step1000.safetensors",
+      "runtime": "pytorch/sophontic_geometric_reasoning.py",
+      "strict_flips": 3000,
+      "pairs": 3000,
+      "checkpoint_description": "Phase 4b, step 1000; AR latent answer readout; four latent positions"
+    },
+    "coconut": {
+      "model_id": "gpt2-coconut-expanded-124m",
+      "display_name": "Foundation COCONUT",
+      "asset": "coconut-foundation-step03500.safetensors",
+      "sha256": "fc6bdc7a547c0087bdbac9ac1fd8ff3d0cc61b874d7222d0e8aa07f6d44e6c25",
+      "bytes": 654543851,
+      "url": "https://github.com/SophonticAI/Geometric-Reasoner-124M/releases/download/v1.0.0/coconut-foundation-step03500.safetensors",
+      "runtime": "mlx/runtime/coconut-curriculum/src/lr_mlx_public/cli.py",
+      "strict_flips": 1814,
+      "pairs": 3000,
+      "checkpoint_description": "Foundation control, stage1-L1-L2-resume01, step 3500"
+    },
+    "cot": {
+      "model_id": "gpt2-cot-124m",
+      "display_name": "Textual chain-of-thought, terminal",
+      "asset": "cot-terminal-step01000.safetensors",
+      "sha256": "456c96e0a376b0618279cbb1152dfe59842b052f89adace6207956c3afdbad6d",
+      "bytes": 654543851,
+      "url": "https://github.com/SophonticAI/Geometric-Reasoner-124M/releases/download/v1.0.0/cot-terminal-step01000.safetensors",
+      "runtime": "mlx/runtime/coconut-curriculum/src/lr_mlx_public/cli.py",
+      "strict_flips": 739,
+      "pairs": 3000,
+      "checkpoint_description": "Terminal stage3-L1-L10-lr-cot-v2, step 1000"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "base_tokenizer_kind": "tiktoken",
+  "base_tokenizer_name": "gpt2",
+  "base_vocab_size": 50257,
+  "eos_token_id": 50256,
+  "n_vocab": 50260,
+  "pad_token_id": 50256,
+  "special_tokens": {
+    "end_latent": "<|end-latent|>",
+    "latent": "<|latent|>",
+    "special_token_ids": {
+      "<|end-latent|>": 50259,
+      "<|latent|>": 50258,
+      "<|start-latent|>": 50257
+    },
+    "start_latent": "<|start-latent|>"
+  }
+}

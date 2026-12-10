@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sophontic.ai/schemas/perturbation-paradigm/test-curriculum-v1.schema.json",
+  "title": "Perturbation Paradigm TestCurriculum/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "curriculum_id",
+    "title",
+    "frozen_at",
+    "pair_contract",
+    "artifact",
+    "selection",
+    "counts",
+    "levels",
+    "disclosure"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "perturbation-paradigm/TestCurriculum/v1"
+    },
+    "curriculum_id": {
+      "$ref": "#/$defs/id"
+    },
+    "title": {
+      "$ref": "#/$defs/nonEmptyString"
+    },
+    "frozen_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "pair_contract": {
+      "const": "perturbation-paradigm/PairRecord/v1"
+    },
+    "artifact": {
+      "$ref": "#/$defs/artifact"
+    },
+    "selection": {
+      "$ref": "#/$defs/selection"
+    },
+    "counts": {
+      "$ref": "#/$defs/counts"
+    },
+    "levels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/level"
+      }
+    },
+    "disclosure": {
+      "$ref": "#/$defs/disclosure"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "sha256", "pair_count"],
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "^[^/\\\\]+$"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "pair_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["strategy", "seed"],
+      "properties": {
+        "strategy": {
+          "enum": ["full", "family_balanced", "uniform"]
+        },
+        "seed": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "strategy": {
+                "enum": ["family_balanced", "uniform"]
+              }
+            },
+            "required": ["strategy"]
+          },
+          "then": {
+            "properties": {
+              "seed": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "flip", "hold"],
+      "properties": {
+        "total": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "flip": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "hold": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hops_min", "hops_max", "distractors_min", "distractors_max"],
+      "properties": {
+        "hops_min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "hops_max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distractors_min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distractors_max": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "level": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level_id", "display_name", "ordinal", "difficulty", "counts", "pair_ids"],
+      "properties": {
+        "level_id": {
+          "$ref": "#/$defs/id"
+        },
+        "display_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "difficulty": {
+          "$ref": "#/$defs/difficulty"
+        },
+        "counts": {
+          "$ref": "#/$defs/counts"
+        },
+        "pair_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      }
+    },
+    "disclosure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "public_puzzles_only",
+        "contains_checkpoint_paths",
+        "contains_model_internals",
+        "contains_training_recipe"
+      ],
+      "properties": {
+        "public_puzzles_only": {
+          "const": true
+        },
+        "contains_checkpoint_paths": {
+          "const": false
+        },
+        "contains_model_internals": {
+          "const": false
+        },
+        "contains_training_recipe": {
+          "const": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+[project]
+name = "sophontic-geometric-reasoner"
+version = "1.0.0"
+description = "Sophontic's Geometric Reasoner (124M): Perturbation Paradigm counterfactual evaluation toolkit and QSD-backed heuristic-null synthetic curriculum generators"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Julian D. Michels (Sophontic Inc.)" },
+]
+dependencies = []
+
+[project.scripts]
+pp-build = "perturbation_paradigm.cli:build_main"
+pp-control = "perturbation_paradigm.cli:control_main"
+pp-demo = "perturbation_paradigm.demo:demo_main"
+pp-experiment = "perturbation_paradigm.experiment:experiment_main"
+pp-validate = "perturbation_paradigm.cli:validate_main"
+qsd-gen = "qsd_generators.cli:main"
+
+[project.optional-dependencies]
+qsd = [
+  "qsd>=0.1.0",
+]
+hf = [
+  "datasets>=4,<5",
+]
+mlx = [
+  "mlx>=0.25,<1",
+  "mlx-lm>=0.31.2,<0.32",
+]
+test = [
+  "pytest>=8,<10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "../Quantitative-Symbolic-Dynamics"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["perturbation_paradigm*", "qsd_generators*"]

@@ -1,0 +1,18 @@
+Sophontic's Geometric Reasoner (124M Monograph Series, Perturbation Paradigm & QSD Synthetic Generators)
+Copyright (c) 2025-2026 Sophontic Inc. (Julian D. Michels). All rights reserved.
+
+Manuscripts, schemas, and independently generated Sophontic data are licensed
+under CC-BY-4.0 (Section 2(b)(2): no patent or trademark rights licensed).
+Sophontic Python code, synthetic generators, evaluation tooling, and released
+fine-tuned checkpoints are licensed under the BSD 3-Clause License with Explicit
+Patent Reservation (all patent rights reserved to Sophontic Inc.; no patent
+license is granted by implication, estoppel, or otherwise). See LICENSE.
+
+Part III of LICENSE covers frozen Arena records and their exported copies.
+Earlier grants are preserved as described in ATTRIBUTION.md.
+
+The Arena viewer retains its MIT license in demo/arena/LICENSE.
+
+Third-party upstream notices for OpenAI GPT-2 (Modified MIT), autoresearch-mlx
+(MIT), and external reasoning benchmark datasets referenced by evaluation
+adapters are documented in ATTRIBUTION.md and retained in demo/models/.

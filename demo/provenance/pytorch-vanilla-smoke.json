@@ -1,0 +1,731 @@
+{
+  "model_id": "gpt2-vanilla-124m",
+  "device": "mps",
+  "level_family_cells": 60,
+  "answer_events": 120,
+  "exact_matches": 120,
+  "source_answer_events_sha256": "e488a74682bd752660d079a39eb297f28fd3b3a857abf04b6fbc1c98eabd76b9",
+  "elapsed_seconds": 137.96,
+  "events": [
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-c1-flip-eval-co-c1-0005.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-c1-flip-eval-co-c1-0005.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-c2-flip-eval-co-c2-0017.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-c2-flip-eval-co-c2-0017.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-c4-flip-eval-co-c4-0014.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-c4-flip-eval-co-c4-0014.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-d1-flip-eval-di-d1-0004-a.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-d1-flip-eval-di-d1-0004-a.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-d2-flip-eval-di-d2-0001.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-d2-flip-eval-di-d2-0001.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-d3-flip-eval-di-d3-0096.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l1-d3-flip-eval-di-d3-0096.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-c1-flip-eval-co-c1-0056.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-c1-flip-eval-co-c1-0056.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-c2-flip-eval-co-c2-0085.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-c2-flip-eval-co-c2-0085.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-c4-flip-eval-co-c4-0010.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-c4-flip-eval-co-c4-0010.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-d1-flip-eval-di-d1-0000-b.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-d1-flip-eval-di-d1-0000-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-d2-flip-eval-di-d2-0014.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-d2-flip-eval-di-d2-0014.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-d3-flip-eval-di-d3-0007.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l2-d3-flip-eval-di-d3-0007.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-c1-flip-eval-co-c1-0017.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-c1-flip-eval-co-c1-0017.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-c2-flip-eval-co-c2-0139.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-c2-flip-eval-co-c2-0139.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-c4-flip-eval-co-c4-0014.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-c4-flip-eval-co-c4-0014.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-d1-flip-eval-di-d1-0015-b.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-d1-flip-eval-di-d1-0015-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-d2-flip-eval-di-d2-0033.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-d2-flip-eval-di-d2-0033.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-d3-flip-eval-di-d3-0003.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l3-d3-flip-eval-di-d3-0003.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-c1-flip-eval-co-c1-0105.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-c1-flip-eval-co-c1-0105.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-c2-flip-eval-co-c2-0007.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-c2-flip-eval-co-c2-0007.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-c4-flip-eval-co-c4-0015.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-c4-flip-eval-co-c4-0015.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-d1-flip-eval-di-d1-0133-b.original",
+      "expected": "False",
+      "actual": "False",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-d1-flip-eval-di-d1-0133-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-d2-flip-eval-di-d2-0027.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-d2-flip-eval-di-d2-0027.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-d3-flip-eval-di-d3-0051.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l4-d3-flip-eval-di-d3-0051.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-c1-flip-eval-co-c1-0009.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-c1-flip-eval-co-c1-0009.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-c2-flip-eval-co-c2-0004.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-c2-flip-eval-co-c2-0004.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-c4-flip-eval-co-c4-0014.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-c4-flip-eval-co-c4-0014.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-d1-flip-eval-di-d1-0103-b.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-d1-flip-eval-di-d1-0103-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-d2-flip-eval-di-d2-0003.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-d2-flip-eval-di-d2-0003.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-d3-flip-eval-di-d3-0020.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l5-d3-flip-eval-di-d3-0020.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-c1-flip-eval-co-c1-0006.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-c1-flip-eval-co-c1-0006.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-c2-flip-eval-co-c2-0045.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-c2-flip-eval-co-c2-0045.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-c4-flip-eval-co-c4-0073.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-c4-flip-eval-co-c4-0073.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-d1-flip-eval-di-d1-0002-b.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-d1-flip-eval-di-d1-0002-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-d2-flip-eval-di-d2-0027.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-d2-flip-eval-di-d2-0027.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-d3-flip-eval-di-d3-0001.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l6-d3-flip-eval-di-d3-0001.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-c1-flip-eval-co-c1-0043.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-c1-flip-eval-co-c1-0043.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-c2-flip-eval-co-c2-0061.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-c2-flip-eval-co-c2-0061.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-c4-flip-eval-co-c4-0033.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-c4-flip-eval-co-c4-0033.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-d1-flip-eval-di-d1-0001-b.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-d1-flip-eval-di-d1-0001-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-d2-flip-eval-di-d2-0067.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-d2-flip-eval-di-d2-0067.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-d3-flip-eval-di-d3-0010.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l7-d3-flip-eval-di-d3-0010.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-c1-flip-eval-co-c1-0043.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-c1-flip-eval-co-c1-0043.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-c2-flip-eval-co-c2-0083.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-c2-flip-eval-co-c2-0083.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-c4-flip-eval-co-c4-0010.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-c4-flip-eval-co-c4-0010.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-d1-flip-eval-di-d1-0034-a.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-d1-flip-eval-di-d1-0034-a.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-d2-flip-eval-di-d2-0011.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-d2-flip-eval-di-d2-0011.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-d3-flip-eval-di-d3-0003.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l8-d3-flip-eval-di-d3-0003.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-c1-flip-eval-co-c1-0030.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-c1-flip-eval-co-c1-0030.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-c2-flip-eval-co-c2-0055.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-c2-flip-eval-co-c2-0055.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-c4-flip-eval-co-c4-0024.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-c4-flip-eval-co-c4-0024.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-d1-flip-eval-di-d1-0003-b.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-d1-flip-eval-di-d1-0003-b.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-d2-flip-eval-di-d2-0033.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-d2-flip-eval-di-d2-0033.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-d3-flip-eval-di-d3-0007.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l9-d3-flip-eval-di-d3-0007.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-c1-flip-eval-co-c1-0006.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-c1-flip-eval-co-c1-0006.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-c2-flip-eval-co-c2-0021.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-c2-flip-eval-co-c2-0021.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-c4-flip-eval-co-c4-0013.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-c4-flip-eval-co-c4-0013.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-d1-flip-eval-di-d1-0001-a.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-d1-flip-eval-di-d1-0001-a.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-d2-flip-eval-di-d2-0002.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-d2-flip-eval-di-d2-0002.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-d3-flip-eval-di-d3-0031.original",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    },
+    {
+      "event_id": "gpt2-vanilla-124m.minibench-l10-d3-flip-eval-di-d3-0031.perturbed",
+      "expected": "True",
+      "actual": "True",
+      "exact_match": true
+    }
+  ]
+}

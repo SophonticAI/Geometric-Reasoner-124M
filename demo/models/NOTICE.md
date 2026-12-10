@@ -1,0 +1,7 @@
+# Model and Runtime Notices
+
+The models derive from OpenAI GPT-2. The pinned upstream model is identified in [manifest.json](manifest.json), and the upstream notice is retained in [GPT2-LICENSE](GPT2-LICENSE). Its [model card](https://huggingface.co/openai-community/gpt2/tree/607a30d783dfa663caf39e06633721c8d4cfcd7e) identifies the base model license as MIT.
+
+The Sophontic training, model adaptations, and publication inference packaging are by Julian D. Michels (Sophontic Inc.). The original model adaptations, released fine-tuned checkpoints, and publication runtime code are provided under the **BSD 3-Clause License with Explicit Patent Reservation** ([LICENSE](LICENSE); all patent rights reserved to Sophontic Inc.), with upstream third-party MIT notices retained. The MLX component carries its upstream MIT notices beside the source ([mlx/THIRD_PARTY_NOTICES.md](mlx/THIRD_PARTY_NOTICES.md)). This code and model license does not change the rights in the manuscripts (`CC-BY-4.0`), external benchmark sources, or third-party assets.
+
+Please cite the relevant paper in *Sophontic's Geometric Reasoner* for the trained models and results, and Radford et al. (2019), *Language Models are Unsupervised Multitask Learners*, for GPT-2. The original COCONUT method is described by Hao et al. (2024), *Training Large Language Models to Reason in a Continuous Latent Space*; the associated references are in the manuscripts.

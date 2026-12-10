@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sophontic-lr-mlx-public"
+version = "0.1.0"
+description = "Portable MLX inference for two frozen MiniBench comparison checkpoints"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "huggingface-hub==1.7.1",
+  "mlx==0.31.1",
+  "numpy==2.4.3",
+  "safetensors==0.7.0",
+  "sentencepiece==0.2.1",
+  "tiktoken==0.12.0",
+]
+
+[project.scripts]
+lr-mlx-infer = "lr_mlx_public.cli:main"
+lr-mlx-verify = "lr_mlx_public.verify:main"
+
+[tool.setuptools]
+package-dir = {"" = "runtime/coconut-curriculum/src"}
+
+[tool.setuptools.packages.find]
+where = ["runtime/coconut-curriculum/src"]
+include = ["autoresearch_coconut*", "lr_mlx_public*"]

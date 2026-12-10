@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sophontic.ai/schemas/perturbation-paradigm/producer-answer-event-v1.schema.json",
+  "title": "Perturbation Paradigm ProducerAnswerEvent/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "curriculum_id",
+    "curriculum_sha256",
+    "pair_id",
+    "model_id",
+    "model_display_name",
+    "run_id",
+    "side",
+    "level_id",
+    "level_label",
+    "level_ordinal",
+    "task_family",
+    "expected_behavior",
+    "prompt",
+    "gold_answer",
+    "display_output",
+    "parse_status",
+    "parsed_answer",
+    "correct",
+    "gemstone_state",
+    "changed_before",
+    "changed_after",
+    "changed_occurrence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "perturbation-paradigm/ProducerAnswerEvent/v1"
+    },
+    "event_id": { "type": "string", "minLength": 1 },
+    "curriculum_id": { "type": "string", "minLength": 1 },
+    "curriculum_sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "pair_id": { "type": "string", "minLength": 1 },
+    "model_id": { "type": "string", "minLength": 1 },
+    "model_display_name": { "type": "string", "minLength": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "side": { "enum": ["original", "perturbed"] },
+    "level_id": { "type": "string", "minLength": 1 },
+    "level_label": { "type": "string", "minLength": 1 },
+    "level_ordinal": { "type": "integer", "minimum": 1 },
+    "task_family": { "type": "string", "minLength": 1 },
+    "expected_behavior": { "enum": ["flip", "hold"] },
+    "prompt": { "type": "string", "minLength": 1 },
+    "gold_answer": { "enum": ["True", "False"] },
+    "display_output": { "type": "string" },
+    "parse_status": { "enum": ["parsed", "abstained"] },
+    "parsed_answer": {
+      "type": ["string", "null"],
+      "enum": ["True", "False", null]
+    },
+    "correct": { "type": "boolean" },
+    "gemstone_state": { "enum": ["correct", "incorrect"] },
+    "changed_before": { "type": "string", "minLength": 1 },
+    "changed_after": { "type": "string", "minLength": 1 },
+    "changed_occurrence": { "type": "integer", "minimum": 0 }
+  }
+}

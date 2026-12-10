@@ -1,0 +1,14 @@
+[
+  {
+    "condition": "coconut",
+    "archived_raw_generations": 6000,
+    "exact_pair_result_matches": 3000,
+    "pair_results_sha256": "ee4f9a76bbe27c97b0ef1cdf3c44b51a124cd5d859ca4fa2f0afaf6cbad26012"
+  },
+  {
+    "condition": "cot",
+    "archived_raw_generations": 6000,
+    "exact_pair_result_matches": 3000,
+    "pair_results_sha256": "b1461046b499262895ea39bf14860c22179ef6f3c251d85ad29d8aa0ddcb3084"
+  }
+]

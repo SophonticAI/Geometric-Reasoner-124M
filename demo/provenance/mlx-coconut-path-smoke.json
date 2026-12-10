@@ -1,0 +1,11 @@
+{
+  "schema_version": "lr-mlx-public/VerificationReport/v1",
+  "models": {
+    "coconut-foundation": {
+      "events": 2,
+      "exact_raw_output_matches": 2,
+      "answer_event_prediction_matches": 2,
+      "mismatches": []
+    }
+  }
+}

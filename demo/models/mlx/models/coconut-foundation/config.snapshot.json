@@ -1,0 +1,108 @@
+{
+  "annotation_version": "1.0",
+  "answer_supervision_policy": "supervise_remaining_steps_and_answer",
+  "backend": "mlx",
+  "curriculum": {
+    "name": "minibench_demo_coconut_stage1_l1_l2",
+    "stages": [
+      {
+        "compression_factor": 1,
+        "end_step": 700,
+        "feedback_mode": "direct",
+        "latent_step_count": 0,
+        "loss_mask_is_active": false,
+        "name": "stage0_textual",
+        "replace_layer_ids": [],
+        "start_step": 0
+      },
+      {
+        "compression_factor": 1,
+        "end_step": 1400,
+        "feedback_mode": "direct",
+        "latent_step_count": 1,
+        "loss_mask_is_active": true,
+        "name": "stage1_latent1",
+        "replace_layer_ids": [
+          1
+        ],
+        "start_step": 700
+      },
+      {
+        "compression_factor": 1,
+        "end_step": 2100,
+        "feedback_mode": "direct",
+        "latent_step_count": 2,
+        "loss_mask_is_active": true,
+        "name": "stage2_latent2",
+        "replace_layer_ids": [
+          1
+        ],
+        "start_step": 1400
+      },
+      {
+        "compression_factor": 1,
+        "end_step": 2800,
+        "feedback_mode": "direct",
+        "latent_step_count": 3,
+        "loss_mask_is_active": true,
+        "name": "stage3_latent3",
+        "replace_layer_ids": [
+          1
+        ],
+        "start_step": 2100
+      },
+      {
+        "compression_factor": 1,
+        "end_step": 3500,
+        "feedback_mode": "direct",
+        "latent_step_count": 4,
+        "loss_mask_is_active": true,
+        "name": "stage4_latent4",
+        "replace_layer_ids": [
+          1
+        ],
+        "start_step": 2800
+      }
+    ],
+    "total_steps": 3500,
+    "version": 1
+  },
+  "dataset_id": "minibench_demo_coconut_stage1_l1_l2",
+  "dataset_version": "2026-08-29",
+  "description": "Matched demo control: historical LR COCONUT method, stage 1, L1-L2",
+  "device": "apple_silicon",
+  "latent_span_policy": "replace_prefix_steps_with_latent_placeholders",
+  "mode": "curriculum_supervised",
+  "model": {
+    "model_family": "gpt2",
+    "pretrained_model_id": "openai-community/gpt2",
+    "pretrained_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "seq_len": 1024
+  },
+  "phase_step": "minibench_demo_coconut_stage1_l1_l2",
+  "seed": 42,
+  "tokenizer_id": "gpt2_plus_latent_tokens",
+  "tokenizer_version": "gpt2-coconut",
+  "track": "coconut_curriculum",
+  "training": {
+    "batch_size": 16,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "c_thought": 1,
+    "checkpoint_interval": 350,
+    "checkpoint_retention_policy": "full",
+    "checkpoint_storage_budget_gib": 32.0,
+    "eval_batch_size": 4,
+    "eval_interval": 700,
+    "generation_prompt_mode": "scheduled_latent_prompt",
+    "include_special_markers": true,
+    "learning_rate": 0.0001,
+    "log_interval": 100,
+    "max_generation_examples": 0,
+    "max_new_tokens": 256,
+    "max_train_steps": 3500,
+    "max_val_examples": 60,
+    "optimizer_reset_on_stage_transition": true,
+    "weight_decay": 0.01
+  }
+}

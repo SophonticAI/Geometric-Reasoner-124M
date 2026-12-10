@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sophontic.ai/schemas/perturbation-paradigm/pair-result-v1.schema.json",
+  "title": "Perturbation Paradigm PairResult/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "curriculum_id",
+    "curriculum_sha256",
+    "run_id",
+    "model_id",
+    "pair_id",
+    "expected_behavior",
+    "original",
+    "perturbed",
+    "prediction_changed",
+    "strict_flip_success",
+    "hold_success"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "perturbation-paradigm/PairResult/v1"
+    },
+    "curriculum_id": {
+      "$ref": "#/$defs/id"
+    },
+    "curriculum_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "run_id": {
+      "$ref": "#/$defs/id"
+    },
+    "model_id": {
+      "$ref": "#/$defs/id"
+    },
+    "pair_id": {
+      "$ref": "#/$defs/id"
+    },
+    "expected_behavior": {
+      "enum": ["flip", "hold"]
+    },
+    "original": {
+      "$ref": "#/$defs/resultSide"
+    },
+    "perturbed": {
+      "$ref": "#/$defs/resultSide"
+    },
+    "prediction_changed": {
+      "type": ["boolean", "null"]
+    },
+    "strict_flip_success": {
+      "type": ["boolean", "null"]
+    },
+    "hold_success": {
+      "type": ["boolean", "null"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "expected_behavior": {
+            "const": "flip"
+          }
+        },
+        "required": ["expected_behavior"]
+      },
+      "then": {
+        "properties": {
+          "strict_flip_success": {
+            "type": "boolean"
+          },
+          "hold_success": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "strict_flip_success": {
+            "type": "null"
+          },
+          "hold_success": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "resultSide": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["display_output", "parse_status", "parsed_answer", "correct"],
+      "properties": {
+        "display_output": {
+          "type": "string"
+        },
+        "parse_status": {
+          "enum": ["parsed", "abstained"]
+        },
+        "parsed_answer": {
+          "type": ["string", "null"]
+        },
+        "correct": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "parse_status": {
+                "const": "abstained"
+              }
+            },
+            "required": ["parse_status"]
+          },
+          "then": {
+            "properties": {
+              "parsed_answer": {
+                "type": "null"
+              },
+              "correct": {
+                "const": false
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "parsed_answer": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

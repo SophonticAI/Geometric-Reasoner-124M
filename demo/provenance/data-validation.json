@@ -1,0 +1,114 @@
+{
+  "answer_events": 30000,
+  "curriculum_pairs": 3000,
+  "curriculum_sha256": "sha256:ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+  "models": {
+    "gpt2-coconut-expanded-124m": {
+      "correct_answers": 4741,
+      "pairs": 3000,
+      "parse_failures": 106,
+      "strict_flips": 1814
+    },
+    "gpt2-cot-124m": {
+      "correct_answers": 3722,
+      "pairs": 3000,
+      "parse_failures": 38,
+      "strict_flips": 739
+    },
+    "gpt2-vanilla-124m": {
+      "correct_answers": 3025,
+      "pairs": 3000,
+      "parse_failures": 0,
+      "strict_flips": 31
+    },
+    "openrouter-claude-opus-5": {
+      "correct_answers": 600,
+      "pairs": 300,
+      "parse_failures": 0,
+      "strict_flips": 300
+    },
+    "openrouter-deepseek-r1-distill-llama-70b": {
+      "correct_answers": 554,
+      "pairs": 300,
+      "parse_failures": 27,
+      "strict_flips": 255
+    },
+    "openrouter-gemini-3.1-pro-preview": {
+      "correct_answers": 600,
+      "pairs": 300,
+      "parse_failures": 0,
+      "strict_flips": 300
+    },
+    "openrouter-gpt-5.5": {
+      "correct_answers": 549,
+      "pairs": 300,
+      "parse_failures": 1,
+      "strict_flips": 249
+    },
+    "openrouter-gpt-6-astra": {
+      "correct_answers": 550,
+      "pairs": 300,
+      "parse_failures": 0,
+      "strict_flips": 250
+    },
+    "openrouter-llama-3.1-8b-instruct": {
+      "correct_answers": 336,
+      "pairs": 300,
+      "parse_failures": 0,
+      "strict_flips": 48
+    },
+    "openrouter-llama-3.3-70b-instruct": {
+      "correct_answers": 471,
+      "pairs": 300,
+      "parse_failures": 2,
+      "strict_flips": 175
+    },
+    "openrouter-ministral-8b-2512": {
+      "correct_answers": 511,
+      "pairs": 300,
+      "parse_failures": 0,
+      "strict_flips": 212
+    },
+    "openrouter-qwen-2.5-72b-instruct": {
+      "correct_answers": 571,
+      "pairs": 300,
+      "parse_failures": 0,
+      "strict_flips": 271
+    },
+    "openrouter-qwen3-8b": {
+      "correct_answers": 495,
+      "pairs": 300,
+      "parse_failures": 9,
+      "strict_flips": 207
+    },
+    "sophontic-geometric-reasoning-124m": {
+      "correct_answers": 6000,
+      "pairs": 3000,
+      "parse_failures": 0,
+      "strict_flips": 3000
+    }
+  },
+  "packets": [
+    {
+      "answer_events": 12000,
+      "packet": "vanilla-format-rescued-vs-sophontic-v9",
+      "pair_results": 6000
+    },
+    {
+      "answer_events": 6000,
+      "packet": "cot-addition-v2",
+      "pair_results": 3000
+    },
+    {
+      "answer_events": 6000,
+      "packet": "coconut-condition-v1",
+      "pair_results": 3000
+    },
+    {
+      "answer_events": 6000,
+      "packet": "api-scale-l10-v2",
+      "pair_results": 3000
+    }
+  ],
+  "pair_results": 15000
+}

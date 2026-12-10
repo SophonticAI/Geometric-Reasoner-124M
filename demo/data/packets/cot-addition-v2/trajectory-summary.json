@@ -1,0 +1,542 @@
+{
+  "checkpoints": [
+    {
+      "by_level": {
+        "L1": {
+          "pairs": 300,
+          "strict_flip_rate": 0.4633333333333333,
+          "strict_flips": 139
+        },
+        "L10": {
+          "pairs": 300,
+          "strict_flip_rate": 0.3,
+          "strict_flips": 90
+        },
+        "L2": {
+          "pairs": 300,
+          "strict_flip_rate": 0.4033333333333333,
+          "strict_flips": 121
+        },
+        "L3": {
+          "pairs": 300,
+          "strict_flip_rate": 0.3933333333333333,
+          "strict_flips": 118
+        },
+        "L4": {
+          "pairs": 300,
+          "strict_flip_rate": 0.3233333333333333,
+          "strict_flips": 97
+        },
+        "L5": {
+          "pairs": 300,
+          "strict_flip_rate": 0.38,
+          "strict_flips": 114
+        },
+        "L6": {
+          "pairs": 300,
+          "strict_flip_rate": 0.4166666666666667,
+          "strict_flips": 125
+        },
+        "L7": {
+          "pairs": 300,
+          "strict_flip_rate": 0.41,
+          "strict_flips": 123
+        },
+        "L8": {
+          "pairs": 300,
+          "strict_flip_rate": 0.3433333333333333,
+          "strict_flips": 103
+        },
+        "L9": {
+          "pairs": 300,
+          "strict_flip_rate": 0.36666666666666664,
+          "strict_flips": 110
+        }
+      },
+      "by_task": {
+        "C1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.378,
+          "strict_flips": 189
+        },
+        "C2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.412,
+          "strict_flips": 206
+        },
+        "C4": {
+          "pairs": 500,
+          "strict_flip_rate": 0.582,
+          "strict_flips": 291
+        },
+        "D1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.408,
+          "strict_flips": 204
+        },
+        "D2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.082,
+          "strict_flips": 41
+        },
+        "D3": {
+          "pairs": 500,
+          "strict_flip_rate": 0.418,
+          "strict_flips": 209
+        }
+      },
+      "metrics": {
+        "pairs": 3000,
+        "strict_flip_rate": 0.38,
+        "strict_flips": 1140
+      },
+      "run_id": "gpt2-cot-stage3-step250-proof-flip-v2-20260830",
+      "source_summary_sha256": "sha256:cbafb588ce4f8576c269e7222e8e65ac37599661fde5325873989ac7e7ff2493",
+      "training_step": 250
+    },
+    {
+      "by_level": {
+        "L1": {
+          "pairs": 300,
+          "strict_flip_rate": 0.23,
+          "strict_flips": 69
+        },
+        "L10": {
+          "pairs": 300,
+          "strict_flip_rate": 0.22333333333333333,
+          "strict_flips": 67
+        },
+        "L2": {
+          "pairs": 300,
+          "strict_flip_rate": 0.3333333333333333,
+          "strict_flips": 100
+        },
+        "L3": {
+          "pairs": 300,
+          "strict_flip_rate": 0.23,
+          "strict_flips": 69
+        },
+        "L4": {
+          "pairs": 300,
+          "strict_flip_rate": 0.21333333333333335,
+          "strict_flips": 64
+        },
+        "L5": {
+          "pairs": 300,
+          "strict_flip_rate": 0.27666666666666667,
+          "strict_flips": 83
+        },
+        "L6": {
+          "pairs": 300,
+          "strict_flip_rate": 0.25333333333333335,
+          "strict_flips": 76
+        },
+        "L7": {
+          "pairs": 300,
+          "strict_flip_rate": 0.24666666666666667,
+          "strict_flips": 74
+        },
+        "L8": {
+          "pairs": 300,
+          "strict_flip_rate": 0.2,
+          "strict_flips": 60
+        },
+        "L9": {
+          "pairs": 300,
+          "strict_flip_rate": 0.20666666666666667,
+          "strict_flips": 62
+        }
+      },
+      "by_task": {
+        "C1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.396,
+          "strict_flips": 198
+        },
+        "C2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.472,
+          "strict_flips": 236
+        },
+        "C4": {
+          "pairs": 500,
+          "strict_flip_rate": 0.124,
+          "strict_flips": 62
+        },
+        "D1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.228,
+          "strict_flips": 114
+        },
+        "D2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.072,
+          "strict_flips": 36
+        },
+        "D3": {
+          "pairs": 500,
+          "strict_flip_rate": 0.156,
+          "strict_flips": 78
+        }
+      },
+      "metrics": {
+        "pairs": 3000,
+        "strict_flip_rate": 0.24133333333333334,
+        "strict_flips": 724
+      },
+      "run_id": "gpt2-cot-stage3-step500-proof-flip-v2-20260830",
+      "source_summary_sha256": "sha256:e647e3a7c46850fc5464388ae3e83a284c13d84adecfdd58a27a93aa69f0ce5f",
+      "training_step": 500
+    },
+    {
+      "by_level": {
+        "L1": {
+          "pairs": 300,
+          "strict_flip_rate": 0.3,
+          "strict_flips": 90
+        },
+        "L10": {
+          "pairs": 300,
+          "strict_flip_rate": 0.39,
+          "strict_flips": 117
+        },
+        "L2": {
+          "pairs": 300,
+          "strict_flip_rate": 0.32,
+          "strict_flips": 96
+        },
+        "L3": {
+          "pairs": 300,
+          "strict_flip_rate": 0.39666666666666667,
+          "strict_flips": 119
+        },
+        "L4": {
+          "pairs": 300,
+          "strict_flip_rate": 0.44,
+          "strict_flips": 132
+        },
+        "L5": {
+          "pairs": 300,
+          "strict_flip_rate": 0.48,
+          "strict_flips": 144
+        },
+        "L6": {
+          "pairs": 300,
+          "strict_flip_rate": 0.44,
+          "strict_flips": 132
+        },
+        "L7": {
+          "pairs": 300,
+          "strict_flip_rate": 0.48,
+          "strict_flips": 144
+        },
+        "L8": {
+          "pairs": 300,
+          "strict_flip_rate": 0.4633333333333333,
+          "strict_flips": 139
+        },
+        "L9": {
+          "pairs": 300,
+          "strict_flip_rate": 0.46,
+          "strict_flips": 138
+        }
+      },
+      "by_task": {
+        "C1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.658,
+          "strict_flips": 329
+        },
+        "C2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.728,
+          "strict_flips": 364
+        },
+        "C4": {
+          "pairs": 500,
+          "strict_flip_rate": 0.0,
+          "strict_flips": 0
+        },
+        "D1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.596,
+          "strict_flips": 298
+        },
+        "D2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.068,
+          "strict_flips": 34
+        },
+        "D3": {
+          "pairs": 500,
+          "strict_flip_rate": 0.452,
+          "strict_flips": 226
+        }
+      },
+      "metrics": {
+        "pairs": 3000,
+        "strict_flip_rate": 0.417,
+        "strict_flips": 1251
+      },
+      "run_id": "gpt2-cot-stage3-step750-proof-flip-v2-20260830",
+      "source_summary_sha256": "sha256:d350523820aff86a46c4342d37f27c798b789b6ef3e35d26623b47eb8d3eea37",
+      "training_step": 750
+    },
+    {
+      "by_level": {
+        "L1": {
+          "pairs": 300,
+          "strict_flip_rate": 0.25,
+          "strict_flips": 75
+        },
+        "L10": {
+          "pairs": 300,
+          "strict_flip_rate": 0.2733333333333333,
+          "strict_flips": 82
+        },
+        "L2": {
+          "pairs": 300,
+          "strict_flip_rate": 0.22,
+          "strict_flips": 66
+        },
+        "L3": {
+          "pairs": 300,
+          "strict_flip_rate": 0.22333333333333333,
+          "strict_flips": 67
+        },
+        "L4": {
+          "pairs": 300,
+          "strict_flip_rate": 0.22333333333333333,
+          "strict_flips": 67
+        },
+        "L5": {
+          "pairs": 300,
+          "strict_flip_rate": 0.15333333333333332,
+          "strict_flips": 46
+        },
+        "L6": {
+          "pairs": 300,
+          "strict_flip_rate": 0.23333333333333334,
+          "strict_flips": 70
+        },
+        "L7": {
+          "pairs": 300,
+          "strict_flip_rate": 0.25333333333333335,
+          "strict_flips": 76
+        },
+        "L8": {
+          "pairs": 300,
+          "strict_flip_rate": 0.32,
+          "strict_flips": 96
+        },
+        "L9": {
+          "pairs": 300,
+          "strict_flip_rate": 0.31333333333333335,
+          "strict_flips": 94
+        }
+      },
+      "by_task": {
+        "C1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.426,
+          "strict_flips": 213
+        },
+        "C2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.446,
+          "strict_flips": 223
+        },
+        "C4": {
+          "pairs": 500,
+          "strict_flip_rate": 0.0,
+          "strict_flips": 0
+        },
+        "D1": {
+          "pairs": 500,
+          "strict_flip_rate": 0.38,
+          "strict_flips": 190
+        },
+        "D2": {
+          "pairs": 500,
+          "strict_flip_rate": 0.032,
+          "strict_flips": 16
+        },
+        "D3": {
+          "pairs": 500,
+          "strict_flip_rate": 0.194,
+          "strict_flips": 97
+        }
+      },
+      "metrics": {
+        "pairs": 3000,
+        "strict_flip_rate": 0.24633333333333332,
+        "strict_flips": 739
+      },
+      "run_id": "gpt2-cot-stage3-step1000-proof-flip-v2-20260830",
+      "source_summary_sha256": "sha256:c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4",
+      "training_step": 1000
+    }
+  ],
+  "curriculum_sha256": "sha256:ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+  "earliest_to_terminal": {
+    "declining_tasks": [
+      "C4",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "improving_tasks": [
+      "C1",
+      "C2"
+    ],
+    "interpretation": "From update 250 to 1,000, the strict-flip rate increased on C1 and C2 and decreased on C4, D1, D2 and D3.",
+    "task_deltas": {
+      "C1": {
+        "earliest_strict_flips": 189,
+        "strict_flip_delta": 0.04799999999999999,
+        "terminal_strict_flips": 213
+      },
+      "C2": {
+        "earliest_strict_flips": 206,
+        "strict_flip_delta": 0.03400000000000003,
+        "terminal_strict_flips": 223
+      },
+      "C4": {
+        "earliest_strict_flips": 291,
+        "strict_flip_delta": -0.582,
+        "terminal_strict_flips": 0
+      },
+      "D1": {
+        "earliest_strict_flips": 204,
+        "strict_flip_delta": -0.02799999999999997,
+        "terminal_strict_flips": 190
+      },
+      "D2": {
+        "earliest_strict_flips": 41,
+        "strict_flip_delta": -0.05,
+        "terminal_strict_flips": 16
+      },
+      "D3": {
+        "earliest_strict_flips": 209,
+        "strict_flip_delta": -0.22399999999999998,
+        "terminal_strict_flips": 97
+      }
+    }
+  },
+  "family_retained_peaks": {
+    "C1": {
+      "strict_flip_rate": 0.658,
+      "strict_flips": 329,
+      "training_step": 750
+    },
+    "C2": {
+      "strict_flip_rate": 0.728,
+      "strict_flips": 364,
+      "training_step": 750
+    },
+    "C4": {
+      "strict_flip_rate": 0.582,
+      "strict_flips": 291,
+      "training_step": 250
+    },
+    "D1": {
+      "strict_flip_rate": 0.596,
+      "strict_flips": 298,
+      "training_step": 750
+    },
+    "D2": {
+      "strict_flip_rate": 0.082,
+      "strict_flips": 41,
+      "training_step": 250
+    },
+    "D3": {
+      "strict_flip_rate": 0.452,
+      "strict_flips": 226,
+      "training_step": 750
+    }
+  },
+  "metric": "strict_flip_rate",
+  "model_id": "gpt2-cot-124m",
+  "overall_peak_to_terminal": {
+    "active_task_families_at_peak": [
+      "C1",
+      "C2",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "c4_remained_at_zero": true,
+    "every_active_task_family_declined": true,
+    "interpretation": "From update 750 to 1,000, all five families with nonzero scores declined. C4 stayed at zero.",
+    "task_deltas": {
+      "C1": -0.23200000000000004,
+      "C2": -0.282,
+      "C4": 0.0,
+      "D1": -0.21599999999999997,
+      "D2": -0.036000000000000004,
+      "D3": -0.258
+    }
+  },
+  "peak_retained_checkpoint": {
+    "pairs": 3000,
+    "strict_flip_rate": 0.417,
+    "strict_flips": 1251,
+    "training_step": 750
+  },
+  "peak_to_terminal": {
+    "strict_flip_delta": -0.17066666666666666,
+    "strict_flip_pair_delta": -512
+  },
+  "public_disclosure_boundary": "Results only. Protected Sophontic implementation details are not included.",
+  "schema_version": "perturbation-paradigm/CoTTrajectorySummary/v1",
+  "sophontic_results_level_contrast": {
+    "current_l1_l10_pairs": 3000,
+    "current_l1_l10_strict_flip_rate": 1.0,
+    "current_l1_l10_strict_flips": 3000,
+    "historical_results_level_interpretation": "The Sophontic endpoint scored 3,000 of 3,000 on the same puzzles. Identifying which training choices caused the difference would require a controlled comparison."
+  },
+  "task_specific_interference": {
+    "c4_examples_seen_between_its_peak_and_the_overall_peak": 1366,
+    "c4_rate_at_overall_peak": 0.0,
+    "c4_retained_peak": {
+      "strict_flip_rate": 0.582,
+      "strict_flips": 291,
+      "training_step": 250
+    },
+    "interpretation": "C4 fell from 291 of 500 to zero between updates 250 and 750 while C1, C2, D1 and D3 improved. This pattern is consistent with cross-task interference. Its cause was not isolated.",
+    "tasks_improving_while_c4_was_lost": [
+      "C1",
+      "C2",
+      "D1",
+      "D3"
+    ]
+  },
+  "training_regimen": {
+    "description": "One fixed shuffled L1-L10 pool across all four retained Stage 3 checkpoints.",
+    "distinct_examples": true,
+    "every_checkpoint_window_contains_every_task_and_level": true,
+    "examples_consumed": 16000,
+    "levels": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "L9",
+      "L10"
+    ],
+    "source_audit_sha256": "sha256:bb7c060054adf8ff51770422656b8dd4c110ce686ba9125f07b472783183acfd",
+    "stage_transitions": 0,
+    "task_families": [
+      "C1",
+      "C2",
+      "C4",
+      "D1",
+      "D2",
+      "D3"
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "source": "Portable MLX package prepared by the Perturbation Paradigm Demo lane on 2026-11-15",
+  "adaptations": [
+    "CLI preloads the packaged model/tokenizer modules before the frozen evaluator import probe, keeping HOME unchanged.",
+    "Config snapshots omit absolute private training and validation paths.",
+    "Checkpoint tensors are supplied as separate GitHub release assets.",
+    "Public defaults locate root-downloaded release weights; the CLI validates the exact pinned GPT-2 snapshot before creating an offline cache.",
+    "Verifier supports explicit checkpoint/base paths and writes a report only when requested.",
+    "Unused checkpoint-retention, promotion, telemetry, and text-metric administration modules are excluded; inference source and its import dependencies are retained.",
+    "The original Apache license is retained in demo/prior-notices. This edition supplies separate terms for Sophontic contributions."
+  ],
+  "files": [
+    {
+      "source": "LICENSE-APACHE-2.0",
+      "source_sha256": "37f6b7d766eb6791edb89211111a48e3e12ff5cb06578299019bb009fd5be44c",
+      "path": "demo/prior-notices/Apache-2.0.txt",
+      "packaged_sha256": "37f6b7d766eb6791edb89211111a48e3e12ff5cb06578299019bb009fd5be44c"
+    },
+    {
+      "source": "LICENSE-MIT-AUTORESEARCH",
+      "source_sha256": "a1421f410211399326fe068cb5b85e4d70efc1b603dfa71b60c2aa73d058e216",
+      "path": "demo/models/mlx/LICENSE-MIT-AUTORESEARCH",
+      "packaged_sha256": "a1421f410211399326fe068cb5b85e4d70efc1b603dfa71b60c2aa73d058e216"
+    },
+    {
+      "source": "LICENSE-MIT-GPT2",
+      "source_sha256": "b4d1447e5c98c17d970480c1ccaa46c659f8eda97b017339bfe202c95b88275a",
+      "path": "demo/models/mlx/LICENSE-MIT-GPT2",
+      "packaged_sha256": "b4d1447e5c98c17d970480c1ccaa46c659f8eda97b017339bfe202c95b88275a"
+    },
+    {
+      "source": "THIRD_PARTY_NOTICES.md",
+      "source_sha256": "e5665150a8028f27837deb04f8fcc12ec4508ae3291a615a43b9736987d503c8",
+      "path": "demo/models/mlx/THIRD_PARTY_NOTICES.md",
+      "packaged_sha256": "20f8bc74c07a4c750cc711674178868eef6c2dff05ff3792752e21631de7dcdc"
+    },
+    {
+      "source": "evaluator/eval_mini.py",
+      "source_sha256": "754a58056740c6a8a7f79f2bb4145eab5f4378f2bc6478bfdc658b561fd5fa77",
+      "path": "demo/models/mlx/evaluator/eval_mini.py",
+      "packaged_sha256": "754a58056740c6a8a7f79f2bb4145eab5f4378f2bc6478bfdc658b561fd5fa77",
+      "archive_source": "demo/private/runtime/historical-minibench-eval/eval_mini.py",
+      "archive_source_sha256": "754a58056740c6a8a7f79f2bb4145eab5f4378f2bc6478bfdc658b561fd5fa77"
+    },
+    {
+      "source": "evaluator/eval_mini_cache_bounded.py",
+      "source_sha256": "33812ca7eaad31213c6aa92fcc0e053506044e7e2d0b6b4e7b41c740f37a9d76",
+      "path": "demo/models/mlx/evaluator/eval_mini_cache_bounded.py",
+      "packaged_sha256": "33812ca7eaad31213c6aa92fcc0e053506044e7e2d0b6b4e7b41c740f37a9d76",
+      "archive_source": "demo/private/runtime/historical-minibench-eval/eval_mini_cache_bounded.py",
+      "archive_source_sha256": "33812ca7eaad31213c6aa92fcc0e053506044e7e2d0b6b4e7b41c740f37a9d76"
+    },
+    {
+      "source": "evaluator/eval_mini_frozen.py",
+      "source_sha256": "6005cfe88c745aceb286deab7cca0358b5928e5e64db77248e867ea9c079edb0",
+      "path": "demo/models/mlx/evaluator/eval_mini_frozen.py",
+      "packaged_sha256": "7996c1128d347467154def524db56ce56da1abb9f00fcd5de2b5551b1c35d0c4",
+      "archive_source": "demo/private/runtime/historical-minibench-eval/eval_mini_frozen.py",
+      "archive_source_sha256": "6005cfe88c745aceb286deab7cca0358b5928e5e64db77248e867ea9c079edb0"
+    },
+    {
+      "source": "evaluator/score.py",
+      "source_sha256": "dbcf489e31ef7bad755bed56d2b3f9a691662692bb0e31501abc6d35e61b71a3",
+      "path": "demo/models/mlx/evaluator/score.py",
+      "packaged_sha256": "dbcf489e31ef7bad755bed56d2b3f9a691662692bb0e31501abc6d35e61b71a3",
+      "archive_source": "demo/private/runtime/historical-minibench-eval/score.py",
+      "archive_source_sha256": "dbcf489e31ef7bad755bed56d2b3f9a691662692bb0e31501abc6d35e61b71a3"
+    },
+    {
+      "source": "fixtures/expected/coconut-foundation.answer-events.jsonl",
+      "source_sha256": "fdb6f429fbed854a42b06bd384df22fa8b673095188f2dd237cd1dfd20596d91",
+      "path": "demo/models/mlx/fixtures/expected/coconut-foundation.answer-events.jsonl",
+      "packaged_sha256": "fdb6f429fbed854a42b06bd384df22fa8b673095188f2dd237cd1dfd20596d91"
+    },
+    {
+      "source": "fixtures/expected/coconut-foundation.raw.jsonl",
+      "source_sha256": "4c815e9565a6e834b3ee64828b6b259f4b0dd9384cef3b101f1a44e9d968300c",
+      "path": "demo/models/mlx/fixtures/expected/coconut-foundation.raw.jsonl",
+      "packaged_sha256": "4c815e9565a6e834b3ee64828b6b259f4b0dd9384cef3b101f1a44e9d968300c"
+    },
+    {
+      "source": "fixtures/expected/cot-terminal.answer-events.jsonl",
+      "source_sha256": "0aa89cbe3f15fab039b34a2b2b9f5650b1af39d20738fcba30dc097bf4db0329",
+      "path": "demo/models/mlx/fixtures/expected/cot-terminal.answer-events.jsonl",
+      "packaged_sha256": "0aa89cbe3f15fab039b34a2b2b9f5650b1af39d20738fcba30dc097bf4db0329"
+    },
+    {
+      "source": "fixtures/expected/cot-terminal.raw.jsonl",
+      "source_sha256": "f56845345c31fd4cf4dae0642ef66d10fe1ebecb58623ff12c72f462064c69ca",
+      "path": "demo/models/mlx/fixtures/expected/cot-terminal.raw.jsonl",
+      "packaged_sha256": "f56845345c31fd4cf4dae0642ef66d10fe1ebecb58623ff12c72f462064c69ca"
+    },
+    {
+      "source": "fixtures/representative-60-pairs.index.jsonl",
+      "source_sha256": "11c2774afbb1d37a966ab1498b557659491cc558fff32b2bd775b8c57b92c125",
+      "path": "demo/models/mlx/fixtures/representative-60-pairs.index.jsonl",
+      "packaged_sha256": "11c2774afbb1d37a966ab1498b557659491cc558fff32b2bd775b8c57b92c125"
+    },
+    {
+      "source": "fixtures/representative-60-pairs.input.jsonl",
+      "source_sha256": "0122d7ee8b5015e27436120630a7de250e8ee3120c5eda680c6bfb139117e7db",
+      "path": "demo/models/mlx/fixtures/representative-60-pairs.input.jsonl",
+      "packaged_sha256": "0122d7ee8b5015e27436120630a7de250e8ee3120c5eda680c6bfb139117e7db"
+    },
+    {
+      "source": "models/coconut-foundation/config.snapshot.json",
+      "source_sha256": "029aeb38ff6dc8995773999ae9e01503682c33ea9fa11de98002bdb0e1d34db5",
+      "path": "demo/models/mlx/models/coconut-foundation/config.snapshot.json",
+      "packaged_sha256": "9c63ec759bb65d57c252b13feb68084f9d74598d34816a88460469ca74140eb4",
+      "archive_source": "demo/private/control-runs/gpt2-coconut-expanded-124m/stage1-L1-L2-resume01/config.snapshot.json",
+      "archive_source_sha256": "029aeb38ff6dc8995773999ae9e01503682c33ea9fa11de98002bdb0e1d34db5"
+    },
+    {
+      "source": "models/coconut-foundation/result-summary.json",
+      "source_sha256": "066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0",
+      "path": "demo/models/mlx/models/coconut-foundation/result-summary.json",
+      "packaged_sha256": "066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0",
+      "archive_source": "demo/packets/kacper-coconut-condition-v1/result-summary.json",
+      "archive_source_sha256": "066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0"
+    },
+    {
+      "source": "models/coconut-foundation/tokenizer.snapshot.json",
+      "source_sha256": "37ecae8a326903844766eb9eded2422ddf1dcd3c03a48c1732483acd7558fee6",
+      "path": "demo/models/mlx/models/coconut-foundation/tokenizer.snapshot.json",
+      "packaged_sha256": "37ecae8a326903844766eb9eded2422ddf1dcd3c03a48c1732483acd7558fee6",
+      "archive_source": "demo/private/control-runs/gpt2-coconut-expanded-124m/stage1-L1-L2-resume01/tokenizer.snapshot.json",
+      "archive_source_sha256": "37ecae8a326903844766eb9eded2422ddf1dcd3c03a48c1732483acd7558fee6"
+    },
+    {
+      "source": "models/cot-terminal/config.snapshot.json",
+      "source_sha256": "8d73f1230b19d8613902c052b11414879ee1976626bc96479fa48e91fce0d538",
+      "path": "demo/models/mlx/models/cot-terminal/config.snapshot.json",
+      "packaged_sha256": "4ce7f79adcaced27dab41430be998094ef4a0d73581b9d55aa298f7ece336243",
+      "archive_source": "demo/private/control-runs/gpt2-cot-124m/stage3-L1-L10-lr-cot-v2/config.snapshot.json",
+      "archive_source_sha256": "8d73f1230b19d8613902c052b11414879ee1976626bc96479fa48e91fce0d538"
+    },
+    {
+      "source": "models/cot-terminal/result-summary.json",
+      "source_sha256": "c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4",
+      "path": "demo/models/mlx/models/cot-terminal/result-summary.json",
+      "packaged_sha256": "c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4",
+      "archive_source": "demo/packets/kacper-cot-addition-v2/result-summary.json",
+      "archive_source_sha256": "c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4"
+    },
+    {
+      "source": "models/cot-terminal/tokenizer.snapshot.json",
+      "source_sha256": "37ecae8a326903844766eb9eded2422ddf1dcd3c03a48c1732483acd7558fee6",
+      "path": "demo/models/mlx/models/cot-terminal/tokenizer.snapshot.json",
+      "packaged_sha256": "37ecae8a326903844766eb9eded2422ddf1dcd3c03a48c1732483acd7558fee6",
+      "archive_source": "demo/private/control-runs/gpt2-cot-124m/stage3-L1-L10-lr-cot-v2/tokenizer.snapshot.json",
+      "archive_source_sha256": "37ecae8a326903844766eb9eded2422ddf1dcd3c03a48c1732483acd7558fee6"
+    },
+    {
+      "source": "pyproject.toml",
+      "source_sha256": "009edbef8f6617844734fb13b10650c076951f2f395a5030a0c8adfa39ae280e",
+      "path": "demo/models/mlx/pyproject.toml",
+      "packaged_sha256": "9b381e3d2889a7b9070c07605447ab4fb474e3bab9a2ea09cd1228da0c954f08"
+    },
+    {
+      "source": "requirements.lock.txt",
+      "source_sha256": "4ecaf9ec2ade44a9dbe62e9de2b934178b377b3166aa4edf6767f8db38638595",
+      "path": "demo/models/mlx/requirements.lock.txt",
+      "packaged_sha256": "5be8b98ad7ca2e1db11bf7750aa7c7bf53a846067f5f813a688d4b71c461e487"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/__init__.py",
+      "source_sha256": "70440dfbca614c4daad615fd3bb88df5ca3c97711cd49932a930efcc1fa75db0",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/__init__.py",
+      "packaged_sha256": "70440dfbca614c4daad615fd3bb88df5ca3c97711cd49932a930efcc1fa75db0",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/__init__.py",
+      "archive_source_sha256": "70440dfbca614c4daad615fd3bb88df5ca3c97711cd49932a930efcc1fa75db0"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/curriculum.py",
+      "source_sha256": "f2a18ff4ac629ccbfe45544e1d0a93099aa1b01be1cdbdb35db52687fd822640",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/curriculum.py",
+      "packaged_sha256": "f2a18ff4ac629ccbfe45544e1d0a93099aa1b01be1cdbdb35db52687fd822640",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/curriculum.py",
+      "archive_source_sha256": "f2a18ff4ac629ccbfe45544e1d0a93099aa1b01be1cdbdb35db52687fd822640"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/data.py",
+      "source_sha256": "ff70386e029b2c9be87d319323c13253467e730bba7354ee8afde806cf30eef5",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/data.py",
+      "packaged_sha256": "ff70386e029b2c9be87d319323c13253467e730bba7354ee8afde806cf30eef5",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/data.py",
+      "archive_source_sha256": "ff70386e029b2c9be87d319323c13253467e730bba7354ee8afde806cf30eef5"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/manifests.py",
+      "source_sha256": "61f71a78f6582d99a2145ac1fc13200d34b75de20903bfd3a5c9379760da44df",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/manifests.py",
+      "packaged_sha256": "61f71a78f6582d99a2145ac1fc13200d34b75de20903bfd3a5c9379760da44df",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/manifests.py",
+      "archive_source_sha256": "61f71a78f6582d99a2145ac1fc13200d34b75de20903bfd3a5c9379760da44df"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/model.py",
+      "source_sha256": "1e659f1e05eab590ad4d3b0c0b3147530ae4b7243e0328acf14c38ef0043ab44",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/model.py",
+      "packaged_sha256": "1e659f1e05eab590ad4d3b0c0b3147530ae4b7243e0328acf14c38ef0043ab44",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/model.py",
+      "archive_source_sha256": "1e659f1e05eab590ad4d3b0c0b3147530ae4b7243e0328acf14c38ef0043ab44"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/pretrained_gpt2.py",
+      "source_sha256": "2721c5fa65907db06574c22ec6f58c17adc94143283b62bfd704cbd5f22d2499",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/pretrained_gpt2.py",
+      "packaged_sha256": "2721c5fa65907db06574c22ec6f58c17adc94143283b62bfd704cbd5f22d2499",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/pretrained_gpt2.py",
+      "archive_source_sha256": "2721c5fa65907db06574c22ec6f58c17adc94143283b62bfd704cbd5f22d2499"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/pretrained_mistral.py",
+      "source_sha256": "e1e069f07010fb475e526b2a9fcc66bd97268252b021f836e45d95e877034e97",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/pretrained_mistral.py",
+      "packaged_sha256": "e1e069f07010fb475e526b2a9fcc66bd97268252b021f836e45d95e877034e97",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/pretrained_mistral.py",
+      "archive_source_sha256": "e1e069f07010fb475e526b2a9fcc66bd97268252b021f836e45d95e877034e97"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/supervised.py",
+      "source_sha256": "c4bda9c4ae9770dc7a94e8330182862060be86edfa21fcabaf1a6ad76ac894c5",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/supervised.py",
+      "packaged_sha256": "c4bda9c4ae9770dc7a94e8330182862060be86edfa21fcabaf1a6ad76ac894c5",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/supervised.py",
+      "archive_source_sha256": "c4bda9c4ae9770dc7a94e8330182862060be86edfa21fcabaf1a6ad76ac894c5"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/tokenizer.py",
+      "source_sha256": "5f5c080e9113016f2ee6eb8d8e43067a297caccb702d4d0c01f8724b6b418a07",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/tokenizer.py",
+      "packaged_sha256": "5f5c080e9113016f2ee6eb8d8e43067a297caccb702d4d0c01f8724b6b418a07",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/tokenizer.py",
+      "archive_source_sha256": "5f5c080e9113016f2ee6eb8d8e43067a297caccb702d4d0c01f8724b6b418a07"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/lr_mlx_public/__init__.py",
+      "source_sha256": "d5ca6d8feb2349da8cbf4e689dc7dee670d84cba24024a2d4811fc4376b99e79",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/lr_mlx_public/__init__.py",
+      "packaged_sha256": "647f6ada62c7afe4f7f55be320aba087015871001260a26ab86325485ea0a39a"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/lr_mlx_public/cli.py",
+      "source_sha256": "70807d975cb94c0decfa15e7e7dafe719bedf0d50dec16bf82f169c8f716a912",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/lr_mlx_public/cli.py",
+      "packaged_sha256": "4690e2fdf0786439f6e82aea7d284641ba637a4d246713f63f4406bebe64b29a"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/lr_mlx_public/verify.py",
+      "source_sha256": "9d5c077ecfb60cc2950f7aecf342eaf35c0281cf6f211d02d670f7fdd9c350d3",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/lr_mlx_public/verify.py",
+      "packaged_sha256": "572ec0d34e66f7c6fd61d019c7da220b68008449dd80f501ef19a93492335550"
+    },
+    {
+      "source": "tools/build_representative_fixture.py",
+      "source_sha256": "58248a88c71db8a19995baac3fa4fe386a38dae2670fab1e70ca22b14136606b",
+      "path": "demo/models/mlx/tools/build_representative_fixture.py",
+      "packaged_sha256": "e4a4567a9c6e1f58fa8d36c7989555056d1a43cb1e4a1e29be37ebb102c356e1"
+    },
+    {
+      "source": "runtime/coconut-curriculum/src/autoresearch_coconut/track_time.py",
+      "source_sha256": "6fe306da0aff5a79318ca3902382c6f19624cdb4697647e53f7ca75b9d749e7f",
+      "path": "demo/models/mlx/runtime/coconut-curriculum/src/autoresearch_coconut/track_time.py",
+      "packaged_sha256": "6fe306da0aff5a79318ca3902382c6f19624cdb4697647e53f7ca75b9d749e7f",
+      "archive_source": "demo/private/runtime/autoresearch-mlx-paper6/tracks/coconut-curriculum/src/autoresearch_coconut/track_time.py",
+      "archive_source_sha256": "6fe306da0aff5a79318ca3902382c6f19624cdb4697647e53f7ca75b9d749e7f"
+    }
+  ],
+  "runtime_source": {
+    "repository": "https://github.com/JDMPHD/autoresearch",
+    "upstream": "https://github.com/trevin-creator/autoresearch-mlx",
+    "frozen_commit": "35852beddc24f601c6100dfe9b60da3a920c2f63"
+  },
+  "frozen_evaluator_sha256": "6005cfe88c745aceb286deab7cca0358b5928e5e64db77248e867ea9c079edb0"
+}

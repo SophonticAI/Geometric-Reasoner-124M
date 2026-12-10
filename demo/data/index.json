@@ -1,0 +1,266 @@
+{
+  "curriculum": "curriculum/test-curriculum.jsonl",
+  "curriculum_sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+  "packets": [
+    {
+      "name": "vanilla-format-rescued-vs-sophontic-v9",
+      "files": {
+        "A_FAIR_CHECK_FOR_VANILLA.md": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/A_FAIR_CHECK_FOR_VANILLA.md",
+          "sha256": "a712b22556c66c481ddf890a04539781b46cbebc8c521b458c10bd87ea21fea1",
+          "bytes": 739
+        },
+        "README.md": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/README.md",
+          "sha256": "15b115000046699f88e4eff492db9faad402c11647f0c88897dd40e3ffbc64d0",
+          "bytes": 1993
+        },
+        "SHA256SUMS.txt": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/SHA256SUMS.txt",
+          "sha256": "87850a2317cff03665d5508f73d89e105d3d80b4780b8527de4e72405d8dc8f2",
+          "bytes": 906
+        },
+        "answer-events.jsonl": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/answer-events.jsonl",
+          "sha256": "e488a74682bd752660d079a39eb297f28fd3b3a857abf04b6fbc1c98eabd76b9",
+          "bytes": 20876549
+        },
+        "pair-results.jsonl": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/pair-results.jsonl",
+          "sha256": "5c9bfb971527376437cedc583b62993eab27f37e21c9e6e55089c4a235601cc5",
+          "bytes": 3893781
+        },
+        "pair_result_v1.schema.json": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/pair_result_v1.schema.json",
+          "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+          "bytes": 3239
+        },
+        "preview-manifest.json": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/preview-manifest.json",
+          "sha256": "34148016edde490a6d87a7a575df3aff8c44d1fee51b50144a3f307beacc2003",
+          "bytes": 3503
+        },
+        "producer_answer_event_v1.schema.json": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/producer_answer_event_v1.schema.json",
+          "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+          "bytes": 2232
+        },
+        "test-curriculum.jsonl": {
+          "path": "curriculum/test-curriculum.jsonl",
+          "sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+          "bytes": 8647824
+        },
+        "test-curriculum.manifest.json": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/test-curriculum.manifest.json",
+          "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+          "bytes": 149476
+        },
+        "test_curriculum_v1.schema.json": {
+          "path": "packets/vanilla-format-rescued-vs-sophontic-v9/test_curriculum_v1.schema.json",
+          "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+          "bytes": 4918
+        }
+      }
+    },
+    {
+      "name": "cot-addition-v2",
+      "files": {
+        "README.md": {
+          "path": "packets/cot-addition-v2/README.md",
+          "sha256": "c121c95113ca38be81d82f9229b7b0f8e9b4e1012f83e05844a969261a1572dc",
+          "bytes": 1805
+        },
+        "SHA256SUMS.txt": {
+          "path": "packets/cot-addition-v2/SHA256SUMS.txt",
+          "sha256": "c169696d10b12750d7fa6eb578e3129660e738ce489d0f0fafc8c0ff9d371c1c",
+          "bytes": 1086
+        },
+        "WHAT_THE_COT_TRAJECTORY_SHOWS.md": {
+          "path": "packets/cot-addition-v2/WHAT_THE_COT_TRAJECTORY_SHOWS.md",
+          "sha256": "ae80bcb048b653357f677b788ac740f8b9044e2127b0645cb8ccff76583b548d",
+          "bytes": 1818
+        },
+        "answer-events.jsonl": {
+          "path": "packets/cot-addition-v2/answer-events.jsonl",
+          "sha256": "eebadd83ba06c089c8d04054eb87d955ddf803aa79fad4c2334ebe40d6b3c596",
+          "bytes": 11152443
+        },
+        "packet-manifest.json": {
+          "path": "packets/cot-addition-v2/packet-manifest.json",
+          "sha256": "7d13e53de184e85bf9b3d145d0d95cdb512b33fee954df937fcd13e537fa80a1",
+          "bytes": 2014
+        },
+        "pair-results.jsonl": {
+          "path": "packets/cot-addition-v2/pair-results.jsonl",
+          "sha256": "b1461046b499262895ea39bf14860c22179ef6f3c251d85ad29d8aa0ddcb3084",
+          "bytes": 2684991
+        },
+        "pair_result_v1.schema.json": {
+          "path": "packets/cot-addition-v2/pair_result_v1.schema.json",
+          "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+          "bytes": 3239
+        },
+        "producer_answer_event_v1.schema.json": {
+          "path": "packets/cot-addition-v2/producer_answer_event_v1.schema.json",
+          "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+          "bytes": 2232
+        },
+        "result-summary.json": {
+          "path": "packets/cot-addition-v2/result-summary.json",
+          "sha256": "c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4",
+          "bytes": 6350
+        },
+        "test-curriculum.jsonl": {
+          "path": "curriculum/test-curriculum.jsonl",
+          "sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+          "bytes": 8647824
+        },
+        "test-curriculum.manifest.json": {
+          "path": "packets/cot-addition-v2/test-curriculum.manifest.json",
+          "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+          "bytes": 149476
+        },
+        "test_curriculum_v1.schema.json": {
+          "path": "packets/cot-addition-v2/test_curriculum_v1.schema.json",
+          "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+          "bytes": 4918
+        },
+        "trajectory-summary.json": {
+          "path": "packets/cot-addition-v2/trajectory-summary.json",
+          "sha256": "7d2f82798ca3d9533500694ba88acd3c93ff75764a3404e2f9fcb06255c72dfe",
+          "bytes": 13924
+        }
+      }
+    },
+    {
+      "name": "coconut-condition-v1",
+      "files": {
+        "README.md": {
+          "path": "packets/coconut-condition-v1/README.md",
+          "sha256": "2766280a465e1f555ce2fc918b9a3b39d479baaa8a4cc4c0260ac47b76a9e4f4",
+          "bytes": 1679
+        },
+        "SHA256SUMS.txt": {
+          "path": "packets/coconut-condition-v1/SHA256SUMS.txt",
+          "sha256": "2c1eafa16933b8fcc22dfc1113c90a010a11dae78459fa6c4c13db096fb966d1",
+          "bytes": 897
+        },
+        "answer-events.jsonl": {
+          "path": "packets/coconut-condition-v1/answer-events.jsonl",
+          "sha256": "8aad9f85793369ab9a45e4b3f153097d85bf69bc33f5a12a4a2e20f103879bc3",
+          "bytes": 10429658
+        },
+        "packet-manifest.json": {
+          "path": "packets/coconut-condition-v1/packet-manifest.json",
+          "sha256": "80832d65bc45405509cb14e7cd07975d83246ae170eedaa561a978dc782c3748",
+          "bytes": 2110
+        },
+        "pair-results.jsonl": {
+          "path": "packets/coconut-condition-v1/pair-results.jsonl",
+          "sha256": "ee4f9a76bbe27c97b0ef1cdf3c44b51a124cd5d859ca4fa2f0afaf6cbad26012",
+          "bytes": 1917029
+        },
+        "pair_result_v1.schema.json": {
+          "path": "packets/coconut-condition-v1/pair_result_v1.schema.json",
+          "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+          "bytes": 3239
+        },
+        "producer_answer_event_v1.schema.json": {
+          "path": "packets/coconut-condition-v1/producer_answer_event_v1.schema.json",
+          "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+          "bytes": 2232
+        },
+        "result-summary.json": {
+          "path": "packets/coconut-condition-v1/result-summary.json",
+          "sha256": "066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0",
+          "bytes": 4177
+        },
+        "test-curriculum.jsonl": {
+          "path": "curriculum/test-curriculum.jsonl",
+          "sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+          "bytes": 8647824
+        },
+        "test-curriculum.manifest.json": {
+          "path": "packets/coconut-condition-v1/test-curriculum.manifest.json",
+          "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+          "bytes": 149476
+        },
+        "test_curriculum_v1.schema.json": {
+          "path": "packets/coconut-condition-v1/test_curriculum_v1.schema.json",
+          "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+          "bytes": 4918
+        }
+      }
+    },
+    {
+      "name": "api-scale-l10-v2",
+      "files": {
+        "README.md": {
+          "path": "packets/api-scale-l10-v2/README.md",
+          "sha256": "0f069542a1b2c84615356e8e6a04bd337e966977ef41766562534f6a8474fbb1",
+          "bytes": 2153
+        },
+        "SHA256SUMS.txt": {
+          "path": "packets/api-scale-l10-v2/SHA256SUMS.txt",
+          "sha256": "e1adf0a56e664fc897ca1de2f9af8e2631f7c9247e35264a477d2e2be875d374",
+          "bytes": 1087
+        },
+        "answer-events.jsonl": {
+          "path": "packets/api-scale-l10-v2/answer-events.jsonl",
+          "sha256": "a0a970fed739eabfdbba5cded69b5e46c4d4496fe9ee70a6b6988b2a0051a5c1",
+          "bytes": 14568136
+        },
+        "api-scale-comparison.json": {
+          "path": "packets/api-scale-l10-v2/api-scale-comparison.json",
+          "sha256": "f82005fe5b98695a2b3426587f7d3620f372ad5012bced099aab37adb5a00a59",
+          "bytes": 3303
+        },
+        "instance-separation-audit.json": {
+          "path": "packets/api-scale-l10-v2/instance-separation-audit.json",
+          "sha256": "9f4df56c0c02b34bfb14be84a2886e0e49c31e46c3df5d00cf77fe727964bfc6",
+          "bytes": 15369
+        },
+        "packet-manifest.json": {
+          "path": "packets/api-scale-l10-v2/packet-manifest.json",
+          "sha256": "a2809452da37a92616f36e2afc07482a186ce53c3e403353054b0cd10162c2c0",
+          "bytes": 3380
+        },
+        "pair-results.jsonl": {
+          "path": "packets/api-scale-l10-v2/pair-results.jsonl",
+          "sha256": "c60bbb4eaa7ac552e80c93f79a9435dae1ef392e49cce0d1299cf91b846ab2ba",
+          "bytes": 2139294
+        },
+        "pair_result_v1.schema.json": {
+          "path": "packets/api-scale-l10-v2/pair_result_v1.schema.json",
+          "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+          "bytes": 3239
+        },
+        "producer_answer_event_v1.schema.json": {
+          "path": "packets/api-scale-l10-v2/producer_answer_event_v1.schema.json",
+          "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+          "bytes": 2232
+        },
+        "results-summary.json": {
+          "path": "packets/api-scale-l10-v2/results-summary.json",
+          "sha256": "fc7c293303ab072ae4d81f26f5c2b017fc1ff0bfe7aeb0160e34d2d568022833",
+          "bytes": 47731
+        },
+        "test-curriculum.jsonl": {
+          "path": "curriculum/test-curriculum.jsonl",
+          "sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+          "bytes": 8647824
+        },
+        "test-curriculum.manifest.json": {
+          "path": "packets/api-scale-l10-v2/test-curriculum.manifest.json",
+          "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+          "bytes": 149476
+        },
+        "test_curriculum_v1.schema.json": {
+          "path": "packets/api-scale-l10-v2/test_curriculum_v1.schema.json",
+          "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+          "bytes": 4918
+        }
+      }
+    }
+  ]
+}

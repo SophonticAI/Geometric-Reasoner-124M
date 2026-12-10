@@ -1,0 +1,226 @@
+{
+  "artifacts": {
+    "pair_results": {
+      "file": "pair-results.jsonl",
+      "rows": 3000,
+      "sha256": "sha256:b1461046b499262895ea39bf14860c22179ef6f3c251d85ad29d8aa0ddcb3084"
+    },
+    "strict_report": {
+      "file": "generation-step01000-stage00-proof-flip-v2.strict.json",
+      "sha256": "sha256:420530979d40e2d49d8b19ced3a306cab05c976112b7bc1364b86f4b3b222fae"
+    }
+  },
+  "by_level": {
+    "L1": {
+      "answer_accuracy": 0.625,
+      "answer_events": 600,
+      "original_accuracy": 0.7166666666666667,
+      "pairs": 300,
+      "parse_failures": 0,
+      "perturbed_accuracy": 0.5333333333333333,
+      "strict_flip_rate": 0.25,
+      "strict_flips": 75
+    },
+    "L10": {
+      "answer_accuracy": 0.635,
+      "answer_events": 600,
+      "original_accuracy": 0.72,
+      "pairs": 300,
+      "parse_failures": 14,
+      "perturbed_accuracy": 0.55,
+      "strict_flip_rate": 0.2733333333333333,
+      "strict_flips": 82
+    },
+    "L2": {
+      "answer_accuracy": 0.6083333333333333,
+      "answer_events": 600,
+      "original_accuracy": 0.6833333333333333,
+      "pairs": 300,
+      "parse_failures": 0,
+      "perturbed_accuracy": 0.5333333333333333,
+      "strict_flip_rate": 0.22,
+      "strict_flips": 66
+    },
+    "L3": {
+      "answer_accuracy": 0.6116666666666667,
+      "answer_events": 600,
+      "original_accuracy": 0.69,
+      "pairs": 300,
+      "parse_failures": 1,
+      "perturbed_accuracy": 0.5333333333333333,
+      "strict_flip_rate": 0.22333333333333333,
+      "strict_flips": 67
+    },
+    "L4": {
+      "answer_accuracy": 0.61,
+      "answer_events": 600,
+      "original_accuracy": 0.67,
+      "pairs": 300,
+      "parse_failures": 1,
+      "perturbed_accuracy": 0.55,
+      "strict_flip_rate": 0.22333333333333333,
+      "strict_flips": 67
+    },
+    "L5": {
+      "answer_accuracy": 0.575,
+      "answer_events": 600,
+      "original_accuracy": 0.65,
+      "pairs": 300,
+      "parse_failures": 0,
+      "perturbed_accuracy": 0.5,
+      "strict_flip_rate": 0.15333333333333332,
+      "strict_flips": 46
+    },
+    "L6": {
+      "answer_accuracy": 0.6133333333333333,
+      "answer_events": 600,
+      "original_accuracy": 0.69,
+      "pairs": 300,
+      "parse_failures": 1,
+      "perturbed_accuracy": 0.5366666666666666,
+      "strict_flip_rate": 0.23333333333333334,
+      "strict_flips": 70
+    },
+    "L7": {
+      "answer_accuracy": 0.625,
+      "answer_events": 600,
+      "original_accuracy": 0.68,
+      "pairs": 300,
+      "parse_failures": 2,
+      "perturbed_accuracy": 0.57,
+      "strict_flip_rate": 0.25333333333333335,
+      "strict_flips": 76
+    },
+    "L8": {
+      "answer_accuracy": 0.65,
+      "answer_events": 600,
+      "original_accuracy": 0.7033333333333334,
+      "pairs": 300,
+      "parse_failures": 8,
+      "perturbed_accuracy": 0.5966666666666667,
+      "strict_flip_rate": 0.32,
+      "strict_flips": 96
+    },
+    "L9": {
+      "answer_accuracy": 0.65,
+      "answer_events": 600,
+      "original_accuracy": 0.7,
+      "pairs": 300,
+      "parse_failures": 11,
+      "perturbed_accuracy": 0.6,
+      "strict_flip_rate": 0.31333333333333335,
+      "strict_flips": 94
+    }
+  },
+  "by_task": {
+    "C1": {
+      "answer_accuracy": 0.713,
+      "answer_events": 1000,
+      "original_accuracy": 0.71,
+      "pairs": 500,
+      "parse_failures": 0,
+      "perturbed_accuracy": 0.716,
+      "strict_flip_rate": 0.426,
+      "strict_flips": 213
+    },
+    "C2": {
+      "answer_accuracy": 0.722,
+      "answer_events": 1000,
+      "original_accuracy": 0.742,
+      "pairs": 500,
+      "parse_failures": 2,
+      "perturbed_accuracy": 0.702,
+      "strict_flip_rate": 0.446,
+      "strict_flips": 223
+    },
+    "C4": {
+      "answer_accuracy": 0.499,
+      "answer_events": 1000,
+      "original_accuracy": 0.498,
+      "pairs": 500,
+      "parse_failures": 1,
+      "perturbed_accuracy": 0.5,
+      "strict_flip_rate": 0.0,
+      "strict_flips": 0
+    },
+    "D1": {
+      "answer_accuracy": 0.685,
+      "answer_events": 1000,
+      "original_accuracy": 0.696,
+      "pairs": 500,
+      "parse_failures": 16,
+      "perturbed_accuracy": 0.674,
+      "strict_flip_rate": 0.38,
+      "strict_flips": 190
+    },
+    "D2": {
+      "answer_accuracy": 0.511,
+      "answer_events": 1000,
+      "original_accuracy": 0.51,
+      "pairs": 500,
+      "parse_failures": 11,
+      "perturbed_accuracy": 0.512,
+      "strict_flip_rate": 0.032,
+      "strict_flips": 16
+    },
+    "D3": {
+      "answer_accuracy": 0.592,
+      "answer_events": 1000,
+      "original_accuracy": 0.986,
+      "pairs": 500,
+      "parse_failures": 8,
+      "perturbed_accuracy": 0.198,
+      "strict_flip_rate": 0.194,
+      "strict_flips": 97
+    }
+  },
+  "curriculum_id": "minibench-l1-l10-proof-flip-v2",
+  "curriculum_sha256": "sha256:ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+  "metrics": {
+    "answer_accuracy": 0.6203333333333333,
+    "answer_events": 6000,
+    "original_accuracy": 0.6903333333333334,
+    "pairs": 3000,
+    "parse_failures": 38,
+    "perturbed_accuracy": 0.5503333333333333,
+    "strict_flip_rate": 0.24633333333333332,
+    "strict_flips": 739
+  },
+  "model_id": "gpt2-cot-124m",
+  "parser_sensitivity": {
+    "common_parser_metrics": {
+      "answer_accuracy": 0.6203333333333333,
+      "parse_failures": 38,
+      "strict_flip_rate": 0.24633333333333332,
+      "strict_flips": 739
+    },
+    "disagreement_count": 2,
+    "disagreements": [
+      {
+        "common_parser_prediction": null,
+        "gold_answer": "False",
+        "historical_prediction": "False",
+        "pair_id": "minibench-l3-d2-flip-eval-di-d2-1228",
+        "side": "perturbed"
+      },
+      {
+        "common_parser_prediction": null,
+        "gold_answer": "False",
+        "historical_prediction": "True",
+        "pair_id": "minibench-l8-d2-flip-eval-di-d2-1025",
+        "side": "perturbed"
+      }
+    ],
+    "historical_lr_parser": "historical-minibench-eval/score.py",
+    "historical_metrics": {
+      "answer_accuracy": 0.6205,
+      "parse_failures": 36,
+      "strict_flip_rate": 0.246667,
+      "strict_flips": 740
+    },
+    "public_comparison_parser": "perturbation-paradigm/AnswerContract/v1"
+  },
+  "run_id": "gpt2-cot-stage3-step1000-proof-flip-v2-20260830",
+  "schema_version": "perturbation-paradigm/CoTPairResultProjection/v1",
+  "training_step": 1000
+}

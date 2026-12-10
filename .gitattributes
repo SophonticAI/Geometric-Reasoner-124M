@@ -1,0 +1,4 @@
+# Preserve the exact bytes covered by the publication checksums on every platform.
+* -text
+# Two trailing spaces are intentional Markdown line breaks.
+*.md whitespace=-blank-at-eol

@@ -1,0 +1,60 @@
+{
+  "annotation_version": "1.0",
+  "answer_supervision_policy": "supervise_remaining_steps_and_answer",
+  "backend": "mlx",
+  "curriculum": {
+    "name": "minibench_demo_cot_stage3_l1_l10",
+    "stages": [
+      {
+        "compression_factor": 1,
+        "end_step": 1000,
+        "feedback_mode": "direct",
+        "latent_step_count": 0,
+        "loss_mask_is_active": false,
+        "name": "stage0_textual",
+        "replace_layer_ids": [],
+        "start_step": 0
+      }
+    ],
+    "total_steps": 1000,
+    "version": 1
+  },
+  "dataset_id": "minibench_demo_cot_stage3_l1_l10",
+  "dataset_version": "2026-08-29",
+  "description": "Matched demo control: historical LR CoT method, stage 3, L1-L10",
+  "device": "apple_silicon",
+  "latent_span_policy": "replace_prefix_steps_with_latent_placeholders",
+  "mode": "curriculum_supervised",
+  "model": {
+    "model_family": "gpt2",
+    "pretrained_model_id": "openai-community/gpt2",
+    "pretrained_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "seq_len": 1024
+  },
+  "phase_step": "minibench_demo_cot_stage3_l1_l10",
+  "seed": 42,
+  "tokenizer_id": "gpt2_plus_latent_tokens",
+  "tokenizer_version": "gpt2-coconut",
+  "track": "coconut_curriculum",
+  "training": {
+    "batch_size": 16,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "c_thought": 1,
+    "checkpoint_interval": 250,
+    "checkpoint_retention_policy": "full",
+    "checkpoint_storage_budget_gib": 20.0,
+    "eval_batch_size": 4,
+    "eval_interval": 250,
+    "generation_prompt_mode": "scheduled_latent_prompt",
+    "include_special_markers": true,
+    "learning_rate": 0.0001,
+    "log_interval": 100,
+    "max_generation_examples": 0,
+    "max_new_tokens": 256,
+    "max_train_steps": 1000,
+    "max_val_examples": 60,
+    "optimizer_reset_on_stage_transition": true,
+    "weight_decay": 0.01
+  }
+}

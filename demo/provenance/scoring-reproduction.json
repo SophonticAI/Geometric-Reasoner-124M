@@ -1,0 +1,8 @@
+{
+  "condition": "sophontic-geometric-reasoning-124m",
+  "source": "../data/packets/vanilla-format-rescued-vs-sophontic-v9/answer-events.jsonl",
+  "procedure": "Project archived display outputs into InferenceResponse/v1, then score with evaluation/score_responses.py and the canonical PairRecord parser.",
+  "pair_results": 3000,
+  "exact_pair_result_object_matches": 3000,
+  "pair_results_sha256": "edf4371028e3549ba4999ddaa566a1f9020c6f3b20ea4f0ebacefef74ac475e6"
+}

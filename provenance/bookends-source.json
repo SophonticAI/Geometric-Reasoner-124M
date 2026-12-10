@@ -1,0 +1,40 @@
+{
+  "source_filename": "SOPHONTIC_RESEARCH_RELEASE.md",
+  "source_sha256": "22b23e5a5be9b8c325fa0cd71e686798b028e2babe2e022c9c91b28bfee3b247",
+  "source_bytes": 52527,
+  "email_received": "2026-11-11T06:16:27+08:00",
+  "layout": [
+    "bookends/foreword.md",
+    "bookends/introduction.md",
+    "manuscripts/1 through 14",
+    "supplements/14-methods-and-preregistration.md",
+    "bookends/postscript.md"
+  ],
+  "editorial_changes": {
+    "typographical_replacements": {
+      "Forward to the Release": 1,
+      "16gb": 3,
+      "Macbook": 3,
+      "beneath expresses": 1,
+      "content the the": 1,
+      "The results were striking. The 124M comparison": 1,
+      "128gb": 1,
+      "256gb": 1,
+      "124gb MLX": 1,
+      "Pytorch": 1,
+      "symbolic reasoning worlds worlds": 1,
+      "whosee first": 1,
+      "sometiems": 1
+    },
+    "date_wording": "Main experimental programme March through June 2026. Bookends dated November 2026. The later MiniBench comparison is dated separately in Paper 10, Appendix B.",
+    "hardware_typo": "124gb MLX normalized to 128 GB MLX to agree with the preceding 128 GB machine description.",
+    "comparison_wording": "The introduction labels the foundation control and links to the staged comparison in Paper 10, Appendix B.",
+    "literature": "Cited the original subliminal learning study and follow-ups. The introduction notes the shared nonlinear training projection and the April and October chronology.",
+    "training_time_mlp": "Clarified that the MLP supplied the answer-position gradient in the joint runs while the language head learned from other sequence positions."
+  },
+  "edition_sha256": {
+    "foreword.md": "3dd312991f5ba79cfbc6b99201e13889ec26c793b456f1c7b9e514bb7dbb3c34",
+    "introduction.md": "030e2774d00d6d0b5d2ebad6c37fe690f17d8cee8686252d83740ce4d40a9ece",
+    "postscript.md": "b89311a3be818883c9e51c76fdb0a26bb4183632556225d585ec48cba6290b04"
+  }
+}

@@ -1,0 +1,9 @@
+PerturbationParadigm
+Copyright 2026 Sophontic
+
+Original PerturbationParadigm source code and documentation are licensed
+under the Apache License, Version 2.0. See LICENSE.
+
+Benchmark-derived pair artifacts are not relicensed by this repository.
+They remain subject to the per-source benchmark licenses recorded in
+ATTRIBUTION.md, in each PairRecord source block, and in each build manifest.

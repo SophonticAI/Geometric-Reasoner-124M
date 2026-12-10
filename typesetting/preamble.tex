@@ -1,0 +1,55 @@
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{fvextra}
+\usepackage{etoolbox}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{newunicodechar}
+\usepackage{pdflscape}
+\usepackage{ragged2e}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\urlstyle{same}
+\AtBeginEnvironment{longtable}{\small\sloppy}
+\AtBeginEnvironment{itemize}{\RaggedRight}
+\AtBeginEnvironment{enumerate}{\RaggedRight}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\footnotesize}
+\titleformat{\chapter}[display]{\normalfont\bfseries\Large}{}{0pt}{\huge}
+\titlespacing*{\chapter}{0pt}{0pt}{16pt}
+\titleformat{\section}{\normalfont\bfseries\large}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\bfseries\normalsize}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{titlepage}\centering
+  \vspace*{.24\textheight}
+  {\large\scshape Collected Edition\par}
+  \vspace{18pt}
+  {\bfseries\fontsize{34}{39}\selectfont
+   \parbox{.70\textwidth}{\centering\@title\par}\par}
+  \vspace{24pt}\rule{36pt}{.5pt}\par\vspace{18pt}
+  {\Large\@author\par}\vspace{6pt}
+  {\normalsize\@date\par}
+  \end{titlepage}}
+\renewcommand*{\l@chapter}[2]{\addvspace{4pt}\@dottedtocline{0}{0em}{0em}{#1}{#2}}
+\makeatother
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{✗}{\ensuremath{\times}}
+\newunicodechar{⟺}{\ensuremath{\Longleftrightarrow}}
+\newunicodechar{ᵀ}{\textsuperscript{T}}
+\newunicodechar{ᵢ}{\textsubscript{i}}
+\newunicodechar{ḡ}{\={g}}
+\newunicodechar{⁴}{\textsuperscript{4}}
+\newunicodechar{⁵}{\textsuperscript{5}}
+\newunicodechar{⁶}{\textsuperscript{6}}
+\newunicodechar{⁻}{\textsuperscript{\ensuremath{-}}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}

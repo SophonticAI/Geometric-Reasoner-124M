@@ -1,0 +1,58 @@
+{
+  "artifacts": {
+    "answer_events": {
+      "file": "answer-events.jsonl",
+      "rows": 6000,
+      "sha256": "sha256:8aad9f85793369ab9a45e4b3f153097d85bf69bc33f5a12a4a2e20f103879bc3"
+    },
+    "pair_results": {
+      "file": "pair-results.jsonl",
+      "rows": 3000,
+      "sha256": "sha256:ee4f9a76bbe27c97b0ef1cdf3c44b51a124cd5d859ca4fa2f0afaf6cbad26012"
+    },
+    "result_summary": {
+      "file": "result-summary.json",
+      "sha256": "sha256:066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0"
+    }
+  },
+  "compatible_preview": "vanilla-format-rescued-vs-sophontic-v9",
+  "condition": {
+    "metrics": {
+      "answer_accuracy": 0.7901666666666667,
+      "answer_events": 6000,
+      "correct_answers": 4741,
+      "pairs": 3000,
+      "parse_failures": 106,
+      "strict_flip_rate": 0.6046666666666667,
+      "strict_flips": 1814
+    },
+    "model_display_name": "Sophontic’s MiniBench adaptation of COCONUT (GPT-2)",
+    "model_id": "gpt2-coconut-expanded-124m",
+    "result_role": "matched_control_terminal",
+    "run_id": "gpt2-coconut-proof-flip-v2-20260902",
+    "source_results_sha256": "sha256:a22281631945e9128673186bb57b4d457bd2d3ed4aeddea0c15f5afabc9683de"
+  },
+  "curriculum": {
+    "curriculum_id": "minibench-l1-l10-proof-flip-v2",
+    "pairs": 3000,
+    "sha256": "sha256:ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4"
+  },
+  "disclosure": {
+    "contains_checkpoint_paths": false,
+    "contains_model_internals": false,
+    "contains_training_recipe": false,
+    "results_only": true
+  },
+  "generated_at": "2026-09-02T03:47:48.362831Z",
+  "packet_id": "coconut-condition-v1",
+  "perturbation_metric": "strict_flip_rate",
+  "schema_version": "perturbation-paradigm/ProducerConditionAddition/v1",
+  "status": "complete_minibench_coconut_adaptation",
+  "data_reuse": {
+    "scope": "MiniBench puzzles, answer keys, and recorded outputs",
+    "public_reuse_license": "Sophontic Part III — Recorded Arena Data",
+    "citation": "Michels, MiniBench",
+    "permission_contact": "https://sophontic.ai/#contact",
+    "terms_file": "README.md"
+  }
+}

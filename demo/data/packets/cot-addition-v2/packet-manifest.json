@@ -1,0 +1,55 @@
+{
+  "artifacts": {
+    "answer_events": {
+      "file": "answer-events.jsonl",
+      "rows": 6000,
+      "sha256": "sha256:eebadd83ba06c089c8d04054eb87d955ddf803aa79fad4c2334ebe40d6b3c596"
+    },
+    "pair_results": {
+      "file": "pair-results.jsonl",
+      "rows": 3000,
+      "sha256": "sha256:b1461046b499262895ea39bf14860c22179ef6f3c251d85ad29d8aa0ddcb3084"
+    },
+    "result_summary": {
+      "file": "result-summary.json",
+      "sha256": "sha256:c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4"
+    },
+    "trajectory_note": {
+      "file": "WHAT_THE_COT_TRAJECTORY_SHOWS.md",
+      "sha256": "sha256:ae80bcb048b653357f677b788ac740f8b9044e2127b0645cb8ccff76583b548d"
+    },
+    "trajectory_summary": {
+      "file": "trajectory-summary.json",
+      "sha256": "sha256:7d2f82798ca3d9533500694ba88acd3c93ff75764a3404e2f9fcb06255c72dfe"
+    }
+  },
+  "compatible_preview": "vanilla-format-rescued-vs-sophontic-v9",
+  "condition": {
+    "metrics": {
+      "pairs": 3000,
+      "strict_flip_rate": 0.24633333333333332,
+      "strict_flips": 739
+    },
+    "model_display_name": "GPT-2 with textual chain-of-thought training",
+    "model_id": "gpt2-cot-124m",
+    "result_role": "matched_control_terminal",
+    "run_id": "gpt2-cot-stage3-step1000-proof-flip-v2-20260830"
+  },
+  "curriculum": {
+    "curriculum_id": "minibench-l1-l10-proof-flip-v2",
+    "pairs": 3000,
+    "sha256": "sha256:ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4"
+  },
+  "generated_at": "2026-08-30T09:33:09.011846Z",
+  "packet_id": "cot-addition-v2",
+  "perturbation_metric": "strict_flip_rate",
+  "schema_version": "perturbation-paradigm/ProducerConditionAddition/v1",
+  "status": "complete_cot_condition",
+  "data_reuse": {
+    "scope": "MiniBench puzzles, answer keys, and recorded outputs",
+    "public_reuse_license": "Sophontic Part III — Recorded Arena Data",
+    "citation": "Michels, MiniBench",
+    "permission_contact": "https://sophontic.ai/#contact",
+    "terms_file": "README.md"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "repository": "SophonticAI/Geometric-Reasoner-124M",
+  "release_tag": "v1.0.0",
+  "state_at_verification": "private draft release",
+  "verified_at_utc": "2026-11-15T09:07:20.668142+00:00",
+  "checkpoints": [
+    {
+      "name": "sophontic-reasoner-phase4b-step1000.safetensors",
+      "apiUrl": "https://api.github.com/repos/SophonticAI/Geometric-Reasoner-124M/releases/assets/749970304",
+      "size": 652181176,
+      "digest": "sha256:07ec2e4489b3bfdfaf5aa19e5b39221908ae73eae186ea2b7148fb35c78ce843",
+      "createdAt": "2026-11-15T05:40:02Z"
+    },
+    {
+      "name": "coconut-foundation-step03500.safetensors",
+      "apiUrl": "https://api.github.com/repos/SophonticAI/Geometric-Reasoner-124M/releases/assets/749970309",
+      "size": 654543851,
+      "digest": "sha256:fc6bdc7a547c0087bdbac9ac1fd8ff3d0cc61b874d7222d0e8aa07f6d44e6c25",
+      "createdAt": "2026-11-15T05:40:02Z"
+    },
+    {
+      "name": "cot-terminal-step01000.safetensors",
+      "apiUrl": "https://api.github.com/repos/SophonticAI/Geometric-Reasoner-124M/releases/assets/749970310",
+      "size": 654543851,
+      "digest": "sha256:456c96e0a376b0618279cbb1152dfe59842b052f89adace6207956c3afdbad6d",
+      "createdAt": "2026-11-15T05:40:02Z"
+    }
+  ],
+  "repository_id": 1448001029
+}

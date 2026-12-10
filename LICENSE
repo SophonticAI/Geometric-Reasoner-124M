@@ -1,0 +1,91 @@
+SOPHONTIC'S GEOMETRIC REASONER — RELEASE LICENSE AND RECORDED-DATA TERMS
+Copyright (c) 2025-2026 Sophontic Inc. (Julian D. Michels). All rights reserved.
+
+This repository separates scientific manuscripts, documentation, schemas, and
+benchmark artifacts from executable software, synthetic generators, and released
+model adaptations. Part III covers the frozen Arena evaluation records.
+
+================================================================================
+PART I — MANUSCRIPTS, DOCUMENTATION, SCHEMAS & BENCHMARK ARTIFACTS
+Applies to: README.md, ATTRIBUTION.md, bookends/**, manuscripts/**,
+supplements/**, edition/**, typesetting/**, provenance/**, docs/**,
+generators/**, and Sophontic-authored *.jsonl / *.json / *.schema.json files
+other than the recorded data listed in Part III
+(upstream benchmark-derived records retain their upstream dataset licenses as
+documented in ATTRIBUTION.md)
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+================================================================================
+
+The scientific manuscripts, protocol specifications, schemas, and Sophontic-
+originated evaluation/curriculum artifacts listed above are licensed under the
+Creative Commons Attribution 4.0 International License (CC-BY-4.0). To view a
+copy of this license, visit https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Pursuant to Section 2(b)(2) of CC-BY-4.0, Patent and Trademark Rights are NOT
+licensed: nothing in CC-BY-4.0 constitutes or may be construed as permission to
+assert or imply any license or right under any patent or trademark of
+Sophontic Inc. or any contributor.
+
+================================================================================
+PART II — PYTHON PACKAGES, SYNTHETIC GENERATORS, INFERENCE CODE & CHECKPOINTS
+Applies to: perturbation_paradigm/**, qsd_generators/**, demo/evaluation/*.py,
+demo/models/** (Sophontic-authored
+packaging and released fine-tuned *.safetensors checkpoints; third-party upstream
+MIT notices for GPT-2 and autoresearch-mlx are retained alongside their
+respective files), tests/**, and pyproject.toml
+The Arena viewer source retains its separate MIT license in demo/arena/LICENSE.
+Asset terms appear in demo/arena/THIRD_PARTY_NOTICES.md.
+License: BSD 3-Clause License with Explicit Patent Reservation
+================================================================================
+
+Redistribution and use in source, binary, and tensor-weight forms, with or
+without modification, are permitted (subject to the Explicit Patent Reservation
+in Clause 4 below) provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions, the Explicit Patent Reservation in Clause 4, and the
+   following disclaimer.
+
+2. Redistributions in binary or model-weight form must reproduce the above
+   copyright notice, this list of conditions, the Explicit Patent Reservation in
+   Clause 4, and the following disclaimer in the documentation and/or other
+   materials provided with the distribution.
+
+3. Neither the name of Sophontic Inc. nor the names of its contributors may be
+   used to endorse or promote products derived from this software or these
+   models without specific prior written permission.
+
+4. EXPLICIT PATENT RESERVATION (NO PATENT LICENSE): Neither the name of
+   Sophontic Inc. nor the grant of copyright permission above conveys — by
+   implication, estoppel, exhaustion, or otherwise — any license, covenant not
+   to sue, or right under any patent, provisional patent application, or
+   non-provisional patent application owned or controlled by Sophontic Inc. or
+   its contributors. All commercial and industrial patent rights are expressly
+   reserved by Sophontic Inc.
+
+THIS SOFTWARE, DOCUMENTATION, AND MODEL MATERIAL ARE PROVIDED BY THE COPYRIGHT
+HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT
+OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
+IN ANY WAY OUT OF THE USE OF THIS SOFTWARE OR THESE MODELS, EVEN IF ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGE.
+
+================================================================================
+PART III — RECORDED ARENA DATA
+================================================================================
+
+This part covers demo/data/curriculum/test-curriculum.jsonl and its packet
+copies, and the answer-events.jsonl, pair-results.jsonl, result-summary.json,
+results-summary.json, trajectory-summary.json, api-scale-comparison.json and
+instance-separation-audit.json files in demo/data/packets/ and their exports.
+Schemas, documentation and packaging metadata retain Part I terms.
+Independently generated Sophontic benchmark examples retain Part I terms.
+
+Sophontic grants permission, to the extent of its rights, to download, copy locally, inspect and display the frozen MiniBench puzzles, answer keys and recorded model outputs for Arena playback and evaluation. Anyone may check the scores, reproduce the analysis and publish aggregate results. Cite Michels, MiniBench, and identify the packet or release used.
+
+Separate written permission from Sophontic is required to use these records, or training examples derived from them, for model training, fine-tuning, reinforcement learning or distillation, or to redistribute the records as a standalone commercial dataset. Third-party rights, earlier valid grants, and uses permitted by law remain in effect. For other reuse or redistribution, contact Sophontic at https://sophontic.ai/#contact.

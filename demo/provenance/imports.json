@@ -1,0 +1,463 @@
+{
+  "imported_on": "2026-11-15",
+  "sources": [
+    {
+      "repository": "https://github.com/JDMPHD/perturbation-paradigm",
+      "commit": "c77153463bb91fbf5c220e80184fa361966e7402",
+      "note": "File hashes identify the imported working-tree artifacts, including uncommitted packet additions."
+    },
+    {
+      "repository": "private Latent Reasoner working archive",
+      "component": "Latent Reasoner Pytorch Port",
+      "note": "Source files are identified by SHA-256; local archive paths are not runtime dependencies."
+    }
+  ],
+  "files": [
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/test-curriculum.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/curriculum/test-curriculum.jsonl",
+      "sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+      "packaged_sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/A_FAIR_CHECK_FOR_VANILLA.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/A_FAIR_CHECK_FOR_VANILLA.md",
+      "sha256": "f3d88cfa593f5784b900a13d6c7413cd1ecd705b129642d80591e8ece194a47e",
+      "packaged_sha256": "a712b22556c66c481ddf890a04539781b46cbebc8c521b458c10bd87ea21fea1"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/README_FOR_KACPER.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/README.md",
+      "sha256": "dab3080d426dd33102cfbd718c9cf0a019572b7cf35e997132ae94076af6e1bc",
+      "packaged_sha256": "15b115000046699f88e4eff492db9faad402c11647f0c88897dd40e3ffbc64d0"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/SHA256SUMS.txt",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/SHA256SUMS.txt",
+      "sha256": "0944269547697636188f52e29d746794980ce475efdaab96e8b9867ad2c8fcc8",
+      "packaged_sha256": "87850a2317cff03665d5508f73d89e105d3d80b4780b8527de4e72405d8dc8f2"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/answer-events.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/answer-events.jsonl",
+      "sha256": "e488a74682bd752660d079a39eb297f28fd3b3a857abf04b6fbc1c98eabd76b9",
+      "packaged_sha256": "e488a74682bd752660d079a39eb297f28fd3b3a857abf04b6fbc1c98eabd76b9"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/pair-results.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/pair-results.jsonl",
+      "sha256": "5c9bfb971527376437cedc583b62993eab27f37e21c9e6e55089c4a235601cc5",
+      "packaged_sha256": "5c9bfb971527376437cedc583b62993eab27f37e21c9e6e55089c4a235601cc5"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/pair_result_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/pair_result_v1.schema.json",
+      "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+      "packaged_sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/preview-manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/preview-manifest.json",
+      "sha256": "fe840b1655b9455fb45de5cf02846cda315a2a99fbda8596d4af1af881ca6a12",
+      "packaged_sha256": "34148016edde490a6d87a7a575df3aff8c44d1fee51b50144a3f307beacc2003"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/producer_answer_event_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/producer_answer_event_v1.schema.json",
+      "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+      "packaged_sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/test-curriculum.manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/test-curriculum.manifest.json",
+      "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+      "packaged_sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91"
+    },
+    {
+      "source": "demo/packets/kacper-vanilla-format-rescued-vs-sophontic-v9/test_curriculum_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/vanilla-format-rescued-vs-sophontic-v9/test_curriculum_v1.schema.json",
+      "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+      "packaged_sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/README_FOR_KACPER.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/README.md",
+      "sha256": "ec7da5e3afdbfbb77a982be0508680543c76193f6b212142c2b696f753b2c769",
+      "packaged_sha256": "c121c95113ca38be81d82f9229b7b0f8e9b4e1012f83e05844a969261a1572dc"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/SHA256SUMS.txt",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/SHA256SUMS.txt",
+      "sha256": "9ff8560d4684dd231c6d403b7fd6619cc27ccbbc1acb917b58394b601bf0aa4e",
+      "packaged_sha256": "c169696d10b12750d7fa6eb578e3129660e738ce489d0f0fafc8c0ff9d371c1c"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/WHAT_THE_COT_TRAJECTORY_SHOWS.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/WHAT_THE_COT_TRAJECTORY_SHOWS.md",
+      "sha256": "3e5d984bf0a81468494dad78b351bf0c8af12674bcfe8c3c35b573c6cf919a19",
+      "packaged_sha256": "ae80bcb048b653357f677b788ac740f8b9044e2127b0645cb8ccff76583b548d"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/answer-events.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/answer-events.jsonl",
+      "sha256": "eebadd83ba06c089c8d04054eb87d955ddf803aa79fad4c2334ebe40d6b3c596",
+      "packaged_sha256": "eebadd83ba06c089c8d04054eb87d955ddf803aa79fad4c2334ebe40d6b3c596"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/packet-manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/packet-manifest.json",
+      "sha256": "2bc0d9a0f7dfb2fe5236a49948dbfc54bb439ed4230e744995d068a9fb174a70",
+      "packaged_sha256": "7d13e53de184e85bf9b3d145d0d95cdb512b33fee954df937fcd13e537fa80a1"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/pair-results.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/pair-results.jsonl",
+      "sha256": "b1461046b499262895ea39bf14860c22179ef6f3c251d85ad29d8aa0ddcb3084",
+      "packaged_sha256": "b1461046b499262895ea39bf14860c22179ef6f3c251d85ad29d8aa0ddcb3084"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/pair_result_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/pair_result_v1.schema.json",
+      "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+      "packaged_sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/producer_answer_event_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/producer_answer_event_v1.schema.json",
+      "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+      "packaged_sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/result-summary.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/result-summary.json",
+      "sha256": "c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4",
+      "packaged_sha256": "c4a9f590242efd8c3b15ec39275362702196914bf58224a25b571ec13eccbfa4"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/test-curriculum.manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/test-curriculum.manifest.json",
+      "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+      "packaged_sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/test_curriculum_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/test_curriculum_v1.schema.json",
+      "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+      "packaged_sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6"
+    },
+    {
+      "source": "demo/packets/kacper-cot-addition-v2/trajectory-summary.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/cot-addition-v2/trajectory-summary.json",
+      "sha256": "87ec6fff4e464b7241dfa2645a5ce92cbfa0ce1d69e7630eb7c199cbeee7a9be",
+      "packaged_sha256": "7d2f82798ca3d9533500694ba88acd3c93ff75764a3404e2f9fcb06255c72dfe"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/README_FOR_KACPER.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/README.md",
+      "sha256": "0a7d32d64829cba07be72ff9c5085bbada959e316602c11aba8bbd65631eb321",
+      "packaged_sha256": "2766280a465e1f555ce2fc918b9a3b39d479baaa8a4cc4c0260ac47b76a9e4f4"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/SHA256SUMS.txt",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/SHA256SUMS.txt",
+      "sha256": "11ecbdd407f1ec791386ee057cccbee82facd5bc736066439825881175205d35",
+      "packaged_sha256": "2c1eafa16933b8fcc22dfc1113c90a010a11dae78459fa6c4c13db096fb966d1"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/answer-events.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/answer-events.jsonl",
+      "sha256": "8aad9f85793369ab9a45e4b3f153097d85bf69bc33f5a12a4a2e20f103879bc3",
+      "packaged_sha256": "8aad9f85793369ab9a45e4b3f153097d85bf69bc33f5a12a4a2e20f103879bc3"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/packet-manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/packet-manifest.json",
+      "sha256": "5c1939c8ed2285cc7f573f5cf565d4bcef522b5bedf3f7f41ce9b5382f6cf78d",
+      "packaged_sha256": "80832d65bc45405509cb14e7cd07975d83246ae170eedaa561a978dc782c3748"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/pair-results.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/pair-results.jsonl",
+      "sha256": "ee4f9a76bbe27c97b0ef1cdf3c44b51a124cd5d859ca4fa2f0afaf6cbad26012",
+      "packaged_sha256": "ee4f9a76bbe27c97b0ef1cdf3c44b51a124cd5d859ca4fa2f0afaf6cbad26012"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/pair_result_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/pair_result_v1.schema.json",
+      "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+      "packaged_sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/producer_answer_event_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/producer_answer_event_v1.schema.json",
+      "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+      "packaged_sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/result-summary.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/result-summary.json",
+      "sha256": "066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0",
+      "packaged_sha256": "066c60b963fcee9729682a60a88f467afb6918d479719362f90d116d3af70bf0"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/test-curriculum.manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/test-curriculum.manifest.json",
+      "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+      "packaged_sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91"
+    },
+    {
+      "source": "demo/packets/kacper-coconut-condition-v1/test_curriculum_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/coconut-condition-v1/test_curriculum_v1.schema.json",
+      "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+      "packaged_sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/README_FOR_KACPER.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/README.md",
+      "sha256": "eb4a9123296796418461207467ab1fd9aad27ea807e3d404200bddda06e88766",
+      "packaged_sha256": "0f069542a1b2c84615356e8e6a04bd337e966977ef41766562534f6a8474fbb1"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/SHA256SUMS.txt",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/SHA256SUMS.txt",
+      "sha256": "491ab6379fa70f6216905a234d2231009fff5f2bbdd161c93836a2b5617c2511",
+      "packaged_sha256": "e1adf0a56e664fc897ca1de2f9af8e2631f7c9247e35264a477d2e2be875d374"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/answer-events.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/answer-events.jsonl",
+      "sha256": "a0a970fed739eabfdbba5cded69b5e46c4d4496fe9ee70a6b6988b2a0051a5c1",
+      "packaged_sha256": "a0a970fed739eabfdbba5cded69b5e46c4d4496fe9ee70a6b6988b2a0051a5c1"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/api-scale-comparison.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/api-scale-comparison.json",
+      "sha256": "7b84b4e0d34fd80b59acd5875808f3e5e80234cbe3fb92f2cf594fecacac7ee6",
+      "packaged_sha256": "f82005fe5b98695a2b3426587f7d3620f372ad5012bced099aab37adb5a00a59"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/instance-separation-audit.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/instance-separation-audit.json",
+      "sha256": "9f4df56c0c02b34bfb14be84a2886e0e49c31e46c3df5d00cf77fe727964bfc6",
+      "packaged_sha256": "9f4df56c0c02b34bfb14be84a2886e0e49c31e46c3df5d00cf77fe727964bfc6"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/packet-manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/packet-manifest.json",
+      "sha256": "3b433e15393042351bf483f7d22a6556778bb255aaa735d1b0f29178a5445a28",
+      "packaged_sha256": "a2809452da37a92616f36e2afc07482a186ce53c3e403353054b0cd10162c2c0"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/pair-results.jsonl",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/pair-results.jsonl",
+      "sha256": "c60bbb4eaa7ac552e80c93f79a9435dae1ef392e49cce0d1299cf91b846ab2ba",
+      "packaged_sha256": "c60bbb4eaa7ac552e80c93f79a9435dae1ef392e49cce0d1299cf91b846ab2ba"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/pair_result_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/pair_result_v1.schema.json",
+      "sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb",
+      "packaged_sha256": "ddea12c84e2084cff3109e4552de73a0a1e1158cc5653a4055fbf4ef307e2feb"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/producer_answer_event_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/producer_answer_event_v1.schema.json",
+      "sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab",
+      "packaged_sha256": "2f267f69ca995af5ed1e5e744f619cfe8095240bd096c199b42d2590167db9ab"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/results-summary.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/results-summary.json",
+      "sha256": "fc7c293303ab072ae4d81f26f5c2b017fc1ff0bfe7aeb0160e34d2d568022833",
+      "packaged_sha256": "fc7c293303ab072ae4d81f26f5c2b017fc1ff0bfe7aeb0160e34d2d568022833"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/test-curriculum.manifest.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/test-curriculum.manifest.json",
+      "sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91",
+      "packaged_sha256": "f23af5e0dd8542f63316f6a2f8e4ed75e8e11d49304a521fc4367313edcc0d91"
+    },
+    {
+      "source": "demo/packets/kacper-api-scale-l10-v2/test_curriculum_v1.schema.json",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/data/packets/api-scale-l10-v2/test_curriculum_v1.schema.json",
+      "sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6",
+      "packaged_sha256": "712a22db050a5421e34828c66d6418aeefebd60383e54cca621daf04f3f2a1a6"
+    },
+    {
+      "source": "perturbation_paradigm/records.py",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/perturbation_paradigm/records.py",
+      "sha256": "46db75c09aa310efaa9b654937e1f5931cb85a151308c745eaefc2c0f20bf099",
+      "packaged_sha256": "46db75c09aa310efaa9b654937e1f5931cb85a151308c745eaefc2c0f20bf099"
+    },
+    {
+      "source": "perturbation_paradigm/io.py",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/perturbation_paradigm/io.py",
+      "sha256": "869e29dc1c10f65cd38026e217229d991e4f26a6d32c3d0322130e5e944b8c7e",
+      "packaged_sha256": "869e29dc1c10f65cd38026e217229d991e4f26a6d32c3d0322130e5e944b8c7e"
+    },
+    {
+      "source": "perturbation_paradigm/scoring.py",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/perturbation_paradigm/scoring.py",
+      "sha256": "58037c05efced16ee99528fa41a92d1c2efb7b71f9ec4bee7110fd8500e22070",
+      "packaged_sha256": "58037c05efced16ee99528fa41a92d1c2efb7b71f9ec4bee7110fd8500e22070"
+    },
+    {
+      "source": "perturbation_paradigm/handoff.py",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/perturbation_paradigm/handoff.py",
+      "sha256": "eddc7229046d9c7d48684a46d0188d6f19022a4d63d49848e1bdbd34d76bedd5",
+      "packaged_sha256": "eddc7229046d9c7d48684a46d0188d6f19022a4d63d49848e1bdbd34d76bedd5"
+    },
+    {
+      "source": "LICENSE",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/LICENSE",
+      "sha256": "37f6b7d766eb6791edb89211111a48e3e12ff5cb06578299019bb009fd5be44c",
+      "packaged_sha256": "12762c5b17726338033f7774747e3f904c025603326f0e76cab4a7e4907fa781"
+    },
+    {
+      "source": "NOTICE",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/NOTICE",
+      "sha256": "6da05e0fae3e757f75fd2c226e0739acfdc89381e550bafe635c19b49f59de15",
+      "packaged_sha256": "a9216c61e6657f89ed73cdb8d55eb85f5c73e238e7f31e61a89258827fe6010c"
+    },
+    {
+      "source": "ATTRIBUTION.md",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/evaluation/ATTRIBUTION.md",
+      "sha256": "33e1e919b63b71aa135e69421e66baf7e3657dc0136d27159a04a2b848115d03",
+      "packaged_sha256": "4844c79736b9eae1177bcdad9ab35b593ba9375b889d53c18687fdbef9b3eba8"
+    },
+    {
+      "source": "src/holodiff/__init__.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/holodiff/gpt2.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/gpt2.py",
+      "sha256": "4386458f39c1bfc4136bf76f895782d4240c73bed36431a64587a6aac1ae65b2",
+      "packaged_sha256": "4386458f39c1bfc4136bf76f895782d4240c73bed36431a64587a6aac1ae65b2"
+    },
+    {
+      "source": "src/holodiff/tokenizer.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/tokenizer.py",
+      "sha256": "efd276b3e5bc76648490cbb368a3b57ca8bdfa02562ba1f328bb64f0c2f7a4cf",
+      "packaged_sha256": "efd276b3e5bc76648490cbb368a3b57ca8bdfa02562ba1f328bb64f0c2f7a4cf"
+    },
+    {
+      "source": "src/holodiff/attention.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/attention.py",
+      "sha256": "33acf6971cf2e9d1078662a590f197d9c8c007e44be39ce18dc280357e94bc9e",
+      "packaged_sha256": "33acf6971cf2e9d1078662a590f197d9c8c007e44be39ce18dc280357e94bc9e"
+    },
+    {
+      "source": "src/holodiff/data.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/data.py",
+      "sha256": "97d713e06034e061ec31ef3269369621eb4c732dd69751510899c04de26d1bc3",
+      "packaged_sha256": "97d713e06034e061ec31ef3269369621eb4c732dd69751510899c04de26d1bc3"
+    },
+    {
+      "source": "src/holodiff/v5_chain_forward.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/v5_chain_forward.py",
+      "sha256": "fea0f71db37bc1ef91c68c6d32e6b2aa7eb761f111d0b8f932eaa7111e54c44f",
+      "packaged_sha256": "fea0f71db37bc1ef91c68c6d32e6b2aa7eb761f111d0b8f932eaa7111e54c44f"
+    },
+    {
+      "source": "src/holodiff/v5_phase3_data.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/v5_phase3_data.py",
+      "sha256": "dc5bc46108fe2b78677f65bae577043028fe85d1bc0fa9156b123d02b768126b",
+      "packaged_sha256": "dc5bc46108fe2b78677f65bae577043028fe85d1bc0fa9156b123d02b768126b"
+    },
+    {
+      "source": "src/holodiff/paired_llm_data.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/paired_llm_data.py",
+      "sha256": "1619fe12da9f9f28d2aab8895d93b504d2b719543917f6d6f3da5ba52587d9be",
+      "packaged_sha256": "1619fe12da9f9f28d2aab8895d93b504d2b719543917f6d6f3da5ba52587d9be"
+    },
+    {
+      "source": "src/holodiff/v5_replication_data.py",
+      "source_repository": "latent-reasoner-pytorch",
+      "path": "demo/models/pytorch/holodiff/v5_replication_data.py",
+      "sha256": "fb804601c28f74d5cd0d61614364fddef274046fc8314103b83d71d5a48dbc2f",
+      "packaged_sha256": "fb804601c28f74d5cd0d61614364fddef274046fc8314103b83d71d5a48dbc2f"
+    },
+    {
+      "source": "demo/private/adapters/sophontic_geometric_reasoning.py",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/models/pytorch/sophontic_geometric_reasoning.py",
+      "sha256": "e69e8255089fbc038b72140cf3e21495fea7dc13797dafd0adaaa903c4cfd1d9",
+      "packaged_sha256": "c8dacf7a3d1792a85a131187c7ec8b1fe70fcdd737957450630c5737243d0db8"
+    },
+    {
+      "source": "demo/private/adapters/vanilla_gpt2_format_rescue.py",
+      "source_repository": "perturbation-paradigm",
+      "path": "demo/models/pytorch/vanilla_gpt2_format_rescue.py",
+      "sha256": "8a59fa46803a4617b26e50a8237e4cc97aef7be5a1c4e45cf976b6e99beafad1",
+      "packaged_sha256": "06af8c243b7b64ee16b827a8231e472415a4dc859ff29d36b66ec0efbd6e5443"
+    }
+  ],
+  "adaptations": {
+    "demo/evaluation/perturbation_paradigm/__init__.py": "Minimal import surface for the canonical four evaluation modules.",
+    "demo/models/pytorch/sophontic_geometric_reasoning.py": "Resolve packaged runtime beside the script; accept a checkpoint file as well as the historical directory argument. Prediction and sequence construction unchanged.",
+    "demo/models/pytorch/vanilla_gpt2_format_rescue.py": "Resolve packaged runtime beside the script; retain exact GPT-2 model ID and pinned revision. Prediction and boolean readout unchanged."
+  }
+}

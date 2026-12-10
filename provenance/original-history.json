@@ -1,0 +1,655 @@
+{
+  "archive_repository": "JDMPHD/latent-reasoning-papers",
+  "archive_visibility_at_capture": "PRIVATE",
+  "github_repository_created_at": "2026-04-03T01:40:40Z",
+  "captured_at_utc": "2026-11-06T08:07:13+00:00",
+  "activity_endpoint": "https://api.github.com/repos/JDMPHD/latent-reasoning-papers/activity",
+  "activity_selection": "Recorded event whose after tree contains the exact manuscript blob at a traced path, or whose after commit has the specified revision as an ancestor. The github_activity_basis field distinguishes these cases.",
+  "activity_events_returned_with_commit": 140,
+  "activity_events_with_locally_available_commit": 140,
+  "manuscripts": [
+    {
+      "paper": "1",
+      "publication_path": "manuscripts/1. PHASE_TRANSITION_PAPER.md",
+      "first_traced_revision": {
+        "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+        "git_author_date": "2026-04-03T09:39:48+08:00",
+        "git_committer_date": "2026-04-03T09:39:48+08:00",
+        "path": "Finished Papers/PHASE_TRANSITION_PAPER.md",
+        "blob": "8ad09ed0be21562e69b7f83f1ee6044911378f02",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "769b94b3de92df7e8ced90fa4f6580682d51cd86",
+        "git_author_date": "2026-04-22T05:25:53+08:00",
+        "git_committer_date": "2026-04-22T05:25:53+08:00",
+        "path": "Latent Reasoner/1. PHASE_TRANSITION_PAPER.md",
+        "blob": "8ad09ed0be21562e69b7f83f1ee6044911378f02",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "8ad09ed0be21562e69b7f83f1ee6044911378f02",
+        "sha256": "dad6650a60d79d5b1d99543058dd70aad09476748c6f955c2df4ecc3125eaf09",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "33f7676bcbfcd7a6f3bb0f14654d648e5d48b842ca79f3f01bdca4c27075fa3d"
+    },
+    {
+      "paper": "2",
+      "publication_path": "manuscripts/2. CRYSTALLISATION_PAPER.md",
+      "first_traced_revision": {
+        "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+        "git_author_date": "2026-04-03T09:39:48+08:00",
+        "git_committer_date": "2026-04-03T09:39:48+08:00",
+        "path": "Finished Papers/CRYSTALLISATION_PAPER.md",
+        "blob": "f6038d452f6e8b80f60c717ded73db207b7a51fa",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "769b94b3de92df7e8ced90fa4f6580682d51cd86",
+        "git_author_date": "2026-04-22T05:25:53+08:00",
+        "git_committer_date": "2026-04-22T05:25:53+08:00",
+        "path": "Latent Reasoner/2. CRYSTALLISATION_PAPER.md",
+        "blob": "f6038d452f6e8b80f60c717ded73db207b7a51fa",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "f6038d452f6e8b80f60c717ded73db207b7a51fa",
+        "sha256": "dc62882a09d04842b978331a4ac8c907816c355d561ee249abbb6e7140b9efb2",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "16c87c99aea58a0d67caf0a6ff76f177dba969cd6ec31750653b1b03ef65317e"
+    },
+    {
+      "paper": "3",
+      "publication_path": "manuscripts/3. DIMENSIONAL_REVELATION_PAPER.md",
+      "first_traced_revision": {
+        "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+        "git_author_date": "2026-04-03T09:39:48+08:00",
+        "git_committer_date": "2026-04-03T09:39:48+08:00",
+        "path": "Finished Papers/DIMENSIONAL_REVELATION_PAPER.md",
+        "blob": "17ac7df7ad69d118be9cac734a33d35fe28efa4d",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "769b94b3de92df7e8ced90fa4f6580682d51cd86",
+        "git_author_date": "2026-04-22T05:25:53+08:00",
+        "git_committer_date": "2026-04-22T05:25:53+08:00",
+        "path": "Latent Reasoner/3. DIMENSIONAL_REVELATION_PAPER.md",
+        "blob": "5a46482c6d82bea9c6331a617c0d832c04b05f6f",
+        "github_activity": {
+          "id": 33165460426,
+          "timestamp": "2026-04-21T21:26:01Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "393c4f4428d6e636faf546b5d38fbe83cb4df253",
+          "after": "769b94b3de92df7e8ced90fa4f6580682d51cd86"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "5a46482c6d82bea9c6331a617c0d832c04b05f6f",
+        "sha256": "ac381368c6a01b4bae6f8e6ed5769cf4f409e921122146217e9138925402bc10",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "30fa411ce51e39ab96cbba0afcba8de9d419b4b57127ab8d367a6b9bec2d5f88"
+    },
+    {
+      "paper": "4",
+      "publication_path": "manuscripts/4. LATENT_REASONER_1.md",
+      "first_traced_revision": {
+        "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+        "git_author_date": "2026-04-03T09:39:48+08:00",
+        "git_committer_date": "2026-04-03T09:39:48+08:00",
+        "path": "Finished Papers/LATENT_REASONER_1.md",
+        "blob": "33bfd7c8b09bc93493d28a9fbb22bf67d2e95b2d",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "9e4d7d8ecf5e37bc3775ac1b9d567410db89cdf1",
+        "git_author_date": "2026-06-03T18:01:01+08:00",
+        "git_committer_date": "2026-06-03T18:01:01+08:00",
+        "path": "Latent Reasoner/4. LATENT_REASONER_1.md",
+        "blob": "d30bfac71a5d093df617cad4587bac779352e91b",
+        "github_activity": {
+          "id": 35428364393,
+          "timestamp": "2026-06-11T01:29:16Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/backup/2026-06-11-snapshot",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "5509c8f17206e777fb57ba82325805719201e454"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "d30bfac71a5d093df617cad4587bac779352e91b",
+        "sha256": "e83350ca9202483f2b70a69cdbb6bd8f1dad6d0634ab969956a9f4d01d7841d7",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "f87885e04a98dc4e9b4e5c3238c7daae16c38c367e198e13f09cf03f054d525c"
+    },
+    {
+      "paper": "5",
+      "publication_path": "manuscripts/5. LATENT_REASONER_2.md",
+      "first_traced_revision": {
+        "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+        "git_author_date": "2026-04-03T09:39:48+08:00",
+        "git_committer_date": "2026-04-03T09:39:48+08:00",
+        "path": "LATENT_REASONER_2.md",
+        "blob": "78347d04057f9bd914da30594ac8c414ef6c7b62",
+        "github_activity": {
+          "id": 32435521921,
+          "timestamp": "2026-04-03T01:40:44Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/main",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "7d5d36911196d58e5b4925e14526d4bd218fd684"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip",
+        "description": "Early manuscript with proposed experiments"
+      },
+      "hosted_source_revision": {
+        "commit": "9e4d7d8ecf5e37bc3775ac1b9d567410db89cdf1",
+        "git_author_date": "2026-06-03T18:01:01+08:00",
+        "git_committer_date": "2026-06-03T18:01:01+08:00",
+        "path": "Latent Reasoner/5. LATENT_REASONER_2.md",
+        "blob": "c7727dc9a8eb14091e562b627f61d9692644bcca",
+        "github_activity": {
+          "id": 35428364393,
+          "timestamp": "2026-06-11T01:29:16Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/backup/2026-06-11-snapshot",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "5509c8f17206e777fb57ba82325805719201e454"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "c7727dc9a8eb14091e562b627f61d9692644bcca",
+        "sha256": "15d247d992a0339c00f0079d3c0fd8894b2fb4a0d4f9b56cf7b3c403fa557496",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "fe7d184204d097c737495e82c622fdf6d780ee59c123baff4cde91510b800408"
+    },
+    {
+      "paper": "6",
+      "publication_path": "manuscripts/6. OPTIMISING_THE_LATENT_REASONER.md",
+      "first_traced_revision": {
+        "commit": "769b94b3de92df7e8ced90fa4f6580682d51cd86",
+        "git_author_date": "2026-04-22T05:25:53+08:00",
+        "git_committer_date": "2026-04-22T05:25:53+08:00",
+        "path": "Latent Reasoner/6. OPTIMISING_THE_LATENT_REASONER.md",
+        "blob": "e9696c595ab4bdba02783d2a23bfdc8a6d50b379",
+        "github_activity": {
+          "id": 33165460426,
+          "timestamp": "2026-04-21T21:26:01Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "393c4f4428d6e636faf546b5d38fbe83cb4df253",
+          "after": "769b94b3de92df7e8ced90fa4f6580682d51cd86"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "9e4d7d8ecf5e37bc3775ac1b9d567410db89cdf1",
+        "git_author_date": "2026-06-03T18:01:01+08:00",
+        "git_committer_date": "2026-06-03T18:01:01+08:00",
+        "path": "Latent Reasoner/6. OPTIMISING_THE_LATENT_REASONER.md",
+        "blob": "5e8c5f52c9d43ba5231d458d5fdadc8f96aa5713",
+        "github_activity": {
+          "id": 35428364393,
+          "timestamp": "2026-06-11T01:29:16Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/backup/2026-06-11-snapshot",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "5509c8f17206e777fb57ba82325805719201e454"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "5e8c5f52c9d43ba5231d458d5fdadc8f96aa5713",
+        "sha256": "d8433a757bdf85890d4594a46081b0f2c55f8f73cfcb23d52bed09f855f2c2a7",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "1ea6bb380781c78b2e051ad5685b14b1a61992c9e152e9566a4756167fdd4e4e"
+    },
+    {
+      "paper": "7",
+      "publication_path": "manuscripts/7. FREE_ENERGY_IN_THE_MANIFOLD.md",
+      "first_traced_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/7. FREE_ENERGY_IN_THE_MANIFOLD.md",
+        "blob": "5235a15652ff1663ab4edbbf20eb8fb2a6bec381",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/7. FREE_ENERGY_IN_THE_MANIFOLD.md",
+        "blob": "5235a15652ff1663ab4edbbf20eb8fb2a6bec381",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "5235a15652ff1663ab4edbbf20eb8fb2a6bec381",
+        "sha256": "8f2b154422f34d78ec981e96b2ec13d3d68f18b4a4c7c7b33c2789aead3f331b",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "e3f6ccb8f51f831c679959c8aa92c3d065e999d37067e86fd3c8653e4a929c24"
+    },
+    {
+      "paper": "8",
+      "publication_path": "manuscripts/8. MLP_READOUT_LIBERATION.md",
+      "first_traced_revision": {
+        "commit": "769b94b3de92df7e8ced90fa4f6580682d51cd86",
+        "git_author_date": "2026-04-22T05:25:53+08:00",
+        "git_committer_date": "2026-04-22T05:25:53+08:00",
+        "path": "Latent Diffusion Thinker/4. MLP_READOUT_LIBERATION.md",
+        "blob": "a7cf58d0cdf59476e7325c40a65e15831bac8d5b",
+        "github_activity": {
+          "id": 33165460426,
+          "timestamp": "2026-04-21T21:26:01Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "393c4f4428d6e636faf546b5d38fbe83cb4df253",
+          "after": "769b94b3de92df7e8ced90fa4f6580682d51cd86"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "27786e7b3f2cbd2df1e71553b4d3e6066b312342",
+        "git_author_date": "2026-06-06T17:12:45+08:00",
+        "git_committer_date": "2026-06-06T17:12:45+08:00",
+        "path": "Latent Reasoner/8. MLP_READOUT_LIBERATION.md",
+        "blob": "5a21a38883f8255ae67a1ca10c8d2081214c03a6",
+        "github_activity": {
+          "id": 35428364393,
+          "timestamp": "2026-06-11T01:29:16Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/backup/2026-06-11-snapshot",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "5509c8f17206e777fb57ba82325805719201e454"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "5a21a38883f8255ae67a1ca10c8d2081214c03a6",
+        "sha256": "a8791d6a911c509dc0a753e00602f4a2fa5ee1b443985b1d394947e6b7af2590",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "a719697dba0c306dcbe46b44ee8276a600cb9f9c6045e669d25c9b1ab39af999"
+    },
+    {
+      "paper": "9",
+      "publication_path": "manuscripts/9. AR_LATENT_OPEN_GENERATION.md",
+      "first_traced_revision": {
+        "commit": "5abdbd61442754e32d9515967404994899095dc6",
+        "git_author_date": "2026-05-05T18:56:35+08:00",
+        "git_committer_date": "2026-05-05T18:56:35+08:00",
+        "path": "Latent Diffusion Thinker/AR_LATENT_OPEN_GENERATION.md",
+        "blob": "2484b80f131935a2d3767ddddf3c78214bbea9ce",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "revision_in_event_tip_ancestry"
+      },
+      "hosted_source_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/9. AR_LATENT_OPEN_GENERATION.md",
+        "blob": "3e8a63010aa8711cf5c826ab380d63a14ba3d709",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "3e8a63010aa8711cf5c826ab380d63a14ba3d709",
+        "sha256": "ac3be883ef0d48039939e55eb8744035bcd1999e7875670a1664537b49b9d0f8",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "4dfa828f922aee82c7c3247c2a7c6532476bdbff6d391115b25ee707e33a1536"
+    },
+    {
+      "paper": "10",
+      "publication_path": "manuscripts/10. CONTEXT_EXPANSION_AND_CEILING.md",
+      "first_traced_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/10. CONTEXT_EXPANSION_AND_CEILING.md",
+        "blob": "3866ff5000fe499163a4039c487a9d338dbb86b6",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/10. CONTEXT_EXPANSION_AND_CEILING.md",
+        "blob": "3866ff5000fe499163a4039c487a9d338dbb86b6",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "7ba45890aa5a6b409156e52cd6935dbff2f9ea17",
+        "sha256": "5d6b54702729cc37fc597e1e8bf66094247626b6e939e78c9971897643e95639",
+        "source": "local_worktree"
+      },
+      "edition_sha256": "d2c9dfd53e2bb2f3405f29b84cd1e3f8bcfaa1601b6f0bdaf886ce90d6565a65"
+    },
+    {
+      "paper": "11",
+      "publication_path": "manuscripts/11. COMPARATIVE_BENCHMARK_REPORT.md",
+      "first_traced_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/11. ORAI_124M_COMPARATIVE_BENCH.md",
+        "blob": "299bd0ea0c30b44c56e762914fa02572d6ff5e15",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "9110fb46a04159039439dc2a40c69cf0ef4dfa84",
+        "git_author_date": "2026-05-19T15:18:21+08:00",
+        "git_committer_date": "2026-05-19T15:18:21+08:00",
+        "path": "Latent Reasoner/11. ORAI_124M_COMPARATIVE_BENCH.md",
+        "blob": "d42db100ea34fdcc046f72dcd292c3b8f3a2d705",
+        "github_activity": {
+          "id": 34342982535,
+          "timestamp": "2026-05-19T07:18:33Z",
+          "activity_type": "push",
+          "ref": "refs/heads/codex/constructor-architecture-triage",
+          "before": "c456fc75e69c5f845dcfb4f99b7d618cc70293be",
+          "after": "9110fb46a04159039439dc2a40c69cf0ef4dfa84"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "d42db100ea34fdcc046f72dcd292c3b8f3a2d705",
+        "sha256": "9b800ea06ecebf812d87d8c4b2904da5a6b64c1b3c468ca5014dd8b0251234c5",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "82fc565961732b30d94ef51de25fd70d9eac2f78bccc177e291cc261884ebb05",
+      "precursor_revision": {
+        "commit": "769b94b3de92df7e8ced90fa4f6580682d51cd86",
+        "git_author_date": "2026-04-22T05:25:53+08:00",
+        "git_committer_date": "2026-04-22T05:25:53+08:00",
+        "path": "Latent Diffusion Thinker/7. COMPARISON_EXPERIMENTS_PLAN.md",
+        "blob": "3efa09c2a747d478d7411cfa4ae92e3991fba635",
+        "github_activity": {
+          "id": 33165460426,
+          "timestamp": "2026-04-21T21:26:01Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "393c4f4428d6e636faf546b5d38fbe83cb4df253",
+          "after": "769b94b3de92df7e8ced90fa4f6580682d51cd86"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip",
+        "description": "Comparative experiment plan preceding the ORAI-124M report"
+      }
+    },
+    {
+      "paper": "12",
+      "publication_path": "manuscripts/12. LOGIQA_PART_B_PROTOCOL.md",
+      "first_traced_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/11a. LOGIQA_PART_B_PROTOCOL.md",
+        "blob": "41f4a897fea65da10fc2663cdf790c5c53ffe49a",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "c0f2745de2ce5e4f751d7aeecad078a7d75385e7",
+        "git_author_date": "2026-05-12T16:58:54+07:00",
+        "git_committer_date": "2026-05-12T16:58:54+07:00",
+        "path": "Latent Reasoner/11a. LOGIQA_PART_B_PROTOCOL.md",
+        "blob": "83c936d2a833cff21a8f43d22875c99bcb8f8ded",
+        "github_activity": {
+          "id": 34185260947,
+          "timestamp": "2026-05-15T09:03:09Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/codex/constructor-architecture-triage",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "13cdd5e8cb4037c7b4092dc9c492c72c0fbfff57"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "83c936d2a833cff21a8f43d22875c99bcb8f8ded",
+        "sha256": "33dfe287a07c3a7bdd017795adc9ced6281a77ab2cbdf7a6e1b2156b6eb6c975",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "add278894e81341a48358a13f05e252d16787987937fcd2e636fa07adcdab1e7",
+      "original_series_label": "11A"
+    },
+    {
+      "paper": "13",
+      "publication_path": "manuscripts/13. BOOLQ_COUNTERFACTUAL_PROTOCOL.md",
+      "first_traced_revision": {
+        "commit": "04079285979b8b50756b883f3be146ff98215081",
+        "git_author_date": "2026-05-08T06:42:44+07:00",
+        "git_committer_date": "2026-05-08T06:42:44+07:00",
+        "path": "Latent Reasoner/11b. BOOLQ_COUNTERFACTUAL_PROTOCOL.md",
+        "blob": "471b571ab97194b7b7c4046953a6058804088f2d",
+        "github_activity": {
+          "id": 33855837031,
+          "timestamp": "2026-05-07T23:43:39Z",
+          "activity_type": "push",
+          "ref": "refs/heads/main",
+          "before": "3d761fcd42aacc8fe468076ec3fb7b5a5fdc34a0",
+          "after": "28a0bca3eb658ada90feb0a587b6f6c435747c9f"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "b62a6b8b28ce23ada7e4d50aac65a2e7cf72a747",
+        "git_author_date": "2026-05-12T17:03:26+07:00",
+        "git_committer_date": "2026-05-12T17:03:26+07:00",
+        "path": "Latent Reasoner/11b. BOOLQ_COUNTERFACTUAL_PROTOCOL.md",
+        "blob": "521ce08a9daa55b6f42f214bda231fff6e9763c5",
+        "github_activity": {
+          "id": 34185260947,
+          "timestamp": "2026-05-15T09:03:09Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/codex/constructor-architecture-triage",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "13cdd5e8cb4037c7b4092dc9c492c72c0fbfff57"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "521ce08a9daa55b6f42f214bda231fff6e9763c5",
+        "sha256": "0bd23a6a2dd5916e573624c64728a853f4cf6d4afca40435c845a00c202dcf71",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "44403fe29d0af3e2bbb3e2be76ed9930ad874035cf95a6349fc1860cb0099322",
+      "original_series_label": "11B"
+    },
+    {
+      "paper": "14",
+      "publication_path": "manuscripts/14. Oracle-Driven Progressive Latent Internalisation.md",
+      "first_traced_revision": {
+        "commit": "9110fb46a04159039439dc2a40c69cf0ef4dfa84",
+        "git_author_date": "2026-05-19T15:18:21+08:00",
+        "git_committer_date": "2026-05-19T15:18:21+08:00",
+        "path": "Latent Reasoner/11c. Mastery of RuleTaker via Oracle-Driven Progressive Latent Internalisation.md",
+        "blob": "c3e9fecd4bbf37d88b2fcf9f02acfe7f2d8245ba",
+        "github_activity": {
+          "id": 34342982535,
+          "timestamp": "2026-05-19T07:18:33Z",
+          "activity_type": "push",
+          "ref": "refs/heads/codex/constructor-architecture-triage",
+          "before": "c456fc75e69c5f845dcfb4f99b7d618cc70293be",
+          "after": "9110fb46a04159039439dc2a40c69cf0ef4dfa84"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "hosted_source_revision": {
+        "commit": "0719c522be052082560cf1389fe46a0484616163",
+        "git_author_date": "2026-06-07T20:02:32+08:00",
+        "git_committer_date": "2026-06-07T20:02:32+08:00",
+        "path": "Latent Reasoner/11c. Oracle-Driven Progressive Latent Internalisation.md",
+        "blob": "99293d9c88f393aceadd8cf0e7eea9595ff52d1c",
+        "github_activity": {
+          "id": 35428364393,
+          "timestamp": "2026-06-11T01:29:16Z",
+          "activity_type": "branch_creation",
+          "ref": "refs/heads/backup/2026-06-11-snapshot",
+          "before": "0000000000000000000000000000000000000000",
+          "after": "5509c8f17206e777fb57ba82325805719201e454"
+        },
+        "github_activity_basis": "exact_blob_in_event_tip"
+      },
+      "editorial_input": {
+        "blob": "99293d9c88f393aceadd8cf0e7eea9595ff52d1c",
+        "sha256": "90f867b9d2bfb4beb4185571384b5a96411cc22fb2c28141a07c4c9fcbb24c94",
+        "source": "hosted_revision"
+      },
+      "edition_sha256": "4d144fe92c5276cbae8cc65318bff62e708bf45361ef743299d8b5efca069514",
+      "original_series_label": "11C"
+    }
+  ],
+  "restored_figures": {
+    "manuscripts/figures/figure1_probing_vs_generation.png": {
+      "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+      "git_author_date": "2026-04-03T09:39:48+08:00",
+      "git_committer_date": "2026-04-03T09:39:48+08:00",
+      "path": "figures/figure1_probing_vs_generation.png",
+      "blob": "82f5dbebdee76ad6303e1aba8d51cb96334eaf21",
+      "sha256": "9388db11b453533a8bcfb6e18214c6c7354bcb9f1ae61fbf6ab208589a140e95"
+    },
+    "manuscripts/figures/figure2_error_patterns.png": {
+      "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+      "git_author_date": "2026-04-03T09:39:48+08:00",
+      "git_committer_date": "2026-04-03T09:39:48+08:00",
+      "path": "figures/figure2_error_patterns.png",
+      "blob": "6971095394756f40c265ac6525a415e97377f0d9",
+      "sha256": "0c17ce960df3138fce777bb087a1cbb63a0c6d889d18f39a8ffd9921139cc606"
+    },
+    "manuscripts/figures/mds_hop4_cosine.png": {
+      "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+      "git_author_date": "2026-04-03T09:39:48+08:00",
+      "git_committer_date": "2026-04-03T09:39:48+08:00",
+      "path": "figures/mds_hop4_cosine.png",
+      "blob": "d28f09b29f6808f1d0e08991abf1c58c1351b4f5",
+      "sha256": "99e42a8b08b0d6307eb1c4204ce9268308e85f5be3dd3d029afcab704ea05723"
+    },
+    "manuscripts/figures/exp7_geometry_vs_readout.png": {
+      "commit": "7d5d36911196d58e5b4925e14526d4bd218fd684",
+      "git_author_date": "2026-04-03T09:39:48+08:00",
+      "git_committer_date": "2026-04-03T09:39:48+08:00",
+      "path": "figures/exp7_geometry_vs_readout.png",
+      "blob": "2c9b4fb88e6d3da314696fb46f986c20a17e7335",
+      "sha256": "4c18cd43958ecab59c0402f73900d558e39cef85107fda03d0cf15c881d67981"
+    }
+  }
+}
