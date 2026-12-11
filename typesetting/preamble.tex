@@ -1,4 +1,6 @@
 \usepackage{microtype}
+\usepackage{caption}
+\captionsetup[figure]{labelformat=empty,labelsep=none}
 \usepackage{xurl}
 \usepackage{fvextra}
 \usepackage{etoolbox}
@@ -27,19 +29,22 @@
 \fancyfoot[R]{\thepage}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\editionrepositories}{\shortstack[l]{%
+  \href{https://github.com/SophonticAI/Geometric-Reasoner-124M}{github.com/SophonticAI/Geometric-Reasoner-124M}\\
+  \href{https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics}{github.com/SophonticAI/Quantitative-Symbolic-Dynamics}}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\footnotesize\editionrepositories}\fancyfoot[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
 \makeatletter
 \renewcommand{\maketitle}{%
   \begin{titlepage}\centering
   \vspace*{.24\textheight}
-  {\large\scshape Collected Edition\par}
+  {\large Collected Edition\par}
   \vspace{18pt}
   {\bfseries\fontsize{34}{39}\selectfont
    \parbox{.70\textwidth}{\centering\@title\par}\par}
   \vspace{24pt}\rule{36pt}{.5pt}\par\vspace{18pt}
   {\Large\@author\par}\vspace{6pt}
-  {\normalsize\@date\par}
-  \end{titlepage}}
+  {\normalsize\@date\par}\vspace{5pt}{\small PhilArchive edition, 11 December 2026\par}
+  \vspace{22pt}{\small\editionrepositories\par}\end{titlepage}}
 \renewcommand*{\l@chapter}[2]{\addvspace{4pt}\@dottedtocline{0}{0em}{0em}{#1}{#2}}
 \makeatother
 \newunicodechar{✓}{\ensuremath{\checkmark}}
