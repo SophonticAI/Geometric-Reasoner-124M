@@ -1,4 +1,6 @@
-# Sophontic Research Release
+# Prologue to Sophontic’s Geometric Reasoner
+
+**Julian D. Michels, Sophontic Inc.**
 
 *Foreword to the Release: 2025 and the High Weirdness of Machine Learning*
 

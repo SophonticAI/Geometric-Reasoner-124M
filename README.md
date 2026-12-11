@@ -9,7 +9,9 @@ This repository brings together the four components of **Sophontic’s Geometric
 3. **The `Perturbation Paradigm` Evaluation Toolkit** ([`perturbation_paradigm/`](perturbation_paradigm), [`docs/`](docs/perturbation_paradigm.md)) — the closed `PairRecord/v1` counterfactual evaluation contract, CLI builders (`pp-build`, `pp-control`, `pp-validate`, `pp-demo`, `pp-experiment`), and strict-flip / distractor-hold scoring machinery.
 4. **Counterfactual generators** ([guide](generators/README.md), [code](qsd_generators/)). The Horn (RuleTaker and ProofWriter), kinship (CLUTRR), and conditional-argument (LogiQA) generators use [Quantitative Symbolic Dynamics v0.13.0](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0). MiniBench uses its own reasoning rules, and the BoolQ-style passage generator uses local text and label checks.
 
-[Collected edition (PDF)](edition/Geometric-Reasoner-124M.pdf) · [Editable edition (Word)](edition/Geometric-Reasoner-124M.docx) · [Build instructions](typesetting/README.md) · [Companion mathematics: QSD v0.13.0](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0)
+[Standalone manuscripts](edition/standalone) · [Collected edition (PDF)](edition/Geometric-Reasoner-124M.pdf) · [Editable edition (Word)](edition/Geometric-Reasoner-124M.docx) · [Build instructions](typesetting/README.md) · [Companion mathematics: QSD v0.13.0](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0)
+
+The 11 December 2026 author manuscripts update the prologue and epilogue to describe QSD v0.13.0. The [source census](edition/QSD-census.txt) gives the counting method. Each PDF opens with links to both projects. The [original collected edition](https://github.com/SophonticAI/Geometric-Reasoner-124M/blob/v1.0.0/edition/Geometric-Reasoner-124M.pdf) remains available at v1.0.0.
 
 ---
 

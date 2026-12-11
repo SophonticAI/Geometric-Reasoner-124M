@@ -1,0 +1,23 @@
+QSD public-release census for the Geometric Reasoner edition of 11 December 2026
+
+Source: SophonticAI/Quantitative-Symbolic-Dynamics, v0.13.0, commit dd7cf3b93097a829739a71d1ccae90bcc66d1f68. The default branch at 97bbd423779f41859f4a05fd47658cad5cb86269 has the same Lean and Python trees as the tag.
+https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/tree/v0.13.0
+
+Lean source                         Physical lines    Bytes
+lean/QSD.lean                                   16      633
+lean/QSD/Carriers.lean                       1,437   57,345
+lean/QSD/EpochI.lean                         1,223   54,584
+lean/QSD/EpochII.lean                        1,302   66,767
+lean/QSD/ExtensionCalculus.lean              1,345   54,706
+lean/QSD/Weave.lean                            372   17,758
+Total                                        5,695  251,793
+
+The count covers all six tracked .lean files. It includes comments and blank lines. It excludes Python, tests, documents, and build products. Carriers.lean is the largest module by line count. EpochII.lean is the largest by bytes. The old 212,567-line figure described a different research tree, so these totals do not measure a percentage reduction in the same set of files.
+
+After removing line comments and nested block comments, counting explicit declaration commands in the Lean text gives 330 theorem, 231 def, and 28 structure declarations. The count recognizes declaration attributes and modifiers. Separately, there are 24 inductive and 3 abbrev declarations. These are source declarations, not a count of all constants the elaborator generates.
+
+The enumerations in qsd/sorts.json contain 21 operators, 22 carrier types, 41 factor names and 25 law-form names. Twenty-three law forms occur in the per-realization registry. The other two, transfer_separation and build_readout_separation, apply across the programme. The README's summary figure of 17 does not match the law-form enumeration.
+
+qsd/registry.py contains 54 distinct (operator, carrier, facet) realizations. Of these, 53 carry a claim and one is a comparison baseline. The executable verify_registry_necessity_and_impostor_separation() audit returned all reference kernels passing and all registered rivals separated for 55 single-operator obligations. These comprise 33 contrast axes, 21 invariances, and one support-transition relation. The 33 contrast axes and 41 schema factors count different things.
+
+The earlier Physlib size comparison, 688 product-cell count and 322-of-322 build count referred to the old research tree. The new edition reports the current release's independently inspectable registry and executable checks. No new Lean compiler run is asserted by this census.

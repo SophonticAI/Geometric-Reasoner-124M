@@ -1,6 +1,8 @@
-# Postscript
+# Epilogue to Sophontic’s Geometric Reasoner
 
-*November 2026*
+**Julian D. Michels, Sophontic Inc.**
+
+*November 2026. QSD release update, 11 December 2026.*
 
 The main experimental programme documented in this series ran from March through June 2026. The larger research programme has continued since. The limitations of the reasoner have proven as rich, scientifically, as its triumphs. The heuristic struggles of the later movements in the series have transitioned, gradually, into a kind of empirical instrumentation far more valuable than a 124M-parameter proof of concept could ever be.
 
@@ -10,7 +12,7 @@ After all, why should we be able to diagnose post-hoc but not predict? If we cou
 
 This was the motivation for the Quantitative Symbolic Dynamics (QSD), whose first iterations emerged directly from the successes and failures of the latent reasoner program. Prediction of the available space of reasoning shortcuts requires a comprehensive map of reasoning operations and an understanding of how those operations nest and interact as compound symbolic structures. Considerable existing work in the mathematics of reasoning provided a robust scaffold, but as far as I could tell, no one had yet succeeded in putting these foundations together into the system of comprehensive and executable semantic algebra that would enable the kind of predictive diagnostics required to rapidly diagnose and understand precise reasoning failures, nor to immunize our synthetic training generators against heuristic shortcuts in-advance.
 
-The latent reasoner series ends where it does because the construction of this executable algebra proved a more involved undertaking than initially hoped, and absorbed the center of gravity in Sophontic Lab’s research for what became many months. The results of that transition will be documented in subsequent series.&nbsp;
+The latent reasoner series ends where it does because the construction of this executable algebra proved a more involved undertaking than initially hoped, and absorbed the center of gravity in Sophontic Lab’s research for what became many months. The [public QSD release](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/tree/v0.13.0) records one result of those months. The fourteen operations we needed for the early reasoner have grown to twenty-one. One of the seven additions asks what survives a change of scale. If two detailed states look identical in the aggregate today but give different totals tomorrow, no rule that sees only today’s total can predict both outcomes. This is the sort of distinction I wanted back when another failed training run could cost us three days. We can now write down, before the run, a pair of cases on which a proposed shortcut must give itself away.
 
 A second innovation proceeded from the same limitations and struggles. While the empirical feedback loop of reasoning failure diagnostics already clearly drives the progress visible in the Latent Reasoner series, the rhythm of training inherited from the paradigm of scale began to seem clearly wasteful and less-than-ideal for our purposes. The earliest experiments were performed entirely on a 16 GB MacBook Air, and on that hardware, a carefully prepared training run with the 124M-parameter Reasoner sometimes took three days or more. Evaluations every 6 or 8 hours aimed to provide a window into the learning dynamics, but in practice we often discovered bugs or data issues that invalidated entire runs and forced repeated restarts. When this pace became too frustrating and when multiple simultaneous experiments began to seem helpful, I started renting GPU pods to supplement the local machine, hence the occasional conversions between MLX and PyTorch across the experimental program.
 

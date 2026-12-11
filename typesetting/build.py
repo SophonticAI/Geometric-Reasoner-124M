@@ -80,13 +80,33 @@ equations = {
     'd²((p₁, ψ₁), (p₂, ψ₂)) = W₂²(p₁, p₂) + λ · ||ψ₁ − ψ₂||²_Ψ': r'd^2((p_1,\psi_1),(p_2,\psi_2))=W_2^2(p_1,p_2)+\lambda\lVert\psi_1-\psi_2\rVert_\Psi^2',
     '(p_{n+1}, ψ_{n+1}) = argmin_{(p, ψ)} { F[p; ψ] + (1 / 2τ) · d²((p, ψ), (p_n, ψ_n)) },': r'(p_{n+1},\psi_{n+1})=\operatorname*{argmin}_{(p,\psi)}\left\{F[p;\psi]+\frac{1}{2\tau}d^2((p,\psi),(p_n,\psi_n))\right\},',
 }
+equations.update({'V_n(r) = (π^(n/2) · r^n) / Γ(n/2 + 1)': 'V_n(r)=\\frac{\\pi^{n/2}\\,r^n}{\\Gamma(n/2+1)}', 'η(f) = D_acc(f) / D_amb(f) = D_acc(f) / L': '\\eta(f)=\\frac{D_{\\mathrm{acc}}(f)}{D_{\\mathrm{amb}}(f)}=\\frac{D_{\\mathrm{acc}}(f)}{L}', 'η(latent) / η(pixel) = (N / L) × (A_lat / A_pix)': '\\frac{\\eta(\\mathrm{latent})}{\\eta(\\mathrm{pixel})}=\\frac{N}{L}\\,\\frac{A_{\\mathrm{lat}}}{A_{\\mathrm{pix}}}', 'D_amb(pixel) / L* → D_amb(pixel) / d_int': '\\frac{D_{\\mathrm{amb}}(\\mathrm{pixel})}{L^{*}}\\ \\longrightarrow\\ \\frac{D_{\\mathrm{amb}}(\\mathrm{pixel})}{d_{\\mathrm{int}}}', 'C* = N / d_int\nΔD_acc = d_int − A_pix\nC* = N / (A_pix + ΔD_acc)': '\\begin{aligned} C^{*}&=\\frac{N}{d_{\\mathrm{int}}}\\\\ \\Delta D_{\\mathrm{acc}}&=d_{\\mathrm{int}}-A_{\\mathrm{pix}}\\\\ C^{*}&=\\frac{N}{A_{\\mathrm{pix}}+\\Delta D_{\\mathrm{acc}}}\\end{aligned}', 'flip_rate(shuffled_pairs) ≤ flip_rate(unshuffled_pairs)\n                            + 2pp tolerance': '\\mathrm{flip\\ rate}(\\mathrm{shuffled\\ pairs})\\leq\\mathrm{flip\\ rate}(\\mathrm{unshuffled\\ pairs})+2\\text{ percentage points}', 'score_i = f(h_answer, option_i)\nL_total = L_lm + lambda_match * CE(score_i, gold_i)': '\\begin{aligned}\\mathrm{score}_i &= f(h_{\\mathrm{answer}},\\mathrm{option}_i)\\\\ L_{\\mathrm{total}} &=L_{\\mathrm{lm}}+\\lambda_{\\mathrm{match}}\\,\\mathrm{CE}(\\mathrm{score}_i,\\mathrm{gold}_i)\\end{aligned}', 'L_total = L_lm + L_mlp\nL_lm    = mean CE(lm_head(h_t), input_{t+1}) over t in {0, ..., N-2} \\ {N-2}\nL_mlp   = CE(mlp(h_{N-2}), label_TF)': '\\begin{aligned}L_{\\mathrm{total}}&=L_{\\mathrm{lm}}+L_{\\mathrm{mlp}}\\\\L_{\\mathrm{lm}}&=\\underset{0\\le t<N-2}{\\mathrm{mean}}\\ \\mathrm{CE}\\bigl(\\mathrm{lm\\_head}(h_t),\\mathrm{input}_{t+1}\\bigr)\\\\ L_{\\mathrm{mlp}}&=\\mathrm{CE}\\bigl(\\mathrm{mlp}(h_{N-2}),\\mathrm{label}_{\\mathrm{TF}}\\bigr)\\end{aligned}'})
+INLINE_MATH = {'Σ_total = Σ_t π_t Σ_t + Σ_t π_t(ḡ_t − ḡ)(ḡ_t − ḡ)^T': '\\Sigma_{\\mathrm{total}}=\\sum_t\\pi_t\\Sigma_t+\\sum_t\\pi_t(\\bar g_t-\\bar g)(\\bar g_t-\\bar g)^{\\mathsf T}', 'E_x[J_h(x)^T H_h(x) J_h(x)]': '\\mathbb{E}_x[J_h(x)^{\\mathsf T}H_h(x)J_h(x)]', '−log(p_True + p_False)': '-\\log(p_{\\mathrm{True}}+p_{\\mathrm{False}})', 'W^T(p − e_y)': 'W^{\\mathsf T}(p-e_y)', '∇_h L_binary = (∂L/∂z) · w': '\\nabla_h L_{\\mathrm{binary}}=(\\partial L/\\partial z)\\,w', '{w_1, ..., w_6}': '\\{w_1,\\ldots,w_6\\}', 'w^T h': 'w^{\\mathsf T}h', 'W^T': 'W^{\\mathsf T}', 'ℝ^(V×768)': '\\mathbb{R}^{V\\times768}', 'ℝ^(768×V)': '\\mathbb{R}^{768\\times V}', 'ℝ^786,432': '\\mathbb{R}^{786{,}432}', 'ℝ^16,384': '\\mathbb{R}^{16{,}384}', 'ĝ_B': '\\hat g_B', 'π_t': '\\pi_t', 'ḡ_t': '\\bar g_t', 'Σ_t': '\\Sigma_t', '∂L/∂h': '\\partial L/\\partial h', '∇L_{k+1}': '\\nabla L_{k+1}', '∇L_k': '\\nabla L_k', '−η∇L': '-\\eta\\nabla L', 'L_{k+1}': 'L_{k+1}', 'L_k': 'L_k', 'e_y': 'e_y', 'ΔD_acc': '\\Delta D_{\\mathrm{acc}}', 'C*': 'C^{*}', 'L*': 'L^{*}', 'ℝ^768': '\\mathbb{R}^{768}', 'ℝ^4096': '\\mathbb{R}^{4096}', 'ℝ^N': '\\mathbb{R}^{N}', 'ℝ^L': '\\mathbb{R}^{L}', 'ℝ^d': '\\mathbb{R}^{d}', 'ℝ^V': '\\mathbb{R}^{V}', 'R^768': '\\mathbb{R}^{768}', 'D_acc': 'D_{\\mathrm{acc}}', 'D_amb': 'D_{\\mathrm{amb}}', 'd_int': 'd_{\\mathrm{int}}', 'A_pix': 'A_{\\mathrm{pix}}', 'A_lat': 'A_{\\mathrm{lat}}', 'h_answer': 'h_{\\mathrm{answer}}', 'h_null': 'h_{\\mathrm{null}}', 'h_w': 'h_{w}'}
+
+def typeset_markdown(path):
+    text = path.read_text()
+    if path.parent.name != 'manuscripts' or int(path.name.split('.')[0]) not in (3, 4, 6, 7):
+        return text
+    # Protect code, destinations, existing math, and indented display equations.
+    protected = r'(?ms:^```.*?^```[^\n]*)|`[^`\n]*`|\x24\x24[\s\S]*?\x24\x24|\x5d\x28[^)\n]*\x29|(?m:^    [^\n]*)'
+    keys = sorted(INLINE_MATH, key=len, reverse=True)
+    tokens = r'(?<![\w_])(?:' + '|'.join(re.escape(k) for k in keys) + r')(?![\w_])'
+    return re.sub('(' + protected + ')|(' + tokens + ')',
+                  lambda m: m[1] if m[1] is not None else '$' + INLINE_MATH[m[2]] + '$',text)
+
 for path in files:
-    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    # GFM treats pairs of currency amounts as inline mathematics. These papers use
+    # dollar signs for prices and use code blocks for any displayed expressions.
+    source_reader = reader
+    if path.parent.name == 'manuscripts' and int(path.name.split('.')[0]) in (9, 10, 11, 12, 13):
+        source_reader += '-tex_math_dollars'
+    source_text = typeset_markdown(path)
+    digest = hashlib.sha256(source_text.encode() + source_reader.encode()).hexdigest()
     cache = stage/(digest+'.json')
     if cache.is_file():
         parsed = json.loads(cache.read_text())
     else:
-        parsed = json.loads(subprocess.check_output([pandoc,'-f',reader,'-t','json',str(path)]))
+        parsed = json.loads(subprocess.check_output([pandoc,'-f',source_reader,'-t','json'], input=source_text.encode()))
         cache.write_text(json.dumps(parsed,ensure_ascii=False))
     for node in nodes(parsed['blocks']):
         if node['t']=='CodeBlock' and node['c'][1] in equations:
@@ -143,6 +163,8 @@ for path, parsed in parts.items():
             destination = anchors[related].get(fragment,anchors[related][''])
             target[0] = '#'+destination
             local_links.append(destination)
+        elif related.is_file() and related.is_relative_to(repo):
+            target[0] = 'https://github.com/SophonticAI/Geometric-Reasoner-124M/blob/v1.0.0/' + related.relative_to(repo).as_posix()
 
 blocks = [styled('Contents Title',[para('Contents')])]
 for title, destination in entries:
@@ -207,8 +229,8 @@ if args.formats in ('latex','both'):
                 if isinstance(item,dict) and item.get('t') in ('Code','Str'):
                     is_code = item['t']=='Code'
                     value = item['c'][1] if is_code else item['c']
-                    size = (6 if is_code else 9) if in_table else 12
-                    wrap = (is_code and len(value)>(size if in_table else 24)) or (in_table and len(value)>16 and not value.isalpha())
+                    size = (4 if is_code else 7) if in_table else 8
+                    wrap = (is_code and len(value)>(size if in_table else 12)) or (in_table and len(value)>7 and not value.isalpha())
                     if wrap:
                         for token in re.findall(r'\s+|\S+',value):
                             for i in range(0,len(token),size):
